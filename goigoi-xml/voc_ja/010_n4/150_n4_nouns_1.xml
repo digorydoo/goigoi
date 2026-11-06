@@ -379,6 +379,7 @@
               category="general"
               id="futsū-ordinary"
             >
+                <keep_apart_from id="kyōtsū-common" />
                 <phrase
                   ph="【普：ふ】【通：つう】の【風邪：かぜ】"
                   rom="futsū no kaze"
@@ -1462,8 +1463,9 @@
               lvl="n4"
               category="general, home"
               id="kaeri-return"
-              rem="appears in GENKI2 p.165 as o-kaeri"
+              appearsIn="GENKI2 p.165"
             >
+                <!-- appears in GENKI2 p.165 as o-kaeri -->
                 <see id="kaeru-return" type="verb" />
                 <keep_apart_from id="okaeri-return" />
                 <keep_together id="okaeri-return" />

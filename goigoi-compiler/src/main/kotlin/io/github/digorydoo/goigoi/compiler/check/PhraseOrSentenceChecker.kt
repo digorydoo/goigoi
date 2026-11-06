@@ -1,4 +1,4 @@
-package io.github.digorydoo.goigoi.compiler.check.prechecks
+package io.github.digorydoo.goigoi.compiler.check
 
 import ch.digorydoo.kutils.cjk.JLPTLevel
 import ch.digorydoo.kutils.cjk.isHiragana

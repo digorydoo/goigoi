@@ -102,7 +102,7 @@
               hint_de="Nomen; Suru-Verb"
               lvl="n3"
               id="kōkan-exchange"
-              rem="appears in GENKI2 L20 vocab section"
+              appearsIn="GENKI2 L20"
             >
                 <keep_apart_from id="kawari-substitute" />
                 <keep_apart_from id="torikae-swap" />
@@ -226,7 +226,7 @@
               lvl="n3"
               category="family"
               id="shimai-sisters"
-              rem="appears in GENKI2 p.329 kanji section"
+              appearsIn="GENKI2 p.329"
             >
                 <phrase
                   ph="【姉：し】【妹：まい】【校：こう】"
@@ -270,7 +270,8 @@
               lvl="n3"
               category="employment"
               id="mensetsu-interview"
-              rem="appears in GENKI2 L23 vocab section and 500mon N3 q30; jisho has n2"
+              appearsIn="GENKI2 L23; 500mon N3 q30"
+              rem="jisho has n2"
             >
                 <!--
                     mensetsu can also be a university entrance interview, visa interview, etc.
@@ -307,7 +308,7 @@
               hint_de="Nomen; Suru-Verb"
               lvl="n3"
               id="hōsō-broadcast"
-              rem="appears in GENKI2 p.329 kanji section"
+              appearsIn="GENKI2 p.329"
             >
                 <!-- implicit see-also link to hōsō-packing -->
                 <keep_apart_from id="kyoku-bureau" />
@@ -511,7 +512,7 @@
               tr_de="Nerven; Sensitivität"
               lvl="n3"
               id="shinkei-nerves"
-              rem="appears in GENKI2 p.328 kanji section"
+              appearsIn="GENKI2 p.328; Dragon Ball 3, p.103"
             >
                 <phrase
                   ph="【神：しん】【経：けい】【質：しつ】"
@@ -537,7 +538,7 @@
               tr_de="Umgebung; Umstände"
               lvl="n3"
               id="kankyō-environment"
-              rem="appears in GENKI2 L21 vocab section"
+              appearsIn="GENKI2 L21"
             >
                 <keep_apart_from id="jōkyō-situation" />
                 <!-- phrase 環境に慣れる (かんきょうになれる) - Get used to the environment. (ChatGPT) -->
@@ -557,7 +558,7 @@
               tr_de="Rätsel; Enigma; Mysterium"
               lvl="n3"
               id="nazo-riddle"
-              rem="appears in Doraemon 13, p.185"
+              appearsIn="Doraemon 13, p.185"
             >
                 <sentence
                   s="まもなくその【謎：なぞ】も【解：と】かれようとしているのであります。"
@@ -605,7 +606,8 @@
               lvl="n3"
               category="employment"
               id="zangyō-overtime"
-              rem="appears in GENKI2 p.116 vocab section; jisho has nx"
+              appearsIn="GENKI2 p.116"
+              rem="jisho has nx"
             />
             <word
               w="【大：たい】【使：し】"
@@ -860,19 +862,6 @@
                 <!-- implicit see-also link to kurai-dark -->
             </word>
             <word
-              w="【記：き】【入：にゅう】"
-              rom="kinyū"
-              tr_en="entry (in a form); filling in"
-              tr_de="Eintrag; (Formular) ausfüllen"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
-              lvl="n3"
-              category="business"
-              id="kinyū-fillin"
-            >
-                <!-- implicit see-also link to kinyū-finances -->
-            </word>
-            <word
               w="【限：げん】【界：かい】"
               rom="genkai"
               tr_en="limit; bound"
@@ -935,6 +924,15 @@
                 <keep_apart_from id="kinzoku-metal" />
             </word>
             <word
+              w="【酸：さん】【素：そ】"
+              rom="sanso"
+              tr_en="oxygen"
+              tr_de="Sauerstoff"
+              lvl="n3"
+              category="science"
+              id="sanso-oxygen"
+            />
+            <word
               w="【痴：ち】【漢：かん】"
               rom="chikan"
               tr_en="groper; pervert"
@@ -942,7 +940,8 @@
               lvl="n3"
               category="people, not-good"
               id="chikan-groper"
-              rem="appears in GENKI2 L21 vocab section; jisho has nx"
+              appearsIn="GENKI2 L21"
+              rem="jisho has nx"
             />
             <word
               w="【支：し】【店：てん】"
@@ -952,16 +951,7 @@
               lvl="n3"
               category="shopping, business"
               id="shiten-branchstore"
-              rem="appears in GENKI2 L20 vocab section"
-            />
-            <word
-              w="【酸：さん】【素：そ】"
-              rom="sanso"
-              tr_en="oxygen"
-              tr_de="Sauerstoff"
-              lvl="n3"
-              category="science"
-              id="sanso-oxygen"
+              appearsIn="GENKI2 L20"
             />
             <word
               w="【犯：はん】【罪：ざい】"
@@ -972,6 +962,18 @@
               category="crime"
               id="hanzai-crime"
             />
+            <word
+              w="【収：しゅう】【入：にゅう】"
+              rom="shūnyū"
+              tr_en="income; revenue"
+              tr_de="Einkommen; Einnahmen"
+              lvl="n3"
+              category="business, finances"
+              id="shūnyū-income"
+            >
+                <keep_apart_from id="kyūryō-salary" />
+                <keep_apart_from id="chingin-wages" />
+            </word>
         </section>
     </unit>
 </vocabulary>

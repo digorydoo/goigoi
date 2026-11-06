@@ -26,8 +26,10 @@
               lvl="n3"
               category="arts"
               id="bijutsukan-gallery"
-              rem="jisho has n4 for bijutsukan, but n1 for bijutsu; bijutsu appears in 500mon N3 q52 as the answer"
+              appearsIn="500mon N3 q52"
+              rem="jisho has n4 for bijutsukan, but n1 for bijutsu"
             >
+                <!-- bijutsu appears in 500mon N3 q52 as the answer -->
                 <keep_together id="bijutsu-arts" />
                 <keep_apart_from id="hakubutsukan-museum" />
                 <phrase
@@ -64,7 +66,8 @@
               lvl="n3"
               category="arts"
               id="bijutsu-arts"
-              rem="jisho has n1, but n4 for bijutsu-kan; appears in 500mon N3 q52 as the answer"
+              appearsIn="500mon N3 q52"
+              rem="jisho has n1, but n4 for bijutsu-kan"
             >
                 <keep_together id="bijutsukan-gallery" />
                 <phrase
@@ -101,7 +104,7 @@
               lvl="n3"
               category="business, people"
               id="dōryō-coworker"
-              rem="appears in GENKI2 L21 vocab section"
+              appearsIn="GENKI2 L21"
             >
                 <keep_apart_from id="shokuin-personnel" />
                 <keep_apart_from id="shiyōnin-employee" />
@@ -619,7 +622,7 @@
               hint_de="Nomen; Suru-Verb"
               lvl="n3"
               id="seikō-hit"
-              rem="appears in Doraemon 13, p.184"
+              appearsIn="Doraemon 13, p.184"
             >
                 <keep_apart_from id="atari-hit" />
                 <phrase
@@ -658,7 +661,7 @@
               lvl="n3"
               category="mood, not-good"
               id="chūshi-abandon"
-              rem="appears in 500mon q406"
+              appearsIn="500mon q406"
             >
                 <keep_apart_from id="hōki-abandonment" />
                 <phrase
@@ -1351,7 +1354,7 @@
               lvl="n3"
               category="trade, finances"
               id="ryōgae-exchange"
-              rem="appears in GENKI2 p.91"
+              appearsIn="GENKI2 p.91"
             >
                 <phrase
                   ph="【両：りょう】【替：がえ】【所：じょ】"
@@ -1578,7 +1581,7 @@
               lvl="n3"
               category="food"
               id="onigiri-riceball"
-              rem="appears in GENKI2 L20 vocab section"
+              appearsIn="GENKI2 L20"
             >
                 <see id="nigiru-grasp" type="verb" />
                 <phrase
@@ -1880,7 +1883,8 @@
               lvl="n3"
               category="transportation"
               id="shūden-lasttrain"
-              rem="appears in GENKI2 L21 vocab section; jisho has nx"
+              appearsIn="GENKI2 L21"
+              rem="jisho has nx"
             >
                 <keep_apart_from id="densha-train" />
                 <keep_apart_from id="ressha-train" />

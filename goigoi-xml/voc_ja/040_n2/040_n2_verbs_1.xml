@@ -18,6 +18,77 @@
         <section>
             <!-- unsorted -->
             <word
+              w="【高：たか】める"
+              rom="takameru"
+              tr_en="to heighten; to boost; to elevate"
+              tr_de="höher machen; erhöhen; steigern"
+              hint_en="v.t."
+              lvl="n2"
+              category="general"
+              id="takameru-raise"
+            >
+                <see id="takai-expensive" type="adjective" />
+                <see id="takamaru-rise" type="v.i." />
+                <keep_apart_from id="sasu-raise" />
+                <keep_apart_from id="ageru-raise" />
+                <keep_apart_from id="kau-raise" />
+                <keep_apart_from id="sodateru-makegrow" />
+                <!--
+                    Acc. to ChatGPT, 上げる is broad and versatile,
+                    while 高める is usu. about quality, intensity, awareness, reputation, motivation.
+                -->
+                <phrase
+                  ph="【人：にん】【気：き】を【高：たか】める"
+                  rom="ninki o takameru"
+                  tr_en="to boost the popularity of sth."
+                  tr_de="die Beliebtheit von etw. steigern"
+                  lvl="n2"
+                  origin="self"
+                  rem="verified with ChatGPT"
+                />
+                <phrase
+                  ph="【意：い】【識：しき】を【高：たか】める"
+                  rom="ishiki o takameru"
+                  tr_en="to raise the awareness of sth."
+                  tr_de="das Bewusstsein für etw. fördern"
+                  lvl="n2"
+                  origin="ChatGPT"
+                />
+                <sentence
+                  s="【環：かん】【境：きょう】【問：もん】【題：だい】への【関：かん】【心：しん】を【高：たか】めるために、さまざまな【取：と】り【組：く】みが【行：おこな】われている。"
+                  rom="Kankyō mondai e no kanshin o takameru tame ni, samazama na tori-kumi ga okonawarete iru."
+                  tr_en="Various initiatives are being carried out to raise awareness in environmental issues."
+                  tr_de="Verschiedene Initiativen sind im Begriff, durchgeführt zu werden, um das Bewusstsein für Umweltsprobleme zu fördern."
+                  lvl="n2"
+                  origin="ChatGPT"
+                />
+            </word>
+            <word
+              w="【高：たか】まる"
+              rom="takamaru"
+              tr_en="to swell; it rises; to be promoted"
+              tr_de="anschwellen; es steigt; befördert werden"
+              hint_en="v.i."
+              lvl="n2"
+              id="takamaru-rise"
+              rem="jisho has n1"
+            >
+                <see id="takameru-raise" type="v.t." />
+                <keep_apart_from id="agaru-rise" />
+                <keep_apart_from id="fueru-increase" />
+                <keep_apart_from id="masu-grow" />
+                <sentence
+                  s="そのことに【対：たい】する【人：ひと】【々：びと】の【関：かん】【心：しん】が【高：たか】まってきている。"
+                  rom="Sono koto ni tai suru hito-bito no kanshin ga takamatte kite iru."
+                  tr_en="People are getting more concerned about the matter."
+                  tr_de="Die Leute machen sich zunehmend Gedanken über diese Angelegenheit."
+                  lvl="n2"
+                  origin="lib0"
+                >
+                    <ask w="【高：たか】まって" />
+                </sentence>
+            </word>
+            <word
               w="【下：くだ】る"
               rom="kudaru"
               tr_en="to go down; to descend; to be inferior to"
@@ -151,8 +222,9 @@
               lvl="n2"
               id="hōru-fling"
               studyInContext="preferred"
-              rem="appears in GENKI2 L22 vocab section as 放っておく"
+              appearsIn="GENKI2 L22"
             >
+                <!-- appears in GENKI2 L22 vocab section as 放っておく -->
                 <keep_apart_from id="hotteoku-leavealone" />
                 <keep_together id="hotteoku-leavealone" />
                 <phrase
@@ -287,7 +359,7 @@
               hint_en="v.i."
               lvl="n2"
               id="chirakaru-indisorder"
-              rem="appears in 500mon N3 q59 as the answer"
+              appearsIn="500mon N3 q59"
             >
                 <see id="chirakasu-scatter" type="v.t." />
                 <sentence
@@ -791,7 +863,7 @@
               lvl="n2"
               category="cooking"
               id="yuderu-boil"
-              rem="appears in 500mon N3 q50"
+              appearsIn="500mon N3 q50"
             >
                 <keep_apart_from id="wakasu-boil" />
             </word>
@@ -840,7 +912,7 @@
               hint_en="v.t."
               lvl="n2"
               id="hikiukeru-takeon"
-              rem="appears in Doraemon 0, p.29"
+              appearsIn="Doraemon 0, p.29"
             >
                 <keep_apart_from id="tantō-incharge" />
                 <keep_apart_from id="kakari-incharge" />
@@ -869,7 +941,7 @@
               hint_en="v.i."
               lvl="n2"
               id="tokeru-melt"
-              rem="appears in Doraemon 13, p.114 (not usable as example)"
+              appearsIn="Doraemon 13, p.114"
             >
                 <!-- 氷が溶けている (こおりがとけている) The ice is melting (ChatGPT) -->
                 <see id="tokasu-dissolve" type="v.t." />
@@ -882,8 +954,8 @@
               hint_en="v.t."
               lvl="n2"
               id="tokasu-dissolve"
-              rem="melt: 熔かす and 鎔かす are used for metal;
-                appears in Doraemon 13 p.113 (example not usable)"
+              appearsIn="Doraemon 13, p.113"
+              rem="melt: 熔かす and 鎔かす are used for metal"
             >
                 <see id="tokeru-melt" type="v.i." />
             </word>
@@ -934,7 +1006,7 @@
               hint_en="v.t."
               lvl="n2"
               id="mageru-bend"
-              rem="appears in 500mon N3 q16 (without example)"
+              appearsIn="500mon N3 q16"
             >
                 <see id="magaru-turn" type="v.i." />
             </word>
@@ -955,26 +1027,6 @@
               hint_en="v.t."
               lvl="n2"
               id="narasu-ring"
-            />
-            <word
-              w="【味：あじ】わう"
-              rom="ajiwau"
-              tr_en="to taste; to savour; to appreciate"
-              tr_de="schmecken; kosten; geniessen"
-              lvl="n2"
-              category="cooking"
-              id="ajiwau-savour"
-            />
-            <word
-              w="【干：ほ】す"
-              rom="hosu"
-              tr_en="to dry; to air"
-              tr_de="trocknen; zum Trocknen aufhängen"
-              hint_en="e.g. laundry"
-              hint_de="z.B. Wäsche"
-              lvl="n2"
-              category="cleaning, home"
-              id="hosu-toair"
             />
         </section>
     </unit>

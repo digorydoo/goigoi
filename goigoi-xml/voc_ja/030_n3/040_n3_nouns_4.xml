@@ -529,7 +529,7 @@
               lvl="n3"
               category="health"
               id="kega-injury"
-              rem="appears in 500mon q394"
+              appearsIn="500mon q394"
             >
                 <!-- 怪我を治す (けがをなおす) - To heal an injury. (ChatGPT) -->
                 <keep_apart_from id="songai-damage" />
@@ -677,8 +677,12 @@
               lvl="n3"
               category="health"
               id="seki-cough"
-              rem="appears in GENKI1 p.269 vocab section as kana; jisho and ChatGPT say it isn't usually in kana"
+              appearsIn="GENKI1 p.269"
             >
+                <!--
+                    appears in GENKI1 p.269 vocab section in kana alone;
+                    both jisho and ChatGPT say it isn't usually in kana
+                -->
                 <phrase
                   ph="【咳：せき】が【出：で】る"
                   rom="seki ga deru"
@@ -770,7 +774,7 @@
               lvl="n3"
               category="finances"
               id="shakkin-debt"
-              rem="appears in GENKI2 p.287 kanji section"
+              appearsIn="GENKI2 p.287"
             >
                 <keep_apart_from id="kashi-loan" />
                 <keep_apart_from id="kari-loan" />
@@ -813,7 +817,7 @@
               lvl="n3"
               category="gastronomy, business"
               id="chūmon-order"
-              rem="appears in GENKI2 p.286 kanji section"
+              appearsIn="GENKI2 p.286"
             >
                 <keep_apart_from id="tanomi-request" />
                 <keep_apart_from id="onegai-wish" />
@@ -1391,7 +1395,7 @@
               lvl="n3"
               category="government"
               id="heiwa-peace"
-              rem="appears in GENKI2 p.288"
+              appearsIn="GENKI2 p.288"
             >
                 <phrase
                   ph="【平：へい】【和：わ】を【祈：いの】る"
@@ -1456,7 +1460,8 @@
               lvl="n3"
               category="entertainment, hearing"
               id="gakki-musicalinstrument"
-              rem="appears in GENKI2 Workbook p.21; jisho has n2"
+              appearsIn="GENKI2 Workbook p.21"
+              rem="jisho has n2"
             >
                 <phrase
                   ph="【楽：がっ】【器：き】を【演：えん】【奏：そう】する"
@@ -1484,7 +1489,7 @@
               lvl="n3"
               category="home"
               id="kaji-housework"
-              rem="appears in GENKI2 L22 vocab section"
+              appearsIn="GENKI2 L22"
             >
                 <phrase
                   ph="【母：はは】の【家：か】【事：じ】を【手：て】【伝：つだ】う"

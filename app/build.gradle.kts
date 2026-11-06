@@ -1,3 +1,5 @@
+import com.android.build.api.variant.HasUnitTestBuilder
+
 plugins {
     id("com.android.application")
     alias(libs.plugins.compose.compiler)
@@ -67,6 +69,22 @@ android {
                 enabled = false
             }
         }
+    }
+
+    testOptions {
+        unitTests {
+            // Required by Compose Preview since AGP 9.5.0, even though we don't use Compose Preview.
+            isIncludeAndroidResources = true
+        }
+    }
+}
+
+androidComponents {
+    beforeVariants { variantBuilder ->
+        // Since we had to enable isIncludeAndroidResources (above), we have to enable unit tests even in release
+        // builds, and even though our Android project doesn't have any unit test at all! (All unit tests are currently
+        // in the core project.)
+        (variantBuilder as? HasUnitTestBuilder)?.enableUnitTest = true
     }
 }
 

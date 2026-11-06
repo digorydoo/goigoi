@@ -138,9 +138,11 @@
               lvl="n4"
               category="general, people"
               id="komu-crowded"
-              rem="appears in 500mon q266 as 混む; appears in GENKI2 p.289 as 混んでいる"
+              appearsIn="500mon q266; GENKI2 p.289"
             >
                 <!--
+                    appears in 500mon q266 as 混む;
+                    appears in GENKI2 p.289 as 混んでいる
                     jisho has 込む=n4, 混む=nx
                     Langenscheidt has 込む
                     混む means to become crowded
@@ -325,7 +327,8 @@
               lvl="n4"
               category="crime, hands"
               id="tsukamaru-tobecaught"
-              rem="appears in 500mon q312; jisho has n3"
+              appearsIn="500mon q312"
+              rem="jisho has n3"
             >
                 <see id="tsukamaeru-catch" type="v.t." />
                 <keep_apart_from id="motsu-carry" />
@@ -385,6 +388,7 @@
                 <see id="tsukamaru-tobecaught" type="v.i." />
                 <keep_apart_from id="tsukamu-grab" />
                 <keep_apart_from id="hokaku-capture" />
+                <keep_apart_from id="taiho-arrest" />
                 <phrase
                   ph="【虫：むし】を【捕：つか】まえる"
                   rom="mushi o tsukamaeru"
@@ -413,8 +417,10 @@
               lvl="n4"
               category="relationships"
               id="tsureru-takesbwithyou"
-              rem="appears in 500mon q185 and GENKI2 p.95 vocab section as 連れていく; jisho has nx"
+              appearsIn="500mon q185; GENKI2 p.95"
+              rem="jisho has nx"
             >
+                <!-- appears in 500mon q185 and GENKI2 p.95 vocab section as 連れていく -->
                 <see id="otsure-companion" type="noun" />
                 <phrase
                   ph="【連：つ】れていく"
@@ -526,8 +532,10 @@
               lvl="n4"
               category="talking, relationships"
               id="homeru-praise"
-              rem="jisho has 褒 as the primary kanji, but Oxford p.48 uses 誉; appears in GENKI2 L21 vocab section as kana only"
+              appearsIn="GENKI2 L21"
+              rem="jisho has 褒 as the primary kanji, but Oxford p.48 uses 誉"
             >
+                <!-- appears in GENKI2 L21 vocab section as kana only -->
                 <phrase
                   ph="【子：こ】【供：ども】を【褒：ほ】める"
                   rom="kodomo o homeru"
@@ -571,7 +579,7 @@
               lvl="n4"
               category="looking, thinking"
               id="shiraberu-lookup"
-              rem="appears in GENKI2 p.73 vocab section"
+              appearsIn="GENKI2 p.73"
             >
                 <see id="shirabe-investigation" type="noun" />
                 <keep_apart_from id="torishiraberu-investigate" />
@@ -654,7 +662,7 @@
               lvl="n4"
               category="animal, plant"
               id="sodateru-makegrow"
-              rem="appears in GENKI2 L22 vocab section"
+              appearsIn="GENKI2 L22"
             >
                 <!-- the noun is sodate, which is nx -->
                 <see id="sodatsu-beraised" type="v.i." />
@@ -900,6 +908,7 @@
                 <keep_apart_from id="zōka-increase" />
                 <keep_apart_from id="masu-grow" />
                 <keep_apart_from id="fuyasu-increasesth" />
+                <keep_apart_from id="takamaru-rise" />
                 <phrase
                   ph="【人：じん】【口：こう】が【増：ふ】える"
                   rom="jinkō ga fueru"
@@ -940,7 +949,8 @@
               lvl="n4"
               category="technical, maths"
               id="heru-decrease"
-              rem="appears in 500mon q163; jisho has n3"
+              appearsIn="500mon q163"
+              rem="jisho has n3"
             >
                 <see id="herasu-decrease" type="v.t." />
                 <phrase
@@ -1032,7 +1042,8 @@
               lvl="n4"
               category="general, cooking"
               id="waru-split"
-              rem="appears in 500mon q419; jisho has n3"
+              appearsIn="500mon q419"
+              rem="jisho has n3"
             >
                 <see id="wareru-crack" type="v.i." />
                 <keep_apart_from id="kowasu-ruin" />
@@ -1290,7 +1301,7 @@
               lvl="n4"
               category="transportation, time"
               id="maniau-beintime"
-              rem="appears in GENKI2 L22 vocab section"
+              appearsIn="GENKI2 L22"
             >
                 <!--
                     In the following phrase, ChatGPT says ように is better than ために, because ように is used to
@@ -1352,7 +1363,8 @@
               lvl="n4"
               category="directions"
               id="orosu-bringdown"
-              rem="appears in GENKI2 p.72 vocab section; jisho has n3"
+              appearsIn="GENKI2 p.72"
+              rem="jisho has n3"
             >
                 <see id="oriru-descend" type="v.i." />
                 <keep_apart_from id="sageru-lower" />
@@ -1469,8 +1481,10 @@
               category="hands"
               id="tataku-clap"
               usuallyInKana="true"
-              rem="appears in GENKI2 p.81 with kana alone; jisho has n3 for word and nx for kanji"
+              appearsIn="GENKI2 p.81"
+              rem="jisho has n3 for word and nx for kanji"
             >
+                <!-- appears in GENKI2 p.81 with kana alone -->
                 <phrase
                   ph="【手：て】をたたく"
                   rom="te o tataku"
@@ -1556,7 +1570,8 @@
               lvl="n4"
               category="fashion, looking"
               id="niau-suit"
-              rem="appears in GENKI2 p.49 vocab section; jisho has n3"
+              appearsIn="GENKI2 p.49"
+              rem="jisho has n3"
             >
                 <!--
                     Note that 似合う means specifically to look good on somebody. Compare:
@@ -1595,6 +1610,7 @@
               id="utsusu-imitate"
             >
                 <see id="utsushi-copy" type="noun" />
+                <keep_apart_from id="mane-imitate" />
                 <phrase
                   ph="ノートを【写：うつ】す"
                   rom="nōto o utsusu"
@@ -1630,7 +1646,8 @@
               tr_de="aufwachen; das Bewusstsein zurück erlangen"
               hint_en="v.i."
               lvl="n4"
-              rem="appears in 500mon q157; jisho has n3"
+              appearsIn="500mon q157"
+              rem="jisho has n3"
               category="body, health"
               id="sameru-wakeup"
             >
@@ -1667,7 +1684,8 @@
               lvl="n4"
               category="not-good"
               id="yogosu-pollute"
-              rem="appears in GENKI2 p.139 vocab section; jisho has n2"
+              appearsIn="GENKI2 p.139"
+              rem="jisho has n2"
             >
                 <see id="yogoreru-becomedirty" type="v.i." />
                 <phrase
@@ -1751,7 +1769,8 @@
               lvl="n4"
               category="relationships"
               id="sasou-invite"
-              rem="appears in GENKI2 p.73, p.80; jisho has n3"
+              appearsIn="GENKI2 p.73; GENKI2 p.80"
+              rem="jisho has n3"
             >
                 <phrase
                   ph="【隣：となり】の【人：ひと】たちをパーティーに【誘：さそ】う"

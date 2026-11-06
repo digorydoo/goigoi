@@ -28,7 +28,8 @@
               lvl="n4"
               category="temperature"
               id="atsui-passionate"
-              rem="jisho has n5; appears in GENKI1 L5; moved to n4, because 熱 is not n5, which causes ambiguity with atsui-hotweather"
+              appearsIn="GENKI1 L5"
+              rem="jisho has n5; moved to n4, because 熱 is not n5, which causes ambiguity with atsui-hotweather"
             >
                 <!-- the noun is 熱さ, nx, not marked as common -->
                 <phrase
@@ -473,8 +474,10 @@
               lvl="n4"
               category="general, formal"
               id="yoroshii-fine"
-              rem="jisho has n3; appears in GENKI2 L20 vocab section as yoroshikattara, if it's okay"
+              appearsIn="GENKI2 L20"
+              rem="jisho has n3"
             >
+                <!-- appears in GENKI2 L20 vocab section as yoroshikattara: if it's okay -->
                 <phrase
                   ph="よろしい【計：けい】【画：かく】"
                   rom="yoroshii keikaku"
@@ -717,6 +720,7 @@
               category="mood, not-good"
               id="hazukashii-embarrassing"
             >
+                <keep_apart_from id="kusuguru-tickle" rem="ambiguity in phrases" />
                 <phrase
                   ph="【恥：は】ずかしい【失：しっ】【敗：ぱい】"
                   rom="hazukashii shippai"
@@ -754,7 +758,8 @@
               lvl="n4"
               category="happiness, mood"
               id="ureshii-glad"
-              rem="appears in GENKI2 p.24 vocab section; jisho has n3"
+              appearsIn="GENKI2 p.24"
+              rem="jisho has n3"
             >
                 <phrase
                   ph="【嬉：うれ】しそうなお【年：とし】【寄：よ】り"
@@ -791,7 +796,8 @@
               lvl="n4"
               id="dame-nogood"
               usuallyInKana="true"
-              rem="appears in 500mon q434; jisho has n3"
+              appearsIn="500mon q434"
+              rem="jisho has n3"
             >
                 <keep_apart_from id="ikenai-wrong" />
                 <phrase
@@ -829,7 +835,8 @@
               hint_de="Na-Adjektiv"
               lvl="n4"
               id="suteki-lovely"
-              rem="appears in 500mon q45; jisho has n3"
+              appearsIn="500mon q45"
+              rem="jisho has n3"
             >
                 <keep_apart_from id="kirei-pretty" />
                 <keep_apart_from id="utsukushii-lovely" />
@@ -911,7 +918,7 @@
               hint_de="Na-Adjektiv"
               lvl="n4"
               id="hen-odd"
-              rem="appears in GENKI2 L21 vocab section"
+              appearsIn="GENKI2 L21"
             >
                 <keep_apart_from id="fushigi-mysterious" />
                 <phrase
@@ -1262,7 +1269,8 @@
               hint_de="Na-Adjektiv; Nomen; Suru-Verb"
               lvl="n4"
               id="ijiwaru-malicious"
-              rem="appears in GENKI1 p.210 vocab section; jisho has n2"
+              appearsIn="GENKI1 p.210"
+              rem="jisho has n2"
             >
                 <phrase
                   ph="【意：い】【地：じ】【悪：わる】な【人：ひと】"
@@ -1293,7 +1301,8 @@
               lvl="n4"
               category="people, finances"
               id="kechi-cheapskate"
-              rem="appears in GENKI2 p.49 vocabulary section; jisho has n3 with katakana ケチ; Langenscheidt: けち geizig"
+              appearsIn="GENKI2 p.49"
+              rem="jisho has n3 with katakana ケチ; Langenscheidt: けち geizig"
             >
                 <phrase
                   ph="けちな【人：ひと】"
@@ -1446,7 +1455,7 @@
               hint_de="Nomen; Na-Adjektiv"
               lvl="n4"
               id="jiyū-freedom"
-              rem="appears in GENKI2 L22 vocab section"
+              appearsIn="GENKI2 L22"
             >
                 <phrase
                   ph="【自：じ】【由：ゆう】な【社：しゃ】【会：かい】"

@@ -55,7 +55,7 @@ val allowedOrigins = arrayOf(
     Regex("DeepL"),
     Regex("Doraemon [0-9]+, p\\.[0-9]+(| modified)"),
     Regex("Dragon Ball [0-9]+, p\\.[0-9]+(| modified)"),
-    Regex("GENKI[12](| p\\.[0-9]*)(| modified)"),
+    Regex("GENKI[12](| Workbook)(| p\\.[0-9]*)(| L[0-9]+)(| modified)"),
     Regex("Kaname Naito(| modified)"),
     Regex("Langenscheidt(| p\\.[0-9]+)"),
     Regex("Miku(| modified)"),

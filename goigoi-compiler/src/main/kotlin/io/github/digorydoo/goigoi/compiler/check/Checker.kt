@@ -4,21 +4,26 @@ import ch.digorydoo.kutils.cjk.*
 import ch.digorydoo.kutils.cjk.JLPTLevel.Companion.toJLPTLevelOrNull
 import io.github.digorydoo.goigoi.compiler.CheckFailed
 import io.github.digorydoo.goigoi.compiler.KanjiLevels
+import io.github.digorydoo.goigoi.compiler.Options
 import io.github.digorydoo.goigoi.compiler.vocab.CompilerPhraseOrSentence
 import io.github.digorydoo.goigoi.compiler.vocab.CompilerVocab
 import io.github.digorydoo.goigoi.compiler.vocab.CompilerWord
 import kotlin.math.min
 
-/**
- * Implements the checks that need to access both the vocab and the kanji index. Note that the checks that do not need
- * access to the kanji index should be implemented in PreChecks.
- */
-class PostChecks(
+class Checker(
     private val vocab: CompilerVocab,
     private val kanjiLevels: KanjiLevels,
     private val readings: Map<String, MutableSet<String>>,
+    private val options: Options,
 ) {
+    private val topicChecker = TopicChecker()
+    private val unytChecker = UnytChecker()
+    private val wordChecker = WordChecker()
+    private val wordLinkChecker = WordLinkChecker()
+    private val phraseOrSentenceChecker = PhraseOrSentenceChecker()
+
     fun check() {
+        checkVocab()
         checkSchoolYears()
         checkVisuallySimilarKanjis()
         checkRequiredManualKanjiLevels()
@@ -26,6 +31,62 @@ class PostChecks(
         checkUsuallyInKana()
         checkConsistentKanjiLevels()
         checkKanjiByFreq()
+    }
+
+    private fun checkVocab() {
+        var count = 0
+
+        for (topic in vocab.topics) {
+            try {
+                topicChecker.check(topic)
+
+                for (unyt in topic.unyts) {
+                    try {
+                        unytChecker.check(unyt, topic)
+
+                        for (section in unyt.sections) {
+                            for (word in section.words) {
+                                try {
+                                    wordChecker.check(word, unyt)
+
+                                    for (phrase in word.phrases) {
+                                        try {
+                                            phraseOrSentenceChecker.check(phrase, word, unyt)
+                                        } catch (e: Exception) {
+                                            throw CheckFailed("$phrase:\n${e.message?.prependIndent("   ")}", e)
+                                        }
+                                    }
+
+                                    for (sentence in word.sentences) {
+                                        try {
+                                            phraseOrSentenceChecker.check(sentence, word, unyt)
+                                        } catch (e: Exception) {
+                                            throw CheckFailed("$sentence:\n${e.message?.prependIndent("   ")}", e)
+                                        }
+                                    }
+
+                                    for (link in word.links) {
+                                        try {
+                                            wordLinkChecker.check(link, word, unyt, vocab)
+                                        } catch (e: Exception) {
+                                            throw CheckFailed("$link:\n${e.message?.prependIndent("   ")}", e)
+                                        }
+                                    }
+                                } catch (e: Exception) {
+                                    throw CheckFailed("$word:\n${e.message?.prependIndent("   ")}", e)
+                                }
+
+                                if (options.quiet && count++ % 400 == 0) print(".")
+                            }
+                        }
+                    } catch (e: Exception) {
+                        throw CheckFailed("$unyt:\n${e.message?.prependIndent("   ")}", e)
+                    }
+                }
+            } catch (e: Exception) {
+                throw CheckFailed("$topic:\n${e.message?.prependIndent("   ")}", e)
+            }
+        }
     }
 
     private fun checkSchoolYears() {

@@ -19,47 +19,6 @@
         <section>
             <!-- unsorted -->
             <word
-              w="【静：しず】まる"
-              rom="shizumaru"
-              tr_en="to become quiet; to calm down"
-              tr_de="still werden; ruhig werden"
-              hint_en="v.i."
-              lvl="n3"
-              category="hearing"
-              id="shizumaru-calmdown"
-              rem="jisho has n2"
-            >
-                <see id="shizuka-quiet" type="adjective" />
-                <phrase
-                  ph="【静：しず】まり【返：かえ】る"
-                  rom="shizumari-kaeru"
-                  tr_en="to fall completely silent; to become still as death"
-                  tr_de="völlig verstummen; ganz still werden"
-                  lvl="n3"
-                  origin="lib0"
-                >
-                    <ask w="【静：しず】まり" />
-                </phrase>
-                <sentence
-                  s="【嵐：あらし】が【静：しず】まった。"
-                  rom="Arashi ga shizumatta."
-                  tr_en="The storm has calmed down."
-                  tr_de="Der Sturm hat sich gelegt."
-                  lvl="n3"
-                  origin="lib0"
-                >
-                    <ask w="【静：しず】まった" />
-                </sentence>
-                <sentence
-                  s="【海：うみ】をじっと【眺：なが】めていると【私：わたし】は【気：き】が【静：しず】まる【感：かん】じがする。"
-                  rom="Umi o jitto nagamete iru to watashi wa ki ga shizumaru kanji ga suru."
-                  tr_en="When I don't move and gaze out at the sea, I feel my mind calm down."
-                  tr_de="Wenn ich still auf das Meer blicke, fühle ich mich innerlich ruhig."
-                  lvl="n3"
-                  origin="lib0"
-                />
-            </word>
-            <word
               w="【好：この】む"
               rom="konomu"
               tr_en="to like sth.; to prefer sth."
@@ -101,7 +60,8 @@
               lvl="n3"
               category="hands, not-good"
               id="naguru-hit"
-              rem="appears in GENKI2 L21 vocab section; jisho has n2"
+              appearsIn="GENKI2 L21"
+              rem="jisho has n2"
             >
                 <keep_apart_from id="butsu-hit" />
                 <keep_apart_from id="ataru-hit" />
@@ -799,7 +759,8 @@
               lvl="n3"
               category="insect"
               id="sasu-sting"
-              rem="appears in GENKI2 L21 vocab section; jisho has n2"
+              appearsIn="GENKI2 L21"
+              rem="jisho has n2"
             >
                 <see id="sasaru-pricked" type="v.i." />
                 <phrase
@@ -881,6 +842,9 @@
               id="oitsuku-catchup"
               rem="ChatGPT says 追いつく is more common than 追い付く"
             >
+                <!--
+                    similar: ついていけない (nx); appears in Dragon Ball 3, p.106
+                -->
                 <phrase
                   ph="【彼：かれ】に【追：お】いつけない"
                   rom="kare ni oi-tsukenai"
@@ -962,7 +926,7 @@
               usuallyInKana="true"
               category="transportation, not-good"
               id="hiku-runover"
-              rem="appears in GENKI2 p.225"
+              appearsIn="GENKI2 p.225"
             >
                 <!-- implicit see-also link to hiku-pull -->
                 <phrase
@@ -1049,8 +1013,9 @@
               hint_en="v.t."
               lvl="n3"
               id="odorokaseru-startle"
-              rem="appears in Doraemon 12 p.89 as odorokasu"
+              appearsIn="Doraemon 12, p.89"
             >
+                <!-- appears in Doraemon 12, p.89 as odorokasu -->
                 <see id="odoroku-besurprised" type="v.i." />
                 <keep_apart_from id="odorokasu-surprise" />
                 <keep_together id="odorokasu-surprise" />
@@ -1083,7 +1048,8 @@
               hint_en="v.t."
               lvl="n2"
               id="odorokasu-surprise"
-              rem="appears in Doraemon 12 p.89; lib0 only has the standard form 驚かせる"
+              appearsIn="Doraemon 12, p.89"
+              rem="lib0 only has the standard form 驚かせる"
               HIDDEN="true"
             >
                 <keep_apart_from id="odorokaseru-startle" />
@@ -1345,8 +1311,9 @@
               lvl="n3"
               category="motion"
               id="furu-sprinkle"
-              rem="appears in GENKI2 L21 vocab section as kana only meaning to turn down sb."
+              appearsIn="GENKI2 L21"
             >
+                <!-- appears in GENKI2 L21 vocab section in kana only meaning to turn down sb. -->
                 <keep_apart_from id="yureru-sway" />
                 <phrase
                   ph="サイコロを【振：ふ】る"
@@ -1501,7 +1468,8 @@
               lvl="n3"
               category="finances"
               id="tameru-saveupmoney"
-              rem="appears in GENKI2 L21 vocab section; jisho has nx"
+              appearsIn="GENKI2 L21"
+              rem="jisho has nx"
             >
                 <keep_apart_from id="tasu-add" />
                 <keep_apart_from id="kuwaeru-add" />
@@ -1651,7 +1619,8 @@
               lvl="n3"
               category="mood, not-good"
               id="ochikomu-feelsad"
-              rem="appears in GENKI2 p.94 vocab section; jisho has n1"
+              appearsIn="GENKI2 p.94"
+              rem="jisho has n1"
             >
                 <keep_apart_from id="ochiru-fall" />
                 <phrase
@@ -2073,7 +2042,8 @@
               tr_de="weit herum bekannt werden"
               lvl="n3"
               id="shirewataru-becomeknown"
-              rem="jisho has nx; appears in Doraemon 17, p.138"
+              appearsIn="Doraemon 17, p.138"
+              rem="jisho has nx"
             >
                 <phrase
                   ph="みんなに【知：し】れ【渡：わた】る"
@@ -2091,6 +2061,37 @@
                   lvl="n3"
                   origin="Doraemon 17, p.138"
                 />
+            </word>
+            <word
+              w="【許：ゆる】す"
+              rom="yurusu"
+              tr_en="to approve sth.; to tolerate sth.; to forgive sth."
+              tr_de="etw. gutheissen; etw. tolerieren; etw. vergeben"
+              hint_en="v.t."
+              lvl="n3"
+              category="relationships"
+              id="yurusu-permit"
+            >
+                <phrase
+                  ph="【失：しっ】【敗：ぱい】を【許：ゆる】す"
+                  rom="shippai o yurusu"
+                  tr_en="forgive so. for a failure"
+                  tr_de="jem. ein Versehen vergeben"
+                  lvl="n3"
+                  origin="self"
+                  rem="verified with ChatGPT"
+                />
+                <sentence
+                  s="そのことは【許：ゆる】せない。"
+                  rom="Sono koto wa yurusenai."
+                  tr_en="I can't tolerate this kind of thing."
+                  tr_de="Ich kann diese Sache nicht gutheissen."
+                  lvl="n3"
+                  origin="self"
+                  rem="ChatGPT insists that yurusu means 'forgive', which disagrees with jisho, lib0, Doraemon"
+                >
+                    <ask w="【許：ゆる】せない" />
+                </sentence>
             </word>
         </section>
     </unit>

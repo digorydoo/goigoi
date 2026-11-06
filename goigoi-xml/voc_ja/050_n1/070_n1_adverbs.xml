@@ -44,7 +44,7 @@
               tr_de="als Ganzes; ganz"
               lvl="n1"
               id="marugoto-wholly"
-              rem="appears in Doraemon 13, p.113 (not usable as example)"
+              appearsIn="Doraemon 13, p.113"
             >
                 <phrase
                   ph="ジャガイモ【丸：まる】ごと【一：いっ】【個：こ】"
@@ -152,12 +152,65 @@
               id="hibi-daily"
             />
             <word
+              w="じっくり"
+              rom="jikkuri"
+              tr_en="carefully; thoroughly; without rushing"
+              tr_de="genau; gründlich; ohne Eile"
+              hint_en="adverb"
+              hint_de="Adverb"
+              lvl="n1"
+              appearsIn="Dragon Ball 3, p.13"
+              id="jikkuri-thoroughly"
+            />
+
+            <!-- HIDDEN -->
+            <word
+              w="【予：あらかじ】め"
+              rom="arakajime"
+              tr_en="beforehand; in advance; ahead of time"
+              tr_de="vorher; im Voraus; vorab"
+              hint_en="adverb"
+              hint_de="Adverb"
+              usuallyInKana="true"
+              lvl="n1"
+              id="arakajime-inadvance"
+              appearsIn="Dragon Ball 3, p.30"
+              HIDDEN="true"
+            />
+            <word
+              w="【一：いっ】【切：さい】"
+              rom="issai"
+              tr_en="all; entirety; the whole"
+              tr_de="Ganzheit; das Ganze"
+              hint_en="noun; adverb"
+              hint_de="Nomen; Adverb"
+              lvl="n1"
+              id="issai-whole"
+              appearsIn="Dragon Ball 3, p.31"
+              HIDDEN="true"
+            >
+                <!-- implicit see-also link to issai-1yearold -->
+                <!-- means "absolutely not" with negative verb -->
+            </word>
+            <word
+              w="【如何：いか】にも"
+              rom="ika ni mo"
+              tr_en="indeed; really; truly; just (like); absolutely; certainly; for sure"
+              hint_en="adverb"
+              lvl="n1"
+              usuallyInKana="true"
+              hasCombinedReading="true"
+              appearsIn="Dragon Ball 3, p.18"
+              HIDDEN="true"
+            />
+            <word
               w="ちらっと"
               rom="chiratto"
               tr_en="at a glance; by accident"
               tr_de="auf einen Blick; aus Versehen"
               lvl="n1"
               id="chiratto-ataglance"
+              HIDDEN="true"
             />
             <word
               w="【一：いっ】【挙：きょ】に"
@@ -166,21 +219,8 @@
               tr_de="auf einmal"
               lvl="n1"
               id="ikkyoni-swoop"
-            />
-
-            <!-- HIDDEN -->
-            <word
-              w="【先：さき】に"
-              rom="saki ni"
-              tr_en="before; earlier than; first; ahead; beyond; away; previously; recently"
-              hint_en="adverb; noun"
-              lvl="n1"
-              id="sakini-ahead"
-              rem="appears in 500mon N3 q32 (without example)"
               HIDDEN="true"
-            >
-                <keep_apart_from id="chikagoro-lately" />
-            </word>
+            />
             <word
               w="【余：よ】【程：ほど】"
               rom="yohodo"
@@ -257,14 +297,6 @@
               HIDDEN="true"
             />
             <word
-              w="じっくり"
-              rom="jikkuri"
-              tr_en="deliberately; carefully; thoroughly; without rushing"
-              hint_en="adverb; adverb taking the 'to' particle"
-              lvl="n1"
-              HIDDEN="true"
-            />
-            <word
               w="ずばり"
               rom="zubari"
               tr_en="decisively; decidedly; boldly; once and for all; unreservedly; frankly; precisely; exactly"
@@ -302,16 +334,6 @@
               tr_en="foundation; base; basis; from the beginning; from the outset; by nature"
               hint_en="noun; adverb"
               lvl="n1"
-              HIDDEN="true"
-            />
-            <word
-              w="【如何：いか】にも"
-              rom="ika ni mo"
-              tr_en="indeed; really; truly; just (like); very; extremely; totally; terribly; absolutely; certainly; for sure"
-              hint_en="adverb"
-              lvl="n1"
-              usuallyInKana="true"
-              hasCombinedReading="true"
               HIDDEN="true"
             />
             <word
@@ -514,6 +536,7 @@
               tr_en="small number; few; minority"
               hint_en="noun; adverb"
               lvl="n1"
+              id="shōsū-few"
               HIDDEN="true"
             />
             <word

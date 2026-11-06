@@ -17,6 +17,30 @@
         <section>
             <!-- unsorted -->
             <word
+              w="【目：め】【指：ざ】す"
+              rom="mezasu"
+              tr_en="to aim at; to try for; to head for"
+              tr_de="auf etw. abzielen; etw. anstreben; etw. anpeilen"
+              hint_en="v.t."
+              lvl="n2"
+              id="mezasu-aim"
+              appearsIn="Dragon Ball 3, p.92"
+            />
+            <word
+              w="【耕：たがや】す"
+              rom="tagayasu"
+              tr_en="to till; to plough; to cultivate"
+              tr_de="ackern; pflügen; etw. anbauen"
+              hint_en="v.t."
+              lvl="n2"
+              id="tagayasu-till"
+              appearsIn="Dragon Ball 3, p.92"
+            >
+                <!--
+                    土を耕す "to till the soil" (ChatGPT)
+                -->
+            </word>
+            <word
               w="【響：ひび】く"
               rom="hibiku"
               tr_en="to reverberate; to vibrate; to make an impression"
@@ -24,7 +48,16 @@
               hint_en="v.i."
               lvl="n2"
               id="hibiku-reverberate"
-              rem="appears in Doraemon 17, p.152"
+              appearsIn="Doraemon 17, p.152"
+            />
+            <word
+              w="【揃：そろ】う"
+              rom="sorou"
+              tr_en="to be complete; to make a full set; (conditions) to be satisfied"
+              hint_en="v.i."
+              lvl="n2"
+              appearsIn="Dragon Ball 3, p.5"
+              id="sorou-complete"
             />
             <word
               w="【躓：つまず】く"
@@ -75,7 +108,7 @@
               hint_en="godan verb with ru ending; intransitive verb"
               lvl="n2"
               id="fusagaru-blocked"
-              rem="appears in 500mon N3 q26 (without examples)"
+              appearsIn="500mon N3 q26"
             >
                 <!-- antonym suggested by 500mon N3 q26 -->
                 <see id="aku-open" type="antonym" />
@@ -88,7 +121,7 @@
               hint_en="v.i."
               lvl="n2"
               id="amaru-remain"
-              rem="appears in 500mon N3 q26 (without examples)"
+              appearsIn="500mon N3 q26"
             >
                 <keep_apart_from id="nokoru-remain" />
             </word>
@@ -99,7 +132,7 @@
               hint_en="v.t."
               lvl="n2"
               id="niru-simmer"
-              rem="appears in 500mon N3 q50 (no example)"
+              appearsIn="500mon N3 q50"
             />
             <word
               w="【浮：う】かべる"
@@ -108,8 +141,10 @@
               hint_en="v.t."
               lvl="n2"
               id="ukaberu-float"
-              rem="appears in 500mon N3 q59 as 思い浮かべる・おもいうかべる (nx): to remember; to recall; to call to mind"
-            />
+              appearsIn="500mon N3 q59"
+            >
+                <!-- appears in 500mon N3 q59 as 思い浮かべる・おもいうかべる (nx): to remember; to recall; to call to mind -->
+            </word>
             <word
               w="【祭：まつ】る"
               rom="matsuru"
@@ -270,8 +305,10 @@
               lvl="n2"
               id="yoru-dueto"
               usuallyInKana="true"
-              rem="appears in GENKI2 p.117 vocab section as によると"
-            />
+              appearsIn="GENKI2 p.117"
+            >
+                <!-- appears in GENKI2 p.117 vocab section as によると -->
+            </word>
             <word
               w="【注：さ】す"
               rom="sasu"
@@ -790,7 +827,7 @@
               usuallyInKana="true"
               lvl="n2"
               id="muku-peel"
-              rem="appears in 500mon N3 q50 (no example)"
+              appearsIn="500mon N3 q50"
             >
                 <!-- バナナの皮をむく - to peel a banana (DeepL) -->
             </word>
@@ -1040,13 +1077,6 @@
               rom="fusagu"
               tr_en="to stop up; to close up; to block (up); to plug up; to shut up; to cover (ears, eyes, etc.); to close (eyes, mouth) / to stand in the way; to obstruct / to occupy; to fill up; to take up / to perform one's role; to do one's duty / to feel depressed; to be in low spirits; to mope"
               hint_en="godan verb with 'gu' ending; transitive verb / godan verb with 'gu' ending; intransitive verb"
-              lvl="n2"
-            />
-            <word
-              w="【揃：そろ】う"
-              rom="sorou"
-              tr_en="to be complete; to be all present; to make a full set; to be satisfied (of conditions) / to be equal; to be uniform; to be even; to match; to agree / to gather; to assemble; to be collected"
-              hint_en="godan verb with 'u' ending; intransitive verb"
               lvl="n2"
             />
             <word

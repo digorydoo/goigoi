@@ -19,6 +19,17 @@
         <section>
             <!-- unsorted -->
             <word
+              w="【縄：なわ】"
+              rom="nawa"
+              tr_en="rope; cord"
+              tr_de="Seil; Schnur"
+              hint_en="noun"
+              hint_de="Nomen"
+              lvl="n3"
+              id="nawa-rope"
+              appearsIn="Dragon Ball 3, p.103"
+            />
+            <word
               w="【禁：きん】【止：し】"
               rom="kinshi"
               tr_en="prohibition; inhibition; ban"
@@ -271,7 +282,7 @@
               hint_de="Nomen; Suru-Verb"
               lvl="n3"
               id="chōsa-survey"
-              rem="appears in GENKI2 L23 vocab section"
+              appearsIn="GENKI2 L23"
             >
                 <see id="sōsa-enquiry" type="closely related" />
                 <keep_apart_from id="kenkyū-research" />
@@ -425,8 +436,9 @@
               lvl="n3"
               category="government, business"
               id="kakari-incharge"
-              rem="appears in GENKI2 L20 as kakari no mono"
+              appearsIn="GENKI2 L20"
             >
+                <!-- appears in GENKI2 L20 as kakari no mono -->
                 <keep_apart_from id="kinmu-duty" />
                 <keep_apart_from id="sekinin-duty" />
                 <keep_apart_from id="yaku-role" />
@@ -687,7 +699,8 @@
               studyInContext="preferred"
               lvl="n3"
               id="sagi-fraud"
-              rem="appears in GENKI2 p.225; jisho has n1"
+              appearsIn="GENKI2 p.225"
+              rem="jisho has n1"
             >
                 <phrase
                   ph="【詐：さ】【欺：ぎ】をする"
@@ -993,7 +1006,7 @@
               hint_de="Nomen"
               lvl="n3"
               id="risō-ideal"
-              rem="appears in GENKI2 L23 vocab section"
+              appearsIn="GENKI2 L23"
             >
                 <keep_apart_from id="suijun-level" />
                 <keep_apart_from id="kakkō-shape" />
@@ -1261,7 +1274,7 @@
               lvl="n3"
               category="happiness"
               id="kōfuku-happiness"
-              rem="appears in GENKI2 p.329 kanji section"
+              appearsIn="GENKI2 p.329"
             >
                 <phrase
                   ph="【幸：こう】【福：ふく】を【求：もと】める"
@@ -1346,9 +1359,12 @@
               lvl="n3"
               category="astronomy"
               id="uchū-space"
-              rem="appears in GENKI2 L20 as uchūjin, space alien"
+              appearsIn="GENKI2 L20"
             >
                 <keep_apart_from id="supēsu-space" />
+                <!--
+                    appears in GENKI2 L20 as uchūjin, space alien
+                -->
                 <sentence
                   s="【宇：う】【宙：ちゅう】には【切：き】りがない。"
                   rom="Uchū ni wa kiri ga nai."
@@ -1367,7 +1383,7 @@
               lvl="n3"
               category="politics, people"
               id="shushō-premier"
-              rem="appears in GENKI2 p.116 vocab section"
+              appearsIn="GENKI2 p.116"
             >
                 <keep_apart_from id="daitōryō-president" />
                 <keep_apart_from id="taishi-ambassador" />
@@ -1406,7 +1422,8 @@
               tr_de="Wahrheit; Wirklichkeit; Echtheit"
               lvl="n3"
               id="makoto-truth"
-              rem="jisho has n1 for makoto, but n3 for makoto ni; appears in GENKI2 L20 vocab section as makoto ni"
+              appearsIn="GENKI2 L20"
+              rem="jisho has n1 for makoto, but n3 for makoto ni"
             >
                 <keep_apart_from id="makotoni-indeed" />
                 <keep_together id="makotoni-indeed" />
@@ -1439,7 +1456,7 @@
               lvl="n3"
               category="family"
               id="mago-grandchild"
-              rem="appears in Doraemon 0, p.27"
+              appearsIn="Doraemon 0, p.27"
             >
                 <sentence
                   s="【僕：ぼく】は【君：きみ】の【孫：まご】の【孫：まご】だよ。"
@@ -1496,18 +1513,6 @@
             >
                 <keep_apart_from id="ai-love" />
                 <keep_apart_from id="koi-love" />
-            </word>
-            <word
-              w="【収：しゅう】【入：にゅう】"
-              rom="shūnyū"
-              tr_en="income; revenue"
-              tr_de="Einkommen; Einnahmen"
-              lvl="n3"
-              category="business, finances"
-              id="shūnyū-income"
-            >
-                <keep_apart_from id="kyūryō-salary" />
-                <keep_apart_from id="chingin-wages" />
             </word>
             <word
               w="【好：この】み"

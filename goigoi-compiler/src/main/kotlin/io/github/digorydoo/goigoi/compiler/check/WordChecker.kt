@@ -1,7 +1,8 @@
-package io.github.digorydoo.goigoi.compiler.check.prechecks
+package io.github.digorydoo.goigoi.compiler.check
 
 import ch.digorydoo.kutils.cjk.*
 import io.github.digorydoo.goigoi.compiler.CheckFailed
+import io.github.digorydoo.goigoi.compiler.allowedOrigins
 import io.github.digorydoo.goigoi.compiler.checkRomaji
 import io.github.digorydoo.goigoi.compiler.vocab.CompilerUnyt
 import io.github.digorydoo.goigoi.compiler.vocab.CompilerWord
@@ -17,22 +18,14 @@ class WordChecker {
 
     fun check(word: CompilerWord, unyt: CompilerUnyt) {
         @Suppress("SimplifyBooleanWithConstants")
-        require(KANJI_MAX_LENGTH <= MAX_NUM_CHARS_IN_ANSWER_WHEN_STUDY_IN_CONTEXT_NOT_REQUIRED)
-
-        @Suppress("SimplifyBooleanWithConstants")
-        require(KANJI_MAX_LENGTH <= MAX_NUM_CHARS_IN_ANSWER_WHEN_STUDY_IN_CONTEXT_PREFERRED)
-
-        @Suppress("SimplifyBooleanWithConstants")
-        require(KANJI_MAX_LENGTH <= MAX_NUM_CHARS_IN_ANSWER_WHEN_STUDY_IN_CONTEXT_REQUIRED)
-
-        @Suppress("SimplifyBooleanWithConstants")
-        require(KANA_MAX_LENGTH <= MAX_NUM_CHARS_IN_ANSWER_WHEN_STUDY_IN_CONTEXT_NOT_REQUIRED)
-
-        @Suppress("SimplifyBooleanWithConstants")
-        require(KANA_MAX_LENGTH <= MAX_NUM_CHARS_IN_ANSWER_WHEN_STUDY_IN_CONTEXT_PREFERRED)
-
-        @Suppress("SimplifyBooleanWithConstants")
-        require(KANA_MAX_LENGTH <= MAX_NUM_CHARS_IN_ANSWER_WHEN_STUDY_IN_CONTEXT_REQUIRED)
+        run {
+            require(KANJI_MAX_LENGTH <= MAX_NUM_CHARS_IN_ANSWER_WHEN_STUDY_IN_CONTEXT_NOT_REQUIRED)
+            require(KANJI_MAX_LENGTH <= MAX_NUM_CHARS_IN_ANSWER_WHEN_STUDY_IN_CONTEXT_PREFERRED)
+            require(KANJI_MAX_LENGTH <= MAX_NUM_CHARS_IN_ANSWER_WHEN_STUDY_IN_CONTEXT_REQUIRED)
+            require(KANA_MAX_LENGTH <= MAX_NUM_CHARS_IN_ANSWER_WHEN_STUDY_IN_CONTEXT_NOT_REQUIRED)
+            require(KANA_MAX_LENGTH <= MAX_NUM_CHARS_IN_ANSWER_WHEN_STUDY_IN_CONTEXT_PREFERRED)
+            require(KANA_MAX_LENGTH <= MAX_NUM_CHARS_IN_ANSWER_WHEN_STUDY_IN_CONTEXT_REQUIRED)
+        }
 
         // Restrictions for custom word ids
 
@@ -93,12 +86,53 @@ class WordChecker {
             }
         }
 
-        // Check that hidden words must be additionally marked in rem
+        // Check that appearsIn uses the known origins
 
-        if (word.remark.contains("HIDDEN")) {
-            if (!word.hidden) {
-                throw CheckFailed("Remark contains HIDDEN, but word's hidden flag is not set!")
+        word.appearsIn.forEach { appearsIn ->
+            if (appearsIn.isEmpty() || !allowedOrigins.any { it.matches(appearsIn) }) {
+                val msg = "   " + allowedOrigins.joinToString("\n   ")
+                throw CheckFailed(
+                    "appearsIn ($appearsIn) should be a semicolon-separated list of the allowed origins\n${msg}"
+                )
             }
+
+            val allowedOrigins = arrayOf("500mon", "Dragon Ball", "Doraemon", "GENKI")
+
+            if (!allowedOrigins.any { appearsIn.contains(it) }) {
+                throw CheckFailed("Origin $appearsIn is intended for phrase and sentences, not words")
+            }
+
+            // The appearsIn information is intended for showing in the bottom sheet (even though not yet
+            // implemented), and therefore should not contain any English elements or technical flags.
+
+            if (appearsIn.contains("modified")) {
+                throw CheckFailed("appearsIn ($appearsIn) should not use the 'modified' flag")
+            }
+        }
+
+        // Check that "appears in" is expressed by `appearsIn` rather than `rem`
+
+        val appearsInLikeRemarks = arrayOf(
+            "appears in",
+            "appearing in",
+            "found in",
+            "find it in",
+        )
+
+        if (word.appearsIn.isEmpty() && appearsInLikeRemarks.any { word.remark.lowercase().contains(it) }) {
+            throw CheckFailed("Express 'appears in' or 'found in' with 'appearsIn' attribute rather than remark!")
+        }
+
+        if (word.remark.isNotEmpty()) {
+            word.remark.split(';')
+                .map { it.trim() }
+                .forEach { part ->
+                    if (allowedOrigins.any { it.matches(part) }) {
+                        throw CheckFailed(
+                            "Remark contains a part that looks like an origin; use appearsIn instead: $part"
+                        )
+                    }
+                }
         }
 
         // Check that remark and hints are not confused
@@ -345,7 +379,7 @@ class WordChecker {
             }
         }
 
-        // The flag crossDict must be set if and only if dict is not contained in primary form
+        // The flag crossDict must be set if and only if dictionaryWord is not contained in primary form
 
         if (word.dictionaryWord.isEmpty() || word.dictionaryWord == "-") {
             if (word.crossDict) {
@@ -432,7 +466,7 @@ class WordChecker {
                         true -> word.kana.length <= maxNumCharsInAnswer
                         false -> phrase.wordFormToAsk.kana.length <= maxNumCharsInAnswer
                     }
-                // FIXME we should check max level of kanji, but KanjiIndex is not available during pre-checks
+                // FIXME we should check max level of kanji
                 val canAskKanji = when (phrase.wordFormToAsk.isEmpty()) {
                     true -> word.kanji.length <= maxNumCharsInAnswer
                     false -> phrase.wordFormToAsk.kanji.length <= maxNumCharsInAnswer
@@ -478,7 +512,7 @@ class WordChecker {
                     true -> word.kana.length <= maxNumCharsInAnswer
                     false -> sentence.wordFormToAsk.kana.length <= maxNumCharsInAnswer
                 }
-                // FIXME we should check max level of kanji, but KanjiIndex is not available during pre-checks
+                // FIXME we should check max level of kanji
                 val canAskKanji = when (sentence.wordFormToAsk.isEmpty()) {
                     true -> word.kanji.length <= maxNumCharsInAnswer
                     false -> sentence.wordFormToAsk.kanji.length <= maxNumCharsInAnswer
@@ -521,17 +555,6 @@ class WordChecker {
 
         if (word.remark.contains("http")) {
             throw CheckFailed("Remark should not contain any hrefs, use href instead: ${word.remark}")
-        }
-
-        // This is basically a unit test for joinFurigana based on the words of Goigoi
-
-        val furigana = joinFurigana(word.primaryForm.kanji, word.primaryForm.kana)
-
-        require(furigana.kanji == word.primaryForm.kanji) {
-            "Bug in joinFurigana: ${furigana.kanji} != ${word.primaryForm.kanji}"
-        }
-        require(furigana.kana == word.primaryForm.kana) {
-            "Bug in joinFurigana: ${furigana.kana} != ${word.primaryForm.kana}"
         }
     }
 

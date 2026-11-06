@@ -62,7 +62,8 @@
               lvl="n3"
               category="fashion"
               id="tokasu-comb"
-              rem="appears in GENKI2 p.117 vocab section; jisho has nx"
+              appearsIn="GENKI2 p.117"
+              rem="jisho has nx"
             >
                 <see id="kushi-comb" type="closely related" />
                 <accept w="梳く" as="correct-for-translation" rem="verified with ChatGPT" />
@@ -137,6 +138,55 @@
                   rem="verified with ChatGPT"
                 >
                     <ask w="【活：かっ】【気：き】づき" />
+                </sentence>
+            </word>
+            <word
+              w="【結：むす】ぶ"
+              rom="musubu"
+              tr_en="to tie; to bind; to connect"
+              tr_de="binden; schnüren; verbinden"
+              lvl="n3"
+              category="diy, hands"
+              id="musubu-tie"
+            >
+                <keep_apart_from id="kumu-puttogether" />
+                <keep_apart_from id="tsunagu-link" />
+                <phrase
+                  ph="【点：てん】と【点：てん】を【線：せん】で【結：むす】ぶ"
+                  rom="ten to ten o sen de musubu"
+                  tr_en="to connect the points with a line"
+                  tr_de="die Punkte mit einer Linie verbinden"
+                  lvl="n3"
+                  origin="ChatGPT"
+                />
+                <phrase
+                  ph="【結：むす】び【目：め】"
+                  rom="musubi-me"
+                  tr_en="a knot"
+                  tr_de="ein Knoten"
+                  lvl="n3"
+                  origin="ChatGPT"
+                  rem="jisho has nx"
+                >
+                    <ask w="【結：むす】び" />
+                </phrase>
+                <phrase
+                  ph="【実：み】を【結：むす】ぶ"
+                  rom="mi o musubu"
+                  tr_en="to bear fruit"
+                  tr_de="Früchte bringen"
+                  lvl="n3"
+                  origin="ChatGPT"
+                />
+                <sentence
+                  s="すべての【努：ど】【力：りょく】は【実：み】を【結：むす】ばなかった。"
+                  rom="Subete no doryoku wa mi o musubanakatta."
+                  tr_en="All the efforts did not bear fruit."
+                  tr_de="Alle Anstrengungen brachten keine Früchte."
+                  lvl="n3"
+                  origin="ChatGPT"
+                >
+                    <ask w="【結：むす】ばなかった" />
                 </sentence>
             </word>
             <word
@@ -306,33 +356,6 @@
                 </sentence>
             </word>
             <word
-              w="【沈：しず】む"
-              rom="shizumu"
-              tr_en="to sink; to go under; to submerge"
-              tr_de="sinken; untergehen; untertauchen"
-              hint_en="v.i."
-              lvl="n3"
-              category="directions"
-              id="shizumu-sink"
-            >
-                <phrase
-                  ph="【海：うみ】に【沈：しず】む"
-                  rom="umi ni shizumu"
-                  tr_en="to sink in the sea"
-                  tr_de="im Meer untergehen"
-                  lvl="n3"
-                  origin="lib0"
-                />
-                <sentence
-                  s="【船：ふね】が【沈：しず】むと、ネズミは【逃：に】げ【出：だ】す。"
-                  rom="Fune ga shizumu to, nezumi wa nigedasu."
-                  tr_en="When the ship sinks, the rats flee."
-                  tr_de="Wenn das Schiff sinkt, fliehen die Ratten."
-                  lvl="n3"
-                  origin="ChatGPT"
-                />
-            </word>
-            <word
               w="【届：とど】く"
               rom="todoku"
               tr_en="to be delivered; (a letter) arrives"
@@ -389,7 +412,7 @@
               lvl="n3"
               category="general"
               id="awaseru-join"
-              rem="appears in 500mon q187"
+              appearsIn="500mon q187"
             >
                 <see id="au-match" type="v.i." />
                 <phrase
@@ -429,7 +452,7 @@
               lvl="n3"
               category="gastronomy, garden"
               id="sosogu-water"
-              rem="appears in GENKI2 p.286 kanji section"
+              appearsIn="GENKI2 p.286"
             >
                 <keep_apart_from id="ireru-insert" />
                 <keep_apart_from id="tsugu-pour" />
@@ -986,7 +1009,8 @@
               lvl="n3"
               category="hobby, diy"
               id="amu-toknit"
-              rem="appears in GENKI2 p.25 vocab section; jisho has n2"
+              appearsIn="GENKI2 p.25"
+              rem="jisho has n2"
             >
                 <see id="amimono-knitting" type="closely related" />
                 <keep_apart_from id="oru-weave" />
@@ -1095,7 +1119,8 @@
               lvl="n3"
               category="fashion"
               id="kigaeru-changeclothes"
-              rem="appears in GENKI2 L21 vocab section; jisho has nx"
+              appearsIn="GENKI2 L21"
+              rem="jisho has nx"
             >
                 <phrase
                   ph="【着：き】【替：が】えるために【家：いえ】へ【帰：かえ】る"
@@ -1133,7 +1158,7 @@
               lvl="n3"
               category="crime, not-good"
               id="korosu-kill"
-              rem="appears in GENKI2 p.225"
+              appearsIn="GENKI2 p.225"
             >
                 <phrase
                   ph="【動：どう】【物：ぶつ】を【殺：ころ】す"
@@ -1355,7 +1380,8 @@
               lvl="n3"
               category="motion"
               id="chikadzuku-approach"
-              rem="appears in Doraemon 7, p.76; jisho has n1, but n5 for 近い, n4 for 付く"
+              appearsIn="Doraemon 7, p.76"
+              rem="jisho has n1, but n5 for 近い, n4 for 付く"
             >
                 <see id="chikadzukeru-bringnear" type="v.t." />
                 <phrase
@@ -1890,7 +1916,8 @@
               lvl="n3"
               category="work, relationships"
               id="mataseru-keepwaiting"
-              rem="appears in GENKI2 L20 vocab section; jisho has nx, but n2 for o-matase shimashita"
+              appearsIn="GENKI2 L20"
+              rem="jisho has nx, but n2 for o-matase shimashita"
             >
                 <keep_apart_from id="omataseshimashita-thx4waiting" />
                 <keep_together id="omataseshimashita-thx4waiting" />
@@ -1924,53 +1951,6 @@
             >
                 <keep_apart_from id="mataseru-keepwaiting" />
                 <keep_together id="mataseru-keepwaiting" />
-            </word>
-            <word
-              w="【高：たか】める"
-              rom="takameru"
-              tr_en="to heighten; to boost; to elevate"
-              tr_de="höher machen; erhöhen; steigern"
-              hint_en="v.t."
-              lvl="n3"
-              category="general"
-              id="takameru-raise"
-              rem="jisho has n2"
-            >
-                <see id="takai-expensive" type="adjective" />
-                <see id="takamaru-rise" type="v.i." />
-                <keep_apart_from id="sasu-raise" />
-                <keep_apart_from id="ageru-raise" />
-                <keep_apart_from id="kau-raise" />
-                <keep_apart_from id="sodateru-makegrow" />
-                <!--
-                    Acc. to ChatGPT, 上げる is broad and versatile,
-                    while 高める is usu. about quality, intensity, awareness, reputation, motivation.
-                -->
-                <phrase
-                  ph="【人：にん】【気：き】を【高：たか】める"
-                  rom="ninki o takameru"
-                  tr_en="to boost the popularity of sth."
-                  tr_de="die Beliebtheit von etw. steigern"
-                  lvl="n3"
-                  origin="self"
-                  rem="verified with ChatGPT"
-                />
-                <phrase
-                  ph="【意：い】【識：しき】を【高：たか】める"
-                  rom="ishiki o takameru"
-                  tr_en="to raise the awareness of sth."
-                  tr_de="das Bewusstsein für etw. fördern"
-                  lvl="n3"
-                  origin="ChatGPT"
-                />
-                <sentence
-                  s="【環：かん】【境：きょう】【問：もん】【題：だい】への【関：かん】【心：しん】を【高：たか】めるために、さまざまな【取：と】り【組：く】みが【行：おこな】われている。"
-                  rom="Kankyō mondai e no kanshin o takameru tame ni, samazama na tori-kumi ga okonawarete iru."
-                  tr_en="Various initiatives are being carried out to raise awareness in environmental issues."
-                  tr_de="Verschiedene Initiativen sind im Begriff, durchgeführt zu werden, um das Bewusstsein für Umweltsprobleme zu fördern."
-                  lvl="n3"
-                  origin="ChatGPT"
-                />
             </word>
             <word
               w="【代：か】える"
@@ -2185,6 +2165,47 @@
                 <keep_apart_from id="kawaru-takeover" />
                 <keep_together id="kawaru-takeover" />
                 <keep_apart_from id="utsuru-movehouse" />
+            </word>
+            <word
+              w="【静：しず】まる"
+              rom="shizumaru"
+              tr_en="to become quiet; to calm down"
+              tr_de="still werden; ruhig werden"
+              hint_en="v.i."
+              lvl="n3"
+              category="hearing"
+              id="shizumaru-calmdown"
+              rem="jisho has n2"
+            >
+                <see id="shizuka-quiet" type="adjective" />
+                <phrase
+                  ph="【静：しず】まり【返：かえ】る"
+                  rom="shizumari-kaeru"
+                  tr_en="to fall completely silent; to become still as death"
+                  tr_de="völlig verstummen; ganz still werden"
+                  lvl="n3"
+                  origin="lib0"
+                >
+                    <ask w="【静：しず】まり" />
+                </phrase>
+                <sentence
+                  s="【嵐：あらし】が【静：しず】まった。"
+                  rom="Arashi ga shizumatta."
+                  tr_en="The storm has calmed down."
+                  tr_de="Der Sturm hat sich gelegt."
+                  lvl="n3"
+                  origin="lib0"
+                >
+                    <ask w="【静：しず】まった" />
+                </sentence>
+                <sentence
+                  s="【海：うみ】をじっと【眺：なが】めていると【私：わたし】は【気：き】が【静：しず】まる【感：かん】じがする。"
+                  rom="Umi o jitto nagamete iru to watashi wa ki ga shizumaru kanji ga suru."
+                  tr_en="When I don't move and gaze out at the sea, I feel my mind calm down."
+                  tr_de="Wenn ich still auf das Meer blicke, fühle ich mich innerlich ruhig."
+                  lvl="n3"
+                  origin="lib0"
+                />
             </word>
         </section>
     </unit>

@@ -15,31 +15,38 @@ import io.github.digorydoo.kokuban.ttyYellow
 
 class CompilerWord {
     var id = ""
+    var hasCustomId = false
+
     var primaryForm = FuriganaString()
     val kanji: String get() = primaryForm.kanji
     val kana: String get() = primaryForm.kana
     var romaji = ""
     var translation = IntlString()
-    var dictionaryWord = ""
+
     var hint = IntlString()
     var hint2: WordHint? = null
+
     var level: JLPTLevel? = null
     var deLangenscheidt = ""
-    var href = ""
-    var remark = ""
-    var hasCustomId = false
     var studyInContext = StudyInContextKind.NOT_REQUIRED
     var usuallyInKana = false
     var hidden = false
     var common: Boolean? = null // corresponds to jisho's common word flag (true=green, null=our XML lacks the flag)
-    var crossDict = false
     var hasCombinedReading = false
     var fileName = ""
+    var remark = ""
+
+    var dictionaryWord = ""
+    var crossDict = false
+
+    var href = ""
+    val appearsIn = mutableListOf<String>()
+
+    val acceptableAnswers = mutableListOf<AcceptableAnswer>()
     val phrases = mutableListOf<CompilerPhraseOrSentence>()
     val sentences = mutableListOf<CompilerPhraseOrSentence>()
     val links = mutableListOf<CompilerWordLink>()
     val cats = mutableSetOf<WordCategory>()
-    val acceptableAnswers = mutableListOf<AcceptableAnswer>()
 
     override fun toString() =
         "Word " + id.ifEmpty { romaji }.ifEmpty { translation.en }.ifEmpty { kana }.ifEmpty { kanji }

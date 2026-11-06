@@ -110,7 +110,8 @@
               hint_de="Nomen"
               lvl="n3"
               id="kekka-result"
-              rem="appears in GENKI2 L23 vocab section; ChatGPT disagrees jisho and says it isn't a suru verb"
+              appearsIn="GENKI2 L23"
+              rem="ChatGPT disagrees jisho and says it isn't a suru verb"
             >
                 <!-- 結果を発表する - kekka o happyō suru - to announce the results (ChatGPT) -->
                 <!-- すごい結果 (sugoi kekka) – "remarkable achievement" (ChatGPT) -->
@@ -339,7 +340,7 @@
               lvl="n3"
               category="talking, not-good"
               id="monku-complaint"
-              rem="appears in GENKI2 L21 vocab section"
+              appearsIn="GENKI2 L21"
             >
                 <keep_apart_from id="uttaeru-complain" />
                 <phrase
@@ -511,7 +512,7 @@
               lvl="n3"
               category="going-out"
               id="tetsuya-stayup"
-              rem="appears in GENKI2 L22 vocab section"
+              appearsIn="GENKI2 L22"
             >
                 <phrase
                   ph="よく【徹：てつ】【夜：や】する"
@@ -544,9 +545,10 @@
               tr_en="tuition; course fee"
               tr_de="Studiengebühr; Schulgeld"
               lvl="n3"
-              rem="appears in 500mon q292; appears in GENKI2 L21 vocab section; jisho has nx"
               category="education"
               id="jugyōryō-tuition"
+              appearsIn="500mon q292; GENKI2 L21"
+              rem="jisho has nx"
             >
                 <keep_apart_from id="shōgakukin-scholarship" />
                 <phrase
@@ -576,7 +578,7 @@
               lvl="n3"
               id="aite-companion"
               category="people"
-              rem="appears in GENKI2 L22 vocab section"
+              appearsIn="GENKI2 L22"
             >
                 <keep_apart_from id="otsure-companion" />
                 <keep_apart_from id="dōryō-coworker" />
@@ -671,7 +673,7 @@
               tr_de="Zaubertrick; Zauberei; Illusion"
               lvl="n3"
               id="tejina-conjuring"
-              rem="appears in Doraemon 0, p.28"
+              appearsIn="Doraemon 0, p.28"
             >
                 <phrase
                   ph="【手：て】【品：じな】【師：し】"
@@ -843,7 +845,7 @@
               lvl="n3"
               category="crime"
               id="gōtō-robber"
-              rem="appears in GENKI2 p.225"
+              appearsIn="GENKI2 p.225"
             >
                 <keep_apart_from id="dorobō-thief" />
                 <phrase
@@ -873,7 +875,7 @@
               hint_de="Nomen; Suru-Verb"
               lvl="n3"
               id="sansei-approval"
-              rem="appears in GENKI2 L22 vocab section"
+              appearsIn="GENKI2 L22"
             >
                 <see id="hantai-resistance" type="antonym" />
                 <keep_apart_from id="ōjiru-accept" />
@@ -1152,9 +1154,10 @@
               lvl="n3"
               category="formal"
               id="suisen-recommendation"
-              rem="appears in GENKI2 p.94 vocab section as suisenjō"
+              appearsIn="GENKI2 p.94"
             >
                 <!--
+                    appears in GENKI2 p.94 vocab section as suisenjō
                     suisen is more formal than o-susume and often used for written recommendations or endorsements
                 -->
                 <keep_apart_from id="osusume-recommend" />
@@ -1186,7 +1189,7 @@
               studyInContext="preferred"
               lvl="n3"
               id="muda-waste"
-              rem="appears in 500mon N3 q42 and Doraemon 13, p.190"
+              appearsIn="500mon N3 q42; Doraemon 13, p.190"
             >
                 <keep_apart_from id="oshaberi-gossip" />
                 <keep_apart_from id="uwasa-rumour" />
@@ -1270,10 +1273,13 @@
               hint_en="noun; suru verb; na-adjective"
               hint_de="Nomen; Suru-Verb; Na-Adjektiv"
               lvl="n3"
-              rem="appears in GENKI2 p.286 kanji section as 水不足 mizubusoku;
-                appears in Doraemon 14, p.94 as 練習不足・れんしゅうぶそく"
+              appearsIn="GENKI2 p.286; Doraemon 14, p.94"
               id="fusoku-shortage"
             >
+                <!--
+                    appears in GENKI2 p.286 kanji section as 水不足 mizubusoku;
+                    appears in Doraemon 14, p.94 as 練習不足・れんしゅうぶそく
+                -->
                 <phrase
                   ph="【寝：ね】【不：ぶ】【足：そく】"
                   rom="nebusoku"
@@ -1640,7 +1646,7 @@
               lvl="n3"
               category="not-good"
               id="fukō-misfortune"
-              rem="appears in GENKI2 p.329 kanji section"
+              appearsIn="GENKI2 p.329"
             >
                 <keep_apart_from id="higeki-tragedy" />
                 <phrase
@@ -1675,8 +1681,10 @@
               tr_de="Zuverlässigkeit; Abhängigkeit"
               lvl="n3"
               id="tayori-reliance"
-              rem="jisho has nx, but n3 for tayoru; appears in Doraemon 0, p.25 as tayori nai"
+              appearsIn="Doraemon 0, p.25"
+              rem="jisho has nx, but n3 for tayoru"
             >
+                <!-- appears in Doraemon 0, p.25 as tayori nai -->
                 <see id="tayoru-relyon" type="verb" />
                 <phrase
                   ph="【頼：たよ】りない"
@@ -1874,6 +1882,7 @@
             >
                 <keep_apart_from id="kata-way" />
                 <keep_apart_from id="shikata-method" />
+                <keep_apart_from id="shiki-ceremony" />
                 <phrase
                   ph="【確：たし】かな【方：ほう】【法：ほう】"
                   rom="tashika na hōhō"

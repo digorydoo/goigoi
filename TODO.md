@@ -8,8 +8,6 @@
 
 * SHOW_PHRASE_ASK_WORD_KANJI should show kana as a second step (kamawanai)
 
------
-
 * When there is at least one phrase, sentences should not be shown before at least one phrase has been shown
 
 * Save and restore state when orientation changes in ProgStudyActivty

@@ -507,7 +507,7 @@
               hint_de="Adverb"
               lvl="n5"
               id="sukoshi-alittle"
-              rem="appears in GENKI2 L21 vocab section"
+              appearsIn="GENKI2 L21"
             >
                 <!-- 少ない cannot stand in front of a noun; instead, 少しの is used. -->
                 <see id="sukunai-few" type="closely related" />
@@ -1043,6 +1043,10 @@
               lvl="n5"
               id="saki-prior"
             >
+                <keep_apart_from id="saikin-recent" />
+                <keep_apart_from id="chikagoro-lately" />
+                <keep_apart_from id="sakini-ahead" />
+                <keep_together id="sakini-ahead" />
                 <phrase
                   ph="【鉛：えん】【筆：ぴつ】の【先：さき】"
                   rom="enpitsu no saki"
@@ -1059,6 +1063,15 @@
                   lvl="n5"
                   origin="self"
                   rem="verified with jisho and ChatGPT; jisho has nx, but n5 for ryokō, saki"
+                />
+                <phrase
+                  ph="【先：さき】に"
+                  rom="saki ni"
+                  tr_en="before; first; recently"
+                  tr_de="vorher; zuerst; kürzlich"
+                  lvl="n4"
+                  origin="500mon N3 q32"
+                  rem="jisho has n1"
                 />
                 <sentence
                   s="お【先：さき】に。"
@@ -1077,6 +1090,20 @@
                   lvl="n5"
                   origin="lib0"
                 />
+            </word>
+            <word
+              w="【先：さき】に"
+              rom="saki ni"
+              tr_en="before; first; recently"
+              hint_en="adverb; noun"
+              lvl="n1"
+              id="sakini-ahead"
+              appearsIn="500mon N3 q32"
+              HIDDEN="true"
+            >
+                <keep_apart_from id="chikagoro-lately" />
+                <keep_apart_from id="saki-prior" />
+                <keep_together id="saki-prior" />
             </word>
         </section>
     </unit>

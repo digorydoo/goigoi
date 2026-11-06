@@ -266,6 +266,7 @@
                 <keep_apart_from id="konogoro-nowadays" />
                 <keep_apart_from id="sakini-ahead" />
                 <keep_apart_from id="sendatte-otherday" />
+                <keep_apart_from id="saki-prior" />
             </word>
             <word
               w="【真：ま】【逆：さか】"
@@ -324,6 +325,42 @@
 
             <!-- HIDDEN -->
             <word
+              w="【何：いず】れ"
+              rom="izure"
+              tr_en="where; which; who; anyhow"
+              tr_de="wo; welche(r); wer; irgendwie"
+              hint_en="pronoun; adverb"
+              hint_de="Pronomen; Adverb"
+              lvl="n3"
+              usuallyInKana="true"
+              HIDDEN="true"
+              id="izure-who"
+              appearsIn="Dragon Ball 3, p.99"
+            />
+            <word
+              w="【再：ふたた】び"
+              rom="futatabi"
+              tr_en="again; once more; a second time"
+              tr_de="nochmals; einmal mehr; ein zweites Mal"
+              hint_en="adverb"
+              hint_de="Adverb"
+              lvl="n3"
+              appearsIn="Dragon Ball 3, p.5"
+              id="futatabi-again"
+              HIDDEN="true"
+            />
+            <word
+              w="【共：とも】に"
+              rom="tomo ni"
+              tr_en="together; jointly; at the same time"
+              tr_de="zusammen; vereint; gleichzeitig"
+              hint_en="adverb"
+              lvl="n3"
+              id="tomoni-jointly"
+              appearsIn="Dragon Ball 3, p.20"
+              HIDDEN="true"
+            />
+            <word
               w="お【互：たが】い"
               rom="o-tagai"
               tr_en="each other; one another; mutual"
@@ -339,9 +376,11 @@
               hint_en="noun; adverb"
               lvl="n3"
               id="nochi-later"
-              rem="appears in 500mon N3 q32 as nochi-hodo (with example)"
+              appearsIn="500mon N3 q32"
               HIDDEN="true"
-            />
+            >
+                <!-- appears in 500mon N3 q32 as nochi-hodo (with example) -->
+            </word>
             <word
               w="【略：ほぼ】"
               rom="hobo"
@@ -411,15 +450,6 @@
               HIDDEN="true"
             />
             <word
-              w="【再：ふたた】び"
-              rom="futatabi"
-              tr_en="again; once more; a second time"
-              hint_en="adverb"
-              lvl="n3"
-              id="futatabi-again"
-              HIDDEN="true"
-            />
-            <word
               w="【唯：ゆい】【一：いつ】"
               rom="yuiitsu"
               tr_en="only; sole; unique"
@@ -452,15 +482,6 @@
               tr_de="irgend etwas; kein bisschen"
               hint_en="expression; adverb"
               lvl="n3"
-              HIDDEN="true"
-            />
-            <word
-              w="【何：いず】れ"
-              rom="izure"
-              tr_en="where; which; who; anyway; anyhow; at any rate; sooner or later; one of these days"
-              hint_en="adverb; pronoun"
-              lvl="n3"
-              usuallyInKana="true"
               HIDDEN="true"
             />
             <word
@@ -527,14 +548,6 @@
               w="【単：たん】に"
               rom="tan ni"
               tr_en="simply; merely; only; solely"
-              hint_en="adverb"
-              lvl="n3"
-              HIDDEN="true"
-            />
-            <word
-              w="【共：とも】に"
-              rom="tomo ni"
-              tr_en="together; jointly / at the same time; with; as ...; including; along with / both"
               hint_en="adverb"
               lvl="n3"
               HIDDEN="true"

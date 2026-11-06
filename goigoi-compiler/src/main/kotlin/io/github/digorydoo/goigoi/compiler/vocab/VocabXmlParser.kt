@@ -394,6 +394,7 @@ class VocabXmlParser {
             checkAttributes(
                 root,
                 arrayOf(
+                    "appearsIn",
                     "category",
                     "common",
                     "crossDict",
@@ -497,7 +498,6 @@ class VocabXmlParser {
                 translation = IntlString().apply { getMandatoryAttr(root, "tr", this) }
                 hint = theHint
                 hint2 = theHint2
-                href = getOptionalAttr(root, "href") ?: ""
                 level = JLPTLevel.fromStringOrNull(getOptionalAttr(root, "lvl") ?: "")
                 deLangenscheidt = getOptionalAttr(root, "Langenscheidt") ?: ""
                 remark = getOptionalAttr(root, "rem") ?: ""
@@ -509,6 +509,11 @@ class VocabXmlParser {
                 common = getBooleanAttrOrNull(root, "common")
                 crossDict = getBooleanAttr(root, "crossDict")
                 hasCombinedReading = getBooleanAttr(root, "hasCombinedReading")
+                href = getOptionalAttr(root, "href") ?: ""
+            }
+
+            getOptionalAttr(root, "appearsIn")?.split(";")?.forEach { appearsIn ->
+                word.appearsIn.add(appearsIn.trim())
             }
 
             errorCtx = "$word"

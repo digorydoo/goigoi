@@ -27,7 +27,7 @@
               lvl="n2"
               category="general, finances"
               id="tsubureru-collapse"
-              rem="appears in 500mon N3 q44"
+              appearsIn="500mon N3 q44"
             >
                 <phrase
                   ph="【箱：はこ】が【潰：つぶ】れる"
@@ -73,7 +73,7 @@
               lvl="n2"
               category="general, maths"
               id="fuyasu-increasesth"
-              rem="appears in Doraemon 17, p.174"
+              appearsIn="Doraemon 17, p.174"
             >
                 <see id="fueru-increase" type="v.i." />
                 <keep_apart_from id="masu-grow" />
@@ -87,7 +87,7 @@
               hint_en="v.t."
               lvl="n2"
               id="kubaru-distribute"
-              rem="appears in GENKI2 p.329 kanji section"
+              appearsIn="GENKI2 p.329"
             >
                 <keep_apart_from id="okuru-give" />
                 <!--
@@ -104,7 +104,7 @@
               lvl="n2"
               category="looking"
               id="nozoku-peakinto"
-              rem="appears in Doraemon 17, p.80"
+              appearsIn="Doraemon 17, p.80"
             />
             <word
               w="【騙：だま】す"
@@ -115,8 +115,13 @@
               lvl="n2"
               id="damasu-cheat"
               usuallyInKana="true"
-              rem="appears in GENKI2 p.225 in hiragana; marked as usuallyInKana, because kanji is nx"
-            />
+              appearsIn="GENKI2 p.225"
+            >
+                <!--
+                    appears in GENKI2 p.225 in hiragana;
+                    marked as usuallyInKana, because kanji is nx
+                -->
+            </word>
             <word
               w="【重：かさ】ねる"
               rom="kasaneru"
@@ -125,7 +130,7 @@
               hint_en="v.t."
               lvl="n2"
               id="kasaneru-pileup"
-              rem="appears in GENKI2 p.328 kanji section"
+              appearsIn="GENKI2 p.328"
             />
             <word
               w="【狙：ねら】う"
@@ -135,11 +140,31 @@
               hint_en="v.t."
               lvl="n2"
               id="nerau-aim"
-              rem="appears in Doraemon 17, p.175"
+              appearsIn="Doraemon 17, p.175"
             >
                 <see id="nerai-aim" type="noun" />
                 <keep_apart_from id="nerai-aim" />
             </word>
+            <word
+              w="【味：あじ】わう"
+              rom="ajiwau"
+              tr_en="to taste; to savour; to appreciate"
+              tr_de="schmecken; kosten; geniessen"
+              lvl="n2"
+              category="cooking"
+              id="ajiwau-savour"
+            />
+            <word
+              w="【干：ほ】す"
+              rom="hosu"
+              tr_en="to dry; to air"
+              tr_de="trocknen; zum Trocknen aufhängen"
+              hint_en="e.g. laundry"
+              hint_de="z.B. Wäsche"
+              lvl="n2"
+              category="cleaning, home"
+              id="hosu-toair"
+            />
             <word
               w="【伝：つた】わる"
               rom="tsutawaru"
@@ -338,7 +363,7 @@
               hint_en="v.t. &amp; i."
               lvl="n2"
               id="omoitsuku-thinkof"
-              rem="appears in 500mon N3 q38 (no example)"
+              appearsIn="500mon N3 q38"
             >
                 <see id="omoitsuki-idea" type="noun" />
                 <keep_apart_from id="omoi-thought" />

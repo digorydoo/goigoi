@@ -1,4 +1,4 @@
-package io.github.digorydoo.goigoi.compiler.check.prechecks
+package io.github.digorydoo.goigoi.compiler.check
 
 import io.github.digorydoo.goigoi.compiler.CheckFailed
 import io.github.digorydoo.goigoi.compiler.vocab.CompilerTopic

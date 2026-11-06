@@ -334,7 +334,8 @@
               lvl="n4"
               category="occupations, employment"
               id="kaishain-employee"
-              rem="appears in 500mon; jisho has nx"
+              appearsIn="500mon q4"
+              rem="jisho has nx"
             >
                 <keep_apart_from id="shokuin-personnel" />
                 <keep_apart_from id="dōryō-coworker" />
@@ -417,7 +418,8 @@
               lvl="n4"
               category="work, news"
               id="happyō-presentation"
-              rem="appears in GENKI2 p.73 vocab section; jisho has n3"
+              appearsIn="GENKI2 p.73"
+              rem="jisho has n3"
             >
                 <phrase
                   ph="【計：けい】【画：かく】を【発：はっ】【表：ぴょう】する"
@@ -446,7 +448,8 @@
               category="work"
               id="shimekiri-deadline"
               Langenscheidt="(Abgabe-) Frist"
-              rem="appears in GENKI2 p.72 vocab section; jisho has n2"
+              appearsIn="GENKI2 p.72"
+              rem="jisho has n2"
             >
                 <see id="shimekiru-shutup" type="verb" />
                 <keep_apart_from id="kiri-cut" />
@@ -485,7 +488,8 @@
               lvl="n4"
               category="general, work"
               id="keikaku-project"
-              rem="appears in 500mon q377, q406; jisho has n3"
+              appearsIn="500mon q377; 500mon q406"
+              rem="jisho has n3"
             >
                 <keep_apart_from id="tsumori-plan" />
                 <keep_apart_from id="yotei-plans" />
@@ -517,7 +521,7 @@
               lvl="n4"
               category="general, holidays"
               id="yoyaku-booking"
-              rem="appears in GENKI2 p.73 vocab section"
+              appearsIn="GENKI2 p.73"
             >
                 <phrase
                   ph="【旅：りょ】【行：こう】【予：よ】【約：やく】"
@@ -1149,10 +1153,15 @@
               tr_de="Methode; Mittel"
               lvl="n4"
               category="general"
+              appearsIn="Dragon Ball 3, p.5"
               id="shikata-method"
             >
                 <keep_apart_from id="hōhō-method" />
                 <keep_apart_from id="kata-way" />
+                <keep_apart_from id="shiki-ceremony" />
+                <!--
+                    仕方なく: helplessly; as a last resort
+                -->
                 <phrase
                   ph="【仕：し】【方：かた】を【考：かんが】える"
                   rom="shikata o kangaeru"
@@ -1312,8 +1321,10 @@
               lvl="n4"
               category="fashion"
               id="yōfuku-westclothes"
-              rem="rated n4, because it appears in GENKI2 p.306 kanji section only; jisho has n5"
+              appearsIn="GENKI2 p.306"
+              rem="jisho has n5"
             >
+                <!-- rated n4, because it appears in GENKI2 p.306 kanji section only -->
                 <phrase
                   ph="【洋：よう】【服：ふく】を【買：か】う"
                   rom="yōfuku o kau"
@@ -1374,8 +1385,9 @@
               lvl="n4"
               category="crime"
               id="suri-pickpocket"
-              rem="appears in GENKI2 p.225 in hiragana"
+              appearsIn="GENKI2 p.225"
             >
+                <!-- appears in GENKI2 p.225 in hiragana -->
                 <phrase
                   ph="スリを【捕：つか】まえる"
                   rom="suri o tsukamaeru"
@@ -1448,7 +1460,8 @@
               lvl="n4"
               category="food, plant"
               id="mikan-mandarin"
-              rem="appears in GENKI2 p.48 vocab section; jisho has nx"
+              appearsIn="GENKI2 p.48"
+              rem="jisho has nx"
             >
                 <phrase
                   ph="ミカンの【木：き】"
@@ -1526,7 +1539,8 @@
               lvl="n4"
               category="astronomy"
               id="tsuki-moon"
-              rem="jisho has n3; appears in GENKI2 L20 vocab section"
+              appearsIn="GENKI2 L20"
+              rem="jisho has n3"
             >
                 <keep_apart_from id="mangetsu-fullmoon" />
                 <!-- 新月 shingetsu (nx) new moon -->
@@ -1692,8 +1706,10 @@
               lvl="n4"
               category="general, thinking"
               id="onegai-wish"
-              rem="jisho has n3; appears in GENKI2 L22 vocab section as o-negai suru: to request help"
+              appearsIn="GENKI2 L22"
+              rem="jisho has n3"
             >
+                <!-- appears in GENKI2 L22 vocab section as o-negai suru: to request help -->
                 <keep_apart_from id="tanomi-request" />
                 <keep_apart_from id="negai-wish" />
                 <keep_together id="negai-wish" />
@@ -1738,7 +1754,7 @@
               lvl="n5"
               id="onegaishimasu-please"
               HIDDEN="true"
-              rem="jisho has n2; appears in GENKI2 L22 as o-negai suru: to request help; see negai-desire (n3)"
+              rem="jisho has n2; see negai-desire (n3)"
             >
                 <keep_apart_from id="onegai-wish" />
                 <keep_together id="onegai-wish" />

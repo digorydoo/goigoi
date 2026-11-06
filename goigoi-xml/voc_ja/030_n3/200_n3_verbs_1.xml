@@ -445,7 +445,7 @@
               lvl="n3"
               category="people, relationships"
               id="tasukeru-help"
-              rem="appears in GENKI2 L22 vocab section"
+              appearsIn="GENKI2 L22"
             >
                 <see id="tasukaru-behelped" type="v.i." />
                 <keep_apart_from id="sukuu-rescue" />
@@ -599,52 +599,31 @@
                 </sentence>
             </word>
             <word
-              w="【結：むす】ぶ"
-              rom="musubu"
-              tr_en="to tie; to bind; to connect"
-              tr_de="binden; schnüren; verbinden"
+              w="【沈：しず】む"
+              rom="shizumu"
+              tr_en="to sink; to go under; to submerge"
+              tr_de="sinken; untergehen; untertauchen"
+              hint_en="v.i."
               lvl="n3"
-              category="diy, hands"
-              id="musubu-tie"
+              category="directions"
+              id="shizumu-sink"
             >
-                <keep_apart_from id="kumu-puttogether" />
                 <phrase
-                  ph="【点：てん】と【点：てん】を【線：せん】で【結：むす】ぶ"
-                  rom="ten to ten o sen de musubu"
-                  tr_en="to connect the points with a line"
-                  tr_de="die Punkte mit einer Linie verbinden"
+                  ph="【海：うみ】に【沈：しず】む"
+                  rom="umi ni shizumu"
+                  tr_en="to sink in the sea"
+                  tr_de="im Meer untergehen"
                   lvl="n3"
-                  origin="ChatGPT"
-                />
-                <phrase
-                  ph="【結：むす】び【目：め】"
-                  rom="musubi-me"
-                  tr_en="a knot"
-                  tr_de="ein Knoten"
-                  lvl="n3"
-                  origin="ChatGPT"
-                  rem="jisho has nx"
-                >
-                    <ask w="【結：むす】び" />
-                </phrase>
-                <phrase
-                  ph="【実：み】を【結：むす】ぶ"
-                  rom="mi o musubu"
-                  tr_en="to bear fruit"
-                  tr_de="Früchte bringen"
-                  lvl="n3"
-                  origin="ChatGPT"
+                  origin="lib0"
                 />
                 <sentence
-                  s="すべての【努：ど】【力：りょく】は【実：み】を【結：むす】ばなかった。"
-                  rom="Subete no doryoku wa mi o musubanakatta."
-                  tr_en="All the efforts did not bear fruit."
-                  tr_de="Alle Anstrengungen brachten keine Früchte."
+                  s="【船：ふね】が【沈：しず】むと、ネズミは【逃：に】げ【出：だ】す。"
+                  rom="Fune ga shizumu to, nezumi wa nigedasu."
+                  tr_en="When the ship sinks, the rats flee."
+                  tr_de="Wenn das Schiff sinkt, fliehen die Ratten."
                   lvl="n3"
                   origin="ChatGPT"
-                >
-                    <ask w="【結：むす】ばなかった" />
-                </sentence>
+                />
             </word>
             <word
               w="【与：あた】える"
@@ -1334,7 +1313,8 @@
               lvl="n3"
               category="sports, feet"
               id="keru-tokick"
-              rem="appears in GENKI2 L21 vocab section; jisho has n2"
+              appearsIn="GENKI2 L21"
+              rem="jisho has n2"
             >
                 <phrase
                   ph="ボールを【蹴：け】る"
@@ -1472,7 +1452,7 @@
               lvl="n3"
               category="general"
               id="nokosu-leavebehind"
-              rem="appears in GENKI2 p.288"
+              appearsIn="GENKI2 p.288"
             >
                 <see id="nokoru-remain" type="v.i." />
                 <phrase
@@ -1617,7 +1597,7 @@
               lvl="n3"
               category="relationships"
               id="mamoru-protect"
-              rem="appears in GENKI2 p.112"
+              appearsIn="GENKI2 p.112"
             >
                 <phrase
                   ph="【城：しろ】を【守：まも】る"
@@ -1711,6 +1691,7 @@
               category="relationships, technical"
               id="tsunagu-link"
             >
+                <keep_apart_from id="musubu-tie" />
                 <phrase
                   ph="【電：でん】【線：せん】をつなぐ"
                   rom="densen o tsunagu"
@@ -1739,7 +1720,7 @@
               lvl="n3"
               category="relationships, culture"
               id="shinjiru-tobelieve"
-              rem="appears in GENKI2 L21 vocab section"
+              appearsIn="GENKI2 L21"
             >
                 <phrase
                   ph="【信：しん】じられない"
@@ -1838,7 +1819,7 @@
               lvl="n3"
               category="not-good"
               id="korobu-falldown"
-              rem="appears in GENKI2 p.287 kanji section"
+              appearsIn="GENKI2 p.287"
             >
                 <keep_apart_from id="sagaru-drop" />
                 <keep_apart_from id="ochiru-fall" />

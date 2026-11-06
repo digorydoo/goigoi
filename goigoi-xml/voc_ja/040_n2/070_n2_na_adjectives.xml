@@ -45,7 +45,42 @@
               hint_de="Na-Adjektiv; Adverb"
               lvl="n2"
               id="māmā-soso"
-              rem="appears in 500mon N3 q20 (no example)"
+              appearsIn="500mon N3 q20"
+            />
+            <word
+              w="【高：こう】【級：きゅう】"
+              rom="kōkyū"
+              tr_en="high class; high grade; high rank"
+              tr_de="hohe Klasse; hochgradig; hochrangig"
+              hint_en="na-adjective"
+              hint_de="Na-Adjektiv"
+              lvl="n2"
+              id="kōkyū-highclass"
+              appearsIn="500mon N3 q23"
+            >
+                <keep_apart_from id="jōtō-superior" />
+            </word>
+            <word
+              w="【強：ごう】【引：いん】"
+              rom="gōin"
+              tr_en="overbearing; pushy; forcible"
+              tr_de="anmassend; aufdringlich; gewaltsam"
+              hint_en="na-adjective; noun"
+              hint_de="Na-Adjektiv; Nomen"
+              lvl="n2"
+              appearsIn="Dragon Ball 3, p.95"
+              id="gōin-pushy"
+            />
+            <word
+              w="【生：なま】【意：い】【気：き】"
+              rom="namaiki"
+              tr_en="impertinent; cheeky; brash"
+              tr_de="unverschämt; frech; forsch"
+              hint_en="na-adjective; noun"
+              hint_de="Na-Adjektiv; Nomen"
+              lvl="n2"
+              id="namaiki-brash"
+              appearsIn="Dragon Ball 3, p.97"
             />
             <word
               w="【逆：さか】さ"
@@ -58,19 +93,6 @@
               id="sakasa-inverted"
             >
                 <keep_apart_from id="sakasama-inverted" />
-            </word>
-            <word
-              w="【逆：さか】さま"
-              rom="sakasama"
-              tr_en="inverted; upside down; reversed"
-              tr_de="invertiert; kopfüber; umgekehrt"
-              hint_en="na-adjective; noun"
-              hint_de="Na-Adjektiv; Nomen"
-              lvl="n2"
-              id="sakasama-inverted"
-              HIDDEN="true"
-            >
-                <keep_apart_from id="sakasa-inverted" />
             </word>
             <word
               w="【爽：さわ】やか"
@@ -105,19 +127,6 @@
               id="tōmei-transparent"
             />
             <word
-              w="【高：こう】【級：きゅう】"
-              rom="kōkyū"
-              tr_en="high class; high grade; high rank"
-              tr_de="hohe Klasse; hochgradig; hochrangig"
-              hint_en="na-adjective"
-              hint_de="Na-Adjektiv"
-              lvl="n2"
-              id="kōkyū-highclass"
-              rem="appears in 500mon N3 q 23 (without example)"
-            >
-                <keep_apart_from id="jōtō-superior" />
-            </word>
-            <word
               w="【案：あん】【外：がい】"
               rom="angai"
               tr_en="unexpected; unanticipated"
@@ -127,6 +136,8 @@
               lvl="n2"
               id="angai-unexpected"
             />
+
+            <!-- HIDDEN -->
             <word
               w="【曖：あい】【昧：まい】"
               rom="aimai"
@@ -136,9 +147,21 @@
               hint_de="Na-Adjektiv"
               lvl="n2"
               id="aimai-vague"
+              HIDDEN="true"
             />
-
-            <!-- HIDDEN -->
+            <word
+              w="【逆：さか】さま"
+              rom="sakasama"
+              tr_en="inverted; upside down; reversed"
+              tr_de="invertiert; kopfüber; umgekehrt"
+              hint_en="na-adjective; noun"
+              hint_de="Na-Adjektiv; Nomen"
+              lvl="n2"
+              id="sakasama-inverted"
+              HIDDEN="true"
+            >
+                <keep_apart_from id="sakasa-inverted" />
+            </word>
             <word
               w="なだらか"
               rom="nadaraka"

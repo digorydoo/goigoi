@@ -17,6 +17,70 @@
         <section>
             <!-- unsorted -->
             <word
+              w="【真：ま】【似：ね】"
+              rom="mane"
+              tr_en="imitating; copying; mimicry"
+              tr_de="Imitation; Kopie; nachahmen"
+              hint_en="noun; suru verb"
+              hint_de="Nomen; Suru-Verb"
+              lvl="n3"
+              appearsIn="Dragon Ball 3, p.30"
+              id="mane-imitate"
+            >
+                <keep_apart_from id="utsusu-imitate" />
+            </word>
+            <word
+              w="【基：き】【本：ほん】"
+              rom="kihon"
+              tr_en="foundation; basis; fundamentals"
+              tr_de="Grundlagen; Basis; Fundament"
+              lvl="n3"
+              appearsIn="Dragon Ball 3, p.55"
+              id="kihon-basis"
+            />
+            <word
+              w="【攻：こう】【撃：げき】"
+              rom="kōgeki"
+              tr_en="attack; assault; raid"
+              tr_de="Attacke; Angriff; Überfall"
+              hint_en="noun; suru verb"
+              hint_de="Nomen; Suru-Verb"
+              lvl="n3"
+              category="government, crime"
+              id="kōgeki-attack"
+              appearsIn="Dragon Ball 3, p.103"
+            >
+                <!-- 攻撃に備える kōgeki ni sonaeru to prepare for an attack (lib0) -->
+            </word>
+            <word
+              w="【逮：たい】【捕：ほ】"
+              rom="taiho"
+              tr_en="arresting (of a criminal); capture"
+              tr_de="Verhaftung (eines Verbrechers); Gefangennahme"
+              hint_en="noun; suru verb"
+              hint_de="Nomen; Suru-Verb"
+              lvl="n3"
+              category="crime"
+              appearsIn="Dragon Ball 3, p.30"
+              id="taiho-arrest"
+            >
+                <keep_apart_from id="tsukamaeru-catch" />
+            </word>
+            <word
+              w="【希：き】【望：ぼう】"
+              rom="kibō"
+              tr_en="hope; wish; aspiration"
+              tr_de="Hoffnung; Wunsch; Streben"
+              lvl="n3"
+              appearsIn="Dragon Ball 3, p.21"
+              id="kibō-hope"
+            >
+                <keep_apart_from id="nozomi-wish" />
+                <keep_apart_from id="shinkō-belief" />
+                <keep_apart_from id="onegai-wish" />
+                <keep_apart_from id="negau-desire" />
+            </word>
+            <word
               w="【呼：こ】【吸：きゅう】"
               rom="kokyū"
               tr_en="breathing; respiration"
@@ -25,10 +89,43 @@
               hint_de="Nomen; Suru-Verb"
               lvl="n3"
               id="kokyū-breathing"
-              rem="appears in Doraemon 17, p.151"
+              appearsIn="Doraemon 17, p.151"
             >
                 <see id="iki-breath" type="closely related" />
                 <keep_apart_from id="iki-breath" />
+            </word>
+            <word
+              w="【範：はん】【囲：い】"
+              rom="han'i"
+              tr_en="extent; scope; range"
+              tr_de="Ausmass; Umfang; Reichweite"
+              hint_en="noun"
+              hint_de="Nomen"
+              lvl="n3"
+              id="hani-scope"
+              appearsIn="Dragon Ball 3, p.103"
+            />
+            <word
+              w="【作：さ】【業：ぎょう】"
+              rom="sagyō"
+              tr_en="(physical, repetitive) work"
+              tr_de="(manuelle, repetitive) Arbeit"
+              Langenscheidt="Arbeit"
+              hint_en="noun; suru verb"
+              hint_de="Nomen; Suru-Verb"
+              lvl="n3"
+              id="sagyō-work"
+              category="work, business"
+            >
+                <!--
+                    仕事・しごと: work, job, occupation; broad; includes both planning and execution; can refer to a
+                       career or position
+                    作業・さぎょう: task, operation, manual work; doing a certain task or process, often physical or
+                       mechanical
+                -->
+                <keep_apart_from id="shigoto-work" />
+                <keep_apart_from id="rōdō-labour" />
+                <!-- 丁寧な作業 (teinei na sagyō) "careful, meticulous work" (ChatGPT) -->
             </word>
             <word
               w="【教：きょう】【授：じゅ】"
@@ -50,7 +147,7 @@
               tr_de="Land; Ufer"
               lvl="n3"
               id="riku-land"
-              rem="appears in Doraemon 17, p.39"
+              appearsIn="Doraemon 17, p.39"
             >
                 <!-- There is also 陸地・りくち (nx) with similar meaning -->
             </word>
@@ -660,19 +757,6 @@
                 <keep_apart_from id="yobō-prevention" />
             </word>
             <word
-              w="【逮：たい】【捕：ほ】"
-              rom="taiho"
-              tr_en="arresting (of a criminal); capture"
-              tr_de="Verhaftung (eines Verbrechers); Gefangennahme"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
-              lvl="n3"
-              category="crime"
-              id="taiho-arrest"
-            >
-                <!-- keep apart from tsukamaru -->
-            </word>
-            <word
               w="【理：り】【解：かい】"
               rom="rikai"
               tr_en="understanding; comprehension; appreciation"
@@ -787,16 +871,6 @@
               hint_de="Nomen; Suru-Verb"
               lvl="n3"
               id="jūshi-emphasis"
-            />
-            <word
-              w="【真：ま】【似：ね】"
-              rom="mane"
-              tr_en="imitating; copying; mimicry"
-              tr_de="Imitation; Kopie; nachahmen"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
-              lvl="n3"
-              id="mane-imitate"
             />
             <word
               w="【処：しょ】【理：り】"
@@ -1129,19 +1203,6 @@
               category="entertainment"
               id="sakkyoku-composition"
             />
-            <word
-              w="【攻：こう】【撃：げき】"
-              rom="kōgeki"
-              tr_en="attack; assault; raid"
-              tr_de="Attacke; Angriff; Überfall"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
-              lvl="n3"
-              category="government, crime"
-              id="kōgeki-attack"
-            >
-                <!-- 攻撃に備える kōgeki ni sonaeru to prepare for an attack (lib0) -->
-            </word>
             <word
               w="【障：しょう】【害：がい】"
               rom="shōgai"
@@ -1476,13 +1537,6 @@
               w="【眺：なが】め"
               rom="nagame"
               tr_en="scene; view; prospect; outlook"
-              hint_en="noun"
-              lvl="n3"
-            />
-            <word
-              w="【範：はん】【囲：い】"
-              rom="han'i"
-              tr_en="extent; scope; sphere; range; span"
               hint_en="noun"
               lvl="n3"
             />

@@ -541,7 +541,7 @@
               tr_de="leicht (Gewicht); nicht schlimm (Zustand)"
               lvl="n5"
               id="karui-light"
-              rem="appears in 500mon q394 as non-serious, GENKI2 L20 vocab section as light"
+              appearsIn="500mon q394; GENKI2 L20"
             >
                 <!-- the noun is 軽さ, but is nx and not marked as common in jisho -->
                 <phrase
@@ -1117,6 +1117,7 @@
               lvl="n5"
               id="muzukashii-difficult"
             >
+                <keep_apart_from id="katai-difficult" />
                 <!-- the noun is 難しさ, nx, not marked as common -->
                 <phrase
                   ph="【難：むずか】しい【問：もん】【題：だい】"

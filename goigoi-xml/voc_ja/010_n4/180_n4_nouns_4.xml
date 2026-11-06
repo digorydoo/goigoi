@@ -221,7 +221,8 @@
               lvl="n4"
               id="toshiyori-elderlyperson"
               HIDDEN="true"
-              rem="appears in 500mon q130; jisho has n3"
+              appearsIn="500mon q130"
+              rem="jisho has n3"
             >
                 <keep_apart_from id="otoshiyori-elderlyperson" />
             </word>
@@ -233,7 +234,8 @@
               lvl="n4"
               category="people"
               id="otoshiyori-elderlyperson"
-              rem="appears in 500mon q130; jisho has n3 for toshiyori"
+              appearsIn="500mon q130"
+              rem="jisho has n3 for toshiyori"
             >
                 <keep_apart_from id="toshiyori-elderlyperson" />
                 <phrase
@@ -300,7 +302,7 @@
               lvl="n4"
               category="quarrel, talking"
               id="hantai-resistance"
-              rem="appears in GENKI2 L22 vocab section"
+              appearsIn="GENKI2 L22"
             >
                 <see id="sansei-approval" type="antonym" />
                 <keep_apart_from id="sakarau-oppose" />
@@ -543,7 +545,7 @@
               lvl="n4"
               category="linguistics, literature"
               id="honyaku-translation"
-              rem="appears in GENKI2 L22 vocab section"
+              appearsIn="GENKI2 L22"
             >
                 <keep_apart_from id="tsūyaku-interpretation" />
                 <keep_apart_from id="yaku-translation" />
@@ -1115,8 +1117,9 @@
               lvl="n4"
               category="general"
               id="nioi-n4"
-              rem="appears in 500mon q324 without kanji; does not appear in GENKI1/2 index; jisho has n3"
+              appearsIn="500mon q324"
             >
+                <!-- appears in 500mon q324 without kanji; does not appear in GENKI1/2 index -->
                 <!-- automatic see-also links to nioi-fragrance and nioi-stench -->
                 <phrase
                   ph="いい【匂：にお】い"
@@ -1159,7 +1162,8 @@
               lvl="n4"
               category="mood"
               id="shinpai-worry"
-              rem="appears in GENKI2 p.165 and L22 vocab section; jisho has n3"
+              appearsIn="GENKI2 p.165; GENKI2 L22"
+              rem="jisho has n3"
             >
                 <phrase
                   ph="【心：しん】【配：ぱい】しすぎる"
@@ -1497,7 +1501,8 @@
               lvl="n4"
               category="body"
               id="nodo-throat"
-              rem="appears in 500mon q5, q313; jisho has n3"
+              appearsIn="500mon q5; 500mon q313"
+              rem="jisho has n3"
             >
                 <phrase
                   ph="のどが【痛：いた】い"
@@ -1526,7 +1531,8 @@
               lvl="n4"
               category="animal"
               id="usagi-rabbit"
-              rem="appears in 500mon q159; jisho has n3"
+              appearsIn="500mon q159"
+              rem="jisho has n3"
             >
                 <see id="u-hare" type="closely related" />
                 <phrase
@@ -1558,7 +1564,8 @@
               lvl="n4"
               category="transportation"
               id="unten-operation"
-              rem="appears in 500mon q418; jisho has n3 for unten, but n4 for untenshu"
+              appearsIn="500mon q418"
+              rem="jisho has n3 for unten, but n4 for untenshu"
             >
                 <keep_apart_from id="doraibu-driving" />
                 <phrase
@@ -1730,6 +1737,7 @@
             >
                 <keep_apart_from id="hōkō-orientation" />
                 <keep_apart_from id="muki-direction" />
+                <keep_apart_from id="shiki-ceremony" />
                 <!--
                   There is also ほう in kana alone, but the meaning is different.
                   500mon N3 q49: 船より飛行機のほうが速い。(phrase of fune)
@@ -1822,8 +1830,10 @@
               lvl="n4"
               category="general, home"
               id="gomi-trash"
-              rem="jisho has n3; appears in GENKI2 p.94 vocab section as ごみ"
+              appearsIn="GENKI2 p.94"
+              rem="jisho has n3"
             >
+                <!-- appears in GENKI2 p.94 vocab section as ごみ -->
                 <phrase
                   ph="ゴミ【箱：ばこ】"
                   rom="gomibako"

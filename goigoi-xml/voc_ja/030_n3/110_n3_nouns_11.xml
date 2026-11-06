@@ -191,7 +191,8 @@
               lvl="n3"
               category="home"
               id="washitsu-japanesestyleroom"
-              rem="appears in 500mon q454, 500mon N3 q10; jisho has nx"
+              appearsIn="500mon q454; 500mon N3 q10"
+              rem="jisho has nx"
             >
                 <keep_apart_from id="ima-livingroom" />
                 <sentence
@@ -298,7 +299,7 @@
               hint_de="Nomen; Suru-Verb"
               lvl="n3"
               id="keiei-management"
-              rem="appears in GENKI2 p.328 kanji section"
+              appearsIn="GENKI2 p.328"
             >
                 <phrase
                   ph="【経：けい】【営：えい】【学：がく】"
@@ -447,7 +448,7 @@
               lvl="n3"
               category="shopping"
               id="haitatsu-delivery"
-              rem="appears in GENKI2 p.329 kanji section"
+              appearsIn="GENKI2 p.329"
             >
                 <keep_apart_from id="todoku-reach" />
                 <keep_apart_from id="todokeru-deliver" />
@@ -608,7 +609,7 @@
               hint_de="Nomen; Suru-Verb"
               lvl="n3"
               id="keiyu-via"
-              rem="appears in GENKI2 p.328 kanji section"
+              appearsIn="GENKI2 p.328"
             >
                 <phrase
                   ph="【大：おお】【阪：さか】【経：けい】【由：ゆ】"
@@ -630,7 +631,7 @@
               lvl="n3"
               category="mood"
               id="kesshin-determination"
-              rem="appears in Doraemon 13, p.118"
+              appearsIn="Doraemon 13, p.118"
             >
                 <sentence
                   s="よし！【決：けっ】【心：しん】した！"
@@ -676,28 +677,6 @@
                 />
             </word>
             <word
-              w="【作：さ】【業：ぎょう】"
-              rom="sagyō"
-              tr_en="(physical, repetitive) work"
-              tr_de="(manuelle, repetitive) Arbeit"
-              Langenscheidt="Arbeit"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
-              lvl="n3"
-              id="sagyō-work"
-              category="work, business"
-            >
-                <!--
-                    仕事・しごと: work, job, occupation; broad; includes both planning and execution; can refer to a
-                       career or position
-                    作業・さぎょう: task, operation, manual work; doing a certain task or process, often physical or
-                       mechanical
-                -->
-                <keep_apart_from id="shigoto-work" />
-                <keep_apart_from id="rōdō-labour" />
-                <!-- 丁寧な作業 (teinei na sagyō) "careful, meticulous work" (ChatGPT) -->
-            </word>
-            <word
               w="【歯：は】【磨：みが】き"
               rom="hamigaki"
               tr_en="toothpaste; brushing one's teeth"
@@ -723,6 +702,19 @@
             >
                 <keep_apart_from id="hamigaki-brushing" />
                 <keep_together id="hamigaki-brushing" />
+            </word>
+            <word
+              w="【記：き】【入：にゅう】"
+              rom="kinyū"
+              tr_en="entry (in a form); filling in"
+              tr_de="Eintrag; (Formular) ausfüllen"
+              hint_en="noun; suru verb"
+              hint_de="Nomen; Suru-Verb"
+              lvl="n3"
+              category="business"
+              id="kinyū-fillin"
+            >
+                <!-- implicit see-also link to kinyū-finances -->
             </word>
             <word
               w="【金：きん】【属：ぞく】"
@@ -808,7 +800,7 @@
               lvl="n3"
               category="finances"
               id="gōkei-sum"
-              rem="appears in GENKI2 p.329 kanji section"
+              appearsIn="GENKI2 p.329"
             >
                 <keep_apart_from id="kingaku-moneyamount" />
                 <sentence

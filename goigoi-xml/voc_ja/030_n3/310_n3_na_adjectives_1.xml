@@ -47,7 +47,7 @@
               hint_de="Ausdruck; Na-Adjektiv"
               lvl="n3"
               id="kinodoku-unfortunate"
-              rem="appears in 500mon N3 q56"
+              appearsIn="500mon N3 q56"
             >
                 <sentence
                   s="お【気：き】の【毒：どく】に。"
@@ -190,8 +190,10 @@
               hint_en="noun; na-adjective"
               hint_de="Nomen; Na-Adjektiv"
               lvl="n3"
+              appearsIn="Dragon Ball 2, p.105; Dragon Ball 3, p.95"
               id="kanzen-perfect"
             >
+                <keep_apart_from id="kanpeki-perfect" />
                 <sentence
                   s="【完：かん】【全：ぜん】に【閉：と】じこめられた！"
                   rom="Kanzen ni toji-komerareta!"
@@ -213,11 +215,6 @@
               category="general, light"
               id="akiraka-obvious"
             />
-
-            <!--
-                FIXME: verify that all of these words are na-adjectives!
-            -->
-            <!-- unsorted -->
             <word
               w="【重：じゅう】【要：よう】"
               rom="jūyō"
@@ -294,7 +291,7 @@
               lvl="n3"
               category="mood"
               id="raku-ease"
-              rem="appears in GENKI2 L22 vocab section"
+              appearsIn="GENKI2 L22"
             >
                 <!--
                   appears in Doraemon 0, p.28 as 楽々・らくらく (nx): comfortably; easy
@@ -331,7 +328,7 @@
               tr_de="kostbar; wertvoll"
               lvl="n3"
               id="kichō-precious"
-              rem="appears in GENKI2 p.328"
+              appearsIn="GENKI2 p.328"
             >
                 <phrase
                   ph="【貴：き】【重：ちょう】【品：ひん】"
@@ -584,7 +581,7 @@
               lvl="n3"
               category="mood, not-good"
               id="hisshi-desperate"
-              rem="appears in GENKI2 p.286 kanji section"
+              appearsIn="GENKI2 p.286"
             />
             <word
               w="【真：ま】っ【青：さお】"
@@ -621,7 +618,8 @@
               lvl="n3"
               id="mechakucha-absurd"
               usuallyInKana="true"
-              rem="appears in GENKI2 L21 vocab section; jisho has n2"
+              appearsIn="GENKI2 L21"
+              rem="jisho has n2"
             />
             <word
               w="【幸：さいわ】い"
@@ -632,7 +630,7 @@
               hint_de="Adverb; Na-Adjektiv"
               lvl="n3"
               id="saiwai-happiness"
-              rem="appears in GENKI2 p.329 kanji section"
+              appearsIn="GENKI2 p.329; Dragon Ball 3, p.13"
             />
             <word
               w="【重：じゅう】【大：だい】"
@@ -690,8 +688,10 @@
               tr_en="new; novel"
               tr_de="neu; neuartig"
               lvl="n3"
+              appearsIn="Dragon Ball 3, p.21"
               id="arata-new"
             >
+                <!-- appears as arata ni in Dragon Ball 3, p.21 -->
                 <!-- 新たな始まり (あらたなはじまり) A new beginning (ChatGPT) -->
             </word>
             <word
@@ -743,16 +743,6 @@
             >
                 <!-- そっくりに似る (Sokkuri ni niru) - Resemble exactly (ChatGPT) -->
             </word>
-            <word
-              w="【不：ふ】【利：り】"
-              rom="furi"
-              tr_en="disadvantage; handicap; unfavorable position"
-              tr_de="Nachteil; Handicap; schlechte Position"
-              hint_en="noun; na-adjective"
-              hint_de="Nomen; Na-Adjektiv"
-              lvl="n3"
-              id="furi-disadvantage"
-            />
         </section>
     </unit>
 </vocabulary>

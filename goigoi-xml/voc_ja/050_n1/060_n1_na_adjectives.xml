@@ -27,7 +27,7 @@
               hint_de="Na-Adjektiv; Nomen"
               lvl="n1"
               id="yūryoku-prominent"
-              rem="appears in Doraemon 17, p.168"
+              appearsIn="Doraemon 17, p.168"
             >
                 <phrase
                   ph="【有：ゆう】【力：りょく】【者：しゃ】"
@@ -47,7 +47,7 @@
               hint_de="Na-Adjektiv; Adverb"
               lvl="n1"
               id="iikagen-irresponsible"
-              rem="appears in 500mon N3 q56 (with examples)"
+              appearsIn="500mon N3 q56"
             />
             <word
               w="【碌：ろく】"
@@ -59,7 +59,7 @@
               usuallyInKana="true"
               lvl="n1"
               id="roku-indecent"
-              rem="appears in Doraemon 13 p.111"
+              appearsIn="Doraemon 13, p.111"
             >
                 <keep_together id="rokuna-indecent" />
                 <keep_apart_from id="rokuna-indecent" />
@@ -90,6 +90,7 @@
               lvl="n1"
               id="kanpeki-perfect"
             >
+                <keep_apart_from id="kanzen-perfect" />
                 <sentence
                   s="【君：きみ】の【英：えい】【語：ご】は【完：かん】【璧：ぺき】だ。"
                   rom="Kimi no eigo wa kanpeki da."
@@ -135,6 +136,17 @@
                   origin="lib0"
                 />
             </word>
+            <word
+              w="【無：む】【邪：じゃ】【気：き】"
+              rom="mujaki"
+              tr_en="innocent; simple-minded"
+              tr_de="unschuldig; einfaches Gemüt"
+              hint_en="na-adjective; noun"
+              hint_de="Na-Adjektiv; Nomen"
+              lvl="n1"
+              id="mujaki-innocent"
+              appearsIn="Dragon Ball 3, p.5"
+            />
             <word
               w="【重：ちょう】【宝：ほう】"
               rom="chōhō"
@@ -246,6 +258,26 @@
               id="ichiritsu-uniform"
             />
             <word
+              w="【不：ふ】【明：めい】"
+              rom="fumei"
+              tr_en="unclear; obscure; ambiguous"
+              tr_de="unklar; unverständlich; mehrdeutig"
+              lvl="n1"
+              id="fumei-unclear"
+            />
+            <word
+              w="【遥：はる】か"
+              rom="haruka"
+              tr_en="far away; distant; long ago"
+              tr_de="weit weg; lange her"
+              hint_en="na-adjective; adverb"
+              hint_de="Na-Adjektiv; Adverb"
+              lvl="n1"
+              id="haruka-far"
+            />
+
+            <!-- HIDDEN -->
+            <word
               w="【上：うわ】【手：て】"
               rom="uwate"
               tr_en="upper part; skillful"
@@ -253,6 +285,7 @@
               lvl="n1"
               category="hands"
               id="uwate-upperpart"
+              HIDDEN="true"
             />
             <word
               w="【不：ふ】【憫：びん】"
@@ -261,6 +294,7 @@
               tr_de="armselig; erbärmlich"
               lvl="n1"
               id="fubin-poor"
+              HIDDEN="true"
             />
             <word
               w="【不：ふ】【当：とう】"
@@ -269,14 +303,7 @@
               tr_de="ungerecht; unfair; ungültig"
               lvl="n1"
               id="futō-unjust"
-            />
-            <word
-              w="【不：ふ】【明：めい】"
-              rom="fumei"
-              tr_en="unclear; obscure; ambiguous"
-              tr_de="unklar; unverständlich; mehrdeutig"
-              lvl="n1"
-              id="fumei-unclear"
+              HIDDEN="true"
             />
             <word
               w="【達：たっ】【者：しゃ】"
@@ -286,6 +313,7 @@
               lvl="n1"
               category="health, sports"
               id="tassha-healthy"
+              HIDDEN="true"
             />
             <word
               w="【長：ちょう】【大：だい】"
@@ -294,6 +322,7 @@
               tr_de="grossartig; riesig"
               lvl="n1"
               id="chōdai-large"
+              HIDDEN="true"
             />
             <word
               w="【頻：ひん】【繁：ぱん】"
@@ -302,6 +331,7 @@
               tr_de="häufig; unaufhörlich"
               lvl="n1"
               id="hinpan-frequent"
+              HIDDEN="true"
             />
             <word
               w="【頑：がん】【丈：じょう】"
@@ -310,6 +340,7 @@
               tr_de="solide; kräftig; stämmig"
               lvl="n1"
               id="ganjō-solid"
+              HIDDEN="true"
             />
             <word
               w="【雑：ざつ】"
@@ -318,6 +349,7 @@
               tr_de="roh; grob; schluddrig"
               lvl="n1"
               id="zatsu-rough"
+              HIDDEN="true"
             />
             <word
               w="【特：とく】【有：ゆう】"
@@ -326,9 +358,8 @@
               tr_de="charakteristisch; eigentümlich"
               lvl="n1"
               id="tokuyū-peculiar"
+              HIDDEN="true"
             />
-
-            <!-- HIDDEN -->
             <word
               w="【無：む】【効：こう】"
               rom="mukō"
@@ -407,15 +438,6 @@
               hint_de="Na-Adjektiv; Nomen"
               lvl="n1"
               id="kenzai-healthy"
-              HIDDEN="true"
-            />
-            <word
-              w="【遥：はる】か"
-              rom="haruka"
-              tr_en="far away; far off; far; distant; in the distance; long ago; long before"
-              hint_en="na-adjective; adverb"
-              lvl="n1"
-              id="haruka-far"
               HIDDEN="true"
             />
             <word
@@ -949,15 +971,6 @@
               w="【無：む】【茶：ちゃ】"
               rom="mucha"
               tr_en="absurd; unreasonable; ridiculous"
-              hint_en="na-adjective; noun"
-              hint_de="Na-Adjektiv; Nomen"
-              lvl="n1"
-              HIDDEN="true"
-            />
-            <word
-              w="【無：む】【邪：じゃ】【気：き】"
-              rom="mujaki"
-              tr_en="innocent; simple-minded"
               hint_en="na-adjective; noun"
               hint_de="Na-Adjektiv; Nomen"
               lvl="n1"

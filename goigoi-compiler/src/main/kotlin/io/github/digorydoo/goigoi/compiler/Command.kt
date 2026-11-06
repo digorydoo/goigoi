@@ -1,8 +1,7 @@
 package io.github.digorydoo.goigoi.compiler
 
 import ch.digorydoo.kutils.cjk.FuriganaIterator.MalformedFuriganaException
-import io.github.digorydoo.goigoi.compiler.check.PostChecks
-import io.github.digorydoo.goigoi.compiler.check.PreChecks
+import io.github.digorydoo.goigoi.compiler.check.Checker
 import io.github.digorydoo.goigoi.compiler.vocab.CompilerVocab
 import io.github.digorydoo.goigoi.compiler.vocab.CompilerWord
 import io.github.digorydoo.goigoi.compiler.vocab.VocabXmlParser
@@ -16,7 +15,7 @@ import kotlin.math.floor
 import kotlin.math.log10
 
 class Command(private val options: Options) {
-    private data class CheckAndPrepareResults(
+    private data class PrepareAndCheckResults(
         val prep: PrepWordLinks,
         val kanjiLevels: KanjiLevels,
         val readings: Map<String, Set<String>>,
@@ -24,7 +23,7 @@ class Command(private val options: Options) {
 
     fun execute() {
         val vocab = readFiles()
-        val (prep, kanjiLevels, readings) = checkAndPrepare(vocab)
+        val (prep, kanjiLevels, readings) = prepareAndCheck(vocab)
         writeFiles(vocab, kanjiLevels, readings)
 
         if (options.quiet) {
@@ -88,12 +87,7 @@ class Command(private val options: Options) {
         }
     }
 
-    private fun checkAndPrepare(vocab: CompilerVocab): CheckAndPrepareResults {
-        // Invoke pre-checks
-
-        logInfo("Checking...")
-        PreChecks(options).check(vocab)
-
+    private fun prepareAndCheck(vocab: CompilerVocab): PrepareAndCheckResults {
         // Prepare see-also links
 
         logInfo("Preparing see-also links...")
@@ -112,12 +106,12 @@ class Command(private val options: Options) {
         logInfo("Sorting words and building filenames...")
         buildFileNames(vocab) // must happen after PrepWordLinks and KanjiIndexBuilder, they affect word rank!
 
-        // Invoke PostChecks
+        // Invoke final checks
 
-        logInfo("Final integrity checks...")
-        PostChecks(vocab, kanjiLevels, readings).check()
+        logInfo("Checking everything...")
+        Checker(vocab, kanjiLevels, readings, options).check()
 
-        return CheckAndPrepareResults(prep, kanjiLevels, readings)
+        return PrepareAndCheckResults(prep, kanjiLevels, readings)
     }
 
     private fun buildFileNames(vocab: CompilerVocab) {

@@ -41,14 +41,6 @@ fun DayIconsArea(model: WelcomeActivityModel, modifier: Modifier = Modifier, con
 
     val anim = remember(shouldAnimate) { Animatable(if (shouldAnimate) 0f else 1f) }
 
-    val anyPastProgress = dailyProgress.foldIndexed(false) { idx, result, progress ->
-        result || (idx > 0 && progress > 0f)
-    }
-
-    if (!anyPastProgress) {
-        return
-    }
-
     val screenSize = DeviceProps.size
     val isPortrait = DeviceProps.isPortrait
 

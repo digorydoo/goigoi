@@ -34,6 +34,7 @@ class Stats(
         printTopicsAndUnytsStats()
         printRequirePhrasesStats()
         printRequireSentencesStats()
+        printWordAppearsInStats()
         printPhraseOriginStats()
         printSentenceOriginStats()
         printUnytsWithHiddenSentences()
@@ -459,10 +460,33 @@ class Stats(
             .also { println("   total: ${it.size}") }
     }
 
+    private fun printWordAppearsInStats() {
+        println("\nWord appears in")
+
+        val map = mutableMapOf<String, Int>()
+
+        vocab.forEachVisibleWord { word ->
+            word.appearsIn.forEach { appearsIn ->
+                val key = originPrefixes.find { appearsIn.startsWith(it) }
+                    ?: throw CheckFailed(
+                        "Word ${word.id}: No prefix matches appearsIn entry: $appearsIn"
+                    )
+                val count = map[key] ?: 0
+                map[key] = count + 1
+            }
+        }
+
+        originPrefixes.forEach { prefix ->
+            map[prefix]?.let { count ->
+                println(dots("   $prefix") + lpad(count))
+            }
+        }
+    }
+
     private fun printSentenceOriginStats() {
         println("\nOrigins of sentences")
 
-        val originsMap = mutableMapOf<String, Int>()
+        val map = mutableMapOf<String, Int>()
 
         vocab.forEachVisibleWord { word ->
             word.sentences.forEach { sentence ->
@@ -475,22 +499,22 @@ class Stats(
                             )
                     }
                 }
-                val count = originsMap[key] ?: 0
-                originsMap[key] = count + 1
+                val count = map[key] ?: 0
+                map[key] = count + 1
             }
         }
 
         originPrefixes.forEach { prefix ->
-            println(dots("   $prefix") + lpad(originsMap[prefix] ?: 0))
+            println(dots("   $prefix") + lpad(map[prefix] ?: 0))
         }
 
-        println(dots("   empty") + lpad(originsMap["empty"] ?: 0))
+        println(dots("   empty") + lpad(map["empty"] ?: 0))
     }
 
     private fun printPhraseOriginStats() {
         println("\nOrigins of phrases")
 
-        val originsMap = mutableMapOf<String, Int>()
+        val map = mutableMapOf<String, Int>()
 
         vocab.forEachVisibleWord { word ->
             word.phrases.forEach { phrase ->
@@ -503,16 +527,16 @@ class Stats(
                             )
                     }
                 }
-                val count = originsMap[key] ?: 0
-                originsMap[key] = count + 1
+                val count = map[key] ?: 0
+                map[key] = count + 1
             }
         }
 
         originPrefixes.forEach { prefix ->
-            println(dots("   $prefix") + lpad(originsMap[prefix] ?: 0))
+            println(dots("   $prefix") + lpad(map[prefix] ?: 0))
         }
 
-        println(dots("   empty") + lpad(originsMap["empty"] ?: 0))
+        println(dots("   empty") + lpad(map["empty"] ?: 0))
     }
 
     private fun printManualKanjiLevelStats() {
@@ -1040,8 +1064,8 @@ class Stats(
             "BondLingo",
             "ChatGPT",
             "DeepL",
-            "Dragon Ball",
             "Doraemon",
+            "Dragon Ball",
             "GENKI",
             "Kaname Naito",
             "Langenscheidt",

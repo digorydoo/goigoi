@@ -14,13 +14,33 @@
         <section>
             <!-- unsorted -->
             <word
+              w="【故：ふる】【郷：さと】"
+              rom="furusato"
+              tr_en="hometown; birthplace; one's old home"
+              tr_de="Heimatstadt; Geburtsort; die alte Heimat"
+              hint_en="noun"
+              hint_de="Nomen"
+              lvl="n3"
+              id="furusato-hometown"
+              appearsIn="Dragon Ball 3, p.45"
+            />
+            <word
               w="【承：しょう】【知：ち】"
               rom="shōchi"
               tr_en="knowledge; awareness; consent"
               tr_de="Wissen; Kenntnisnahme; sich etw. bewusst sein"
               lvl="n3"
               id="shōchi-knowledge"
-              rem="appears in 500mon N3 q29 explanations"
+              appearsIn="500mon N3 q29"
+            />
+            <word
+              w="【条：じょう】【件：けん】"
+              rom="jōken"
+              tr_en="condition; requirement; prerequisite"
+              tr_de="Bedingung; Anforderung; Voraussetzung"
+              lvl="n3"
+              appearsIn="Dragon Ball 3, p.20"
+              id="jōken-condition"
             />
             <word
               w="【議：ぎ】【論：ろん】"
@@ -68,14 +88,6 @@
               tr_de="Szenario; Situation; Fall"
               lvl="n3"
               id="bamen-case"
-            />
-            <word
-              w="【基：き】【本：ほん】"
-              rom="kihon"
-              tr_en="foundation; basis; fundamentals"
-              tr_de="Grundlagen; Basis; Fundament"
-              lvl="n3"
-              id="kihon-basis"
             />
             <word
               w="【模：も】【様：よう】"
@@ -156,20 +168,6 @@
               id="kumiai-union"
             >
                 <keep_apart_from id="kai-club" />
-            </word>
-            <word
-              w="【希：き】【望：ぼう】"
-              rom="kibō"
-              tr_en="hope; wish; aspiration"
-              tr_de="Hoffnung; Wunsch; Streben"
-              lvl="n3"
-              id="kibō-hope"
-              HIDDEN="true"
-            >
-                <keep_apart_from id="nozomi-wish" />
-                <keep_apart_from id="shinkō-belief" />
-                <keep_apart_from id="onegai-wish" />
-                <keep_apart_from id="negau-desire" />
             </word>
             <word
               w="【方：ほう】【向：こう】"
@@ -280,7 +278,7 @@
               tr_de="verheiratetes Paar; Ehepaar"
               lvl="n3"
               id="fūfu-couple"
-              rem="appears in 500mon N3 q31 (no example)"
+              appearsIn="500mon N3 q31"
             >
                 <keep_apart_from id="fusai-couple" />
             </word>
@@ -423,8 +421,10 @@
               tr_en="person"
               lvl="n3"
               id="mono-person"
-              rem="appears in GENKI2 L20 as kakari no mono; difference to kata, hito?"
-            />
+              appearsIn="GENKI2 L20"
+            >
+                <!-- appears in GENKI2 L20 as kakari no mono; difference to kata, hito? -->
+            </word>
             <word
               w="【事：じ】【態：たい】"
               rom="jitai"
@@ -1659,13 +1659,6 @@
               id="un-luck"
             />
             <word
-              w="【異：い】【常：じょう】"
-              rom="ijō"
-              tr_en="strangeness; abnormality; disorder"
-              lvl="n3"
-              id="ijō-abnormality"
-            />
-            <word
               w="【握：あく】【手：しゅ】"
               rom="akushu"
               tr_en="handshake"
@@ -1806,13 +1799,6 @@
               id="tabi-time"
             />
             <word
-              w="【故：ふる】【郷：さと】"
-              rom="furusato"
-              tr_en="hometown; birthplace; native place; one's old home / ruins; historic remains"
-              hint_en="noun / noun; only applies to ふるさと"
-              lvl="n3"
-            />
-            <word
               w="【料：りょう】【金：きん】"
               rom="ryōkin"
               tr_en="fee; charge; fare"
@@ -1932,13 +1918,6 @@
               hint_en="noun"
               lvl="n3"
               category="fire, mood"
-            />
-            <word
-              w="【縄：なわ】"
-              rom="nawa"
-              tr_en="rope; cord / policeman's rope"
-              hint_en="noun"
-              lvl="n3"
             />
             <word
               w="【文：ぶん】【明：めい】"
@@ -2099,12 +2078,6 @@
               hint_en="noun"
               lvl="n3"
               id="sai-occasion"
-            />
-            <word
-              w="【条：じょう】【件：けん】"
-              rom="jōken"
-              tr_en="condition; requirement; prerequisite"
-              lvl="n3"
             />
             <word
               w="【景：けい】【気：き】"

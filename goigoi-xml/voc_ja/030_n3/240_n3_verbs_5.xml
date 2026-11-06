@@ -186,6 +186,7 @@
               tr_de="etw. anzeigen; etw. bedeuten; etw. repräsentieren"
               lvl="n3"
               category="general"
+              appearsIn="Dragon Ball 3, p.5"
               id="shimesu-indicate"
             >
                 <keep_apart_from id="arawasu-represent" />
@@ -365,7 +366,7 @@
               lvl="n3"
               category="general, technical"
               id="sonaeru-furnish"
-              rem="appears in Doraemon 13, p.156"
+              appearsIn="Doraemon 13, p.156"
             >
                 <keep_apart_from id="oku-put" />
                 <keep_apart_from id="junbi-preparation" />
@@ -462,6 +463,7 @@
                 <keep_apart_from id="fueru-increase" />
                 <keep_apart_from id="zōka-increase" />
                 <keep_apart_from id="fuyasu-increasesth" />
+                <keep_apart_from id="takamaru-rise" />
                 <!--
                    ChatGPT: With concrete quantities, 増やす is usually preferred, whereas 増す has a strong tendency
                    towards degree, intensity, quality, or abstract properties.
@@ -692,6 +694,16 @@
                   origin="ChatGPT"
                   rem="lib0 has similar"
                 />
+                <phrase
+                  ph="【追：お】われている"
+                  rom="owarete iru"
+                  tr_en="being followed"
+                  tr_de="verfolgt werden"
+                  lvl="n3"
+                  origin="Dragon Ball 3, p.38"
+                >
+                    <ask w="【追：お】われて" />
+                </phrase>
                 <sentence
                   s="シカの【後：あと】を【追：お】って、【森：もり】の【中：なか】に【入：はい】った。"
                   rom="Shika no ato o otte, mori no naka ni haitta."
@@ -740,7 +752,7 @@
               hint_en="v.t."
               lvl="n3"
               id="toku-untie"
-              rem="appears in Doraemon 13, p.185 (example already used)"
+              appearsIn="Doraemon 13, p.185"
             >
                 <keep_apart_from id="kaiketsu-solution" />
                 <keep_apart_from id="sumu-end" />

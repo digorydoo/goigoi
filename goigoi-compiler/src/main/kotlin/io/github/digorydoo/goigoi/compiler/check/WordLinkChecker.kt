@@ -1,4 +1,4 @@
-package io.github.digorydoo.goigoi.compiler.check.prechecks
+package io.github.digorydoo.goigoi.compiler.check
 
 import ch.digorydoo.kutils.cjk.JLPTLevel
 import ch.digorydoo.kutils.cjk.isHiragana
@@ -8,6 +8,7 @@ import io.github.digorydoo.goigoi.compiler.vocab.CompilerUnyt
 import io.github.digorydoo.goigoi.compiler.vocab.CompilerVocab
 import io.github.digorydoo.goigoi.compiler.vocab.CompilerWord
 import io.github.digorydoo.goigoi.compiler.vocab.CompilerWordLink
+import io.github.digorydoo.goigoi.compiler.vocab.CompilerWordLink.Kind
 
 class WordLinkChecker {
     private data class UnytAndWord(val unyt: CompilerUnyt, val word: CompilerWord)
@@ -19,7 +20,7 @@ class WordLinkChecker {
             throw CheckFailed("Link must not refer to its own word!")
         }
 
-        if (link.kind == CompilerWordLink.Kind.XML_SEE_ALSO) {
+        if (link.kind == Kind.XML_SEE_ALSO) {
             // Check see-also link's type.
 
             val allowedTypes = arrayOf(
@@ -56,10 +57,15 @@ class WordLinkChecker {
         }
 
         when (link.kind) {
-            CompilerWordLink.Kind.XML_SEE_ALSO -> checkSeeAlso(link, word, vocab)
-            CompilerWordLink.Kind.XML_KEEP_APART -> checkKeepApart(link, word, unyt, vocab)
-            CompilerWordLink.Kind.XML_KEEP_TOGETHER -> checkKeepTogether(link, word, unyt, vocab)
-            else -> throw CheckFailed("Unexpected kind of link: ${link.kind}")
+            Kind.XML_SEE_ALSO -> checkSeeAlso(link, word, vocab)
+            Kind.XML_KEEP_APART -> checkKeepApart(link, word, unyt, vocab)
+            Kind.XML_KEEP_TOGETHER -> checkKeepTogether(link, word, unyt, vocab)
+
+            Kind.AUTO_SAME_READING,
+            Kind.AUTO_SAME_KANJI,
+            Kind.AUTO_SAME_EN_TRANSLATION,
+            Kind.AUTO_SAME_DE_TRANSLATION,
+            -> Unit // these kinds were added automatically, no check needed
         }
     }
 
@@ -78,7 +84,7 @@ class WordLinkChecker {
                 // Check that see-also link is mentioned by both sides.
 
                 val backLink = toWord.links.firstOrNull {
-                    it.wordId == fromWord.id && it.kind == CompilerWordLink.Kind.XML_SEE_ALSO
+                    it.wordId == fromWord.id && it.kind == Kind.XML_SEE_ALSO
                 }
 
                 if (backLink == null) {
@@ -187,7 +193,7 @@ class WordLinkChecker {
             require(otherId != fromWord.id) // otherwise we have a see-also link that links to its own word
 
             if (otherLevel != JLPTLevel.Nx) {
-                if (fromWord.links.none { it.wordId == otherId && it.kind == CompilerWordLink.Kind.XML_KEEP_APART }) {
+                if (fromWord.links.none { it.wordId == otherId && it.kind == Kind.XML_KEEP_APART }) {
                     val fromCtx = arrayOf(fromWord.hint.en, fromWord.hint2?.en)
                         .filter { it != "" }
                         .filterNotNull()
@@ -217,7 +223,7 @@ class WordLinkChecker {
                 )
             }
 
-            if (otherWord.links.none { it.wordId == fromWord.id && it.kind == CompilerWordLink.Kind.XML_KEEP_APART }) {
+            if (otherWord.links.none { it.wordId == fromWord.id && it.kind == Kind.XML_KEEP_APART }) {
                 missingBackLink = otherWord
                 unytOfWordMissingBackLink = otherUnyt
             }
@@ -258,7 +264,7 @@ class WordLinkChecker {
             var backLinkFound = false
 
             otherWord.links.forEach {
-                if (it.wordId == fromWord.id && it.kind == CompilerWordLink.Kind.XML_KEEP_TOGETHER) {
+                if (it.wordId == fromWord.id && it.kind == Kind.XML_KEEP_TOGETHER) {
                     if (backLinkFound) {
                         throw CheckFailed("Multiple back-links from word ${fromWord.id} to ${see.wordId} found")
                     }
