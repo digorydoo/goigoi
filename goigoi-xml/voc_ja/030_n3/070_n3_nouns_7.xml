@@ -13,11 +13,126 @@
       defaultHint_en="noun"
       defaultHint_de="Nomen"
       lvl="n3"
-      requiresSentences="true"
-      requiresPhrases="true"
+      requiresSentences="false"
+      requiresPhrases="false"
     >
         <section>
             <!-- unsorted -->
+            <word
+              w="【高：こう】【速：そく】"
+              rom="kōsoku"
+              tr_en="high-speed; rapid; express"
+              tr_de="Hochgeschwindigkeit; Express"
+              hint_en="noun; na-adjective"
+              hint_de="Nomen; Na-Adjektiv"
+              lvl="n3"
+              category="transportation"
+              id="kōsoku-hispeed"
+            >
+                <!-- kōsoku-dōro is a phrase of dōro -->
+                <phrase
+                  ph="【高：こう】【速：そく】【道：どう】【路：ろ】を【走：はし】るトラック"
+                  rom="kōsoku-dōro o hashiru torakku"
+                  tr_en="a truck driving on a highway"
+                  tr_de="ein auf der Autobahn fahrender Truck"
+                  lvl="n3"
+                  origin="jpod101 audio"
+                />
+                <sentence
+                  s="【高：こう】【速：そく】【道：どう】【路：ろ】は【何：なん】【千：ぜん】もの【車：くるま】で【渋：じゅう】【滞：たい】した。"
+                  rom="Kōsoku-dōro wa nanzen mo no kuruma de jūtai shita."
+                  tr_en="The highway was congested with thousands of cars."
+                  tr_de="Auf der Autobahn staute sich der Verkehr mit tausenden von Autos."
+                  lvl="n3"
+                  origin="lib0"
+                  rem="jisho has nx for nanzen"
+                />
+            </word>
+            <word
+              w="【一：ひと】【言：こと】"
+              rom="hito-koto"
+              tr_en="a few words; brief comment"
+              tr_de="ein paar Worte; kurzer Kommentar"
+              hint_en="noun; suru verb"
+              hint_de="Nomen; Suru-Verb"
+              lvl="n3"
+              category="talking"
+              id="hitokoto-fewwords"
+            >
+                <phrase
+                  ph="【一：ひと】【言：こと】も【言：い】わないで【出：で】て【行：い】く"
+                  rom="hito-koto mo iwanai de dete iku"
+                  tr_en="to leave without saying a word"
+                  tr_de="hinausgehen, ohne ein Wort zu sagen"
+                  lvl="n3"
+                  origin="lib0 modified"
+                />
+                <sentence
+                  s="【彼：かれ】は【一：ひと】【言：こと】も【答：こた】えなかった。"
+                  rom="Kare wa hito-koto mo kotaenakatta."
+                  tr_en="He did not answer with a single word."
+                  tr_de="Er antwortete kein Wort."
+                  lvl="n3"
+                  origin="lib0"
+                />
+            </word>
+            <word
+              w="【最：さい】【終：しゅう】"
+              rom="saishū"
+              tr_en="last; final; closing"
+              tr_de="letzte(r); finale(r)"
+              hint_en="noun"
+              hint_de="Nomen"
+              lvl="n3"
+              id="saishū-final"
+            >
+                <see id="saigo-end" type="closely related" />
+                <keep_apart_from id="owari-end" />
+                <keep_apart_from id="saigo-end" />
+                <phrase
+                  ph="【最：さい】【終：しゅう】バスに【遅：おく】れる"
+                  rom="saishū basu ni okureru"
+                  tr_en="to be late for the last bus"
+                  tr_de="den letzten Bus verpassen"
+                  lvl="n3"
+                  origin="lib0"
+                />
+                <sentence
+                  s="【最：さい】【終：しゅう】【電：でん】【車：しゃ】はいつ【出：で】ますか。"
+                  rom="Saishū densha wa itsu demasu ka?"
+                  tr_en="When does the last train leave?"
+                  tr_de="Wann fährt der letzte Zug?"
+                  lvl="n3"
+                  origin="lib0"
+                />
+            </word>
+            <word
+              w="【迷：まい】【子：ご】"
+              rom="maigo"
+              tr_en="lost child; missing child; lost person"
+              tr_de="vermisstes Kind; fehlendes Kind; vermisste Person"
+              lvl="n3"
+              id="maigo-lostchild"
+              appearsIn="Dragon Ball 3, p.120; Doraemon 20, p.37"
+            >
+                <keep_apart_from id="mayou-getlost" />
+                <phrase
+                  ph="【迷：まい】【子：ご】になる"
+                  rom="maigo ni naru"
+                  tr_en="to lose one's way; to get lost"
+                  tr_de="vom Weg abkommen; sich verlaufen"
+                  lvl="n3"
+                  origin="Doraemon 20, p.37"
+                />
+                <sentence
+                  s="【迷：まい】【子：ご】になっちゃった。"
+                  rom="Maigo ni nacchatta."
+                  tr_en="I've got lost."
+                  tr_de="Ich habe mich verlaufen."
+                  lvl="n3"
+                  origin="Doraemon 20, p.37"
+                />
+            </word>
             <word
               w="【美：び】【術：じゅつ】【館：かん】"
               rom="bijutsu-kan"
@@ -94,44 +209,6 @@
                   tr_de="An zeitgenössischer Kunst habe ich nicht das geringste Interesse."
                   lvl="n3"
                   origin="lib0"
-                />
-            </word>
-            <word
-              w="【同：どう】【僚：りょう】"
-              rom="dōryō"
-              tr_en="co-worker; colleague"
-              tr_de="Kollege; Mitarbeiter"
-              lvl="n3"
-              category="business, people"
-              id="dōryō-coworker"
-              appearsIn="GENKI2 L21"
-            >
-                <keep_apart_from id="shokuin-personnel" />
-                <keep_apart_from id="shiyōnin-employee" />
-                <keep_apart_from id="kaishain-employee" />
-                <keep_apart_from id="jūgyōin-employee" />
-                <keep_apart_from id="otsure-companion" />
-                <keep_apart_from id="aite-companion" />
-                <keep_apart_from id="naka-relation" rem="ambiguity in phrases" />
-                <phrase
-                  ph="【友：ゆう】【人：じん】であり【同：どう】【僚：りょう】"
-                  rom="yūjin de ari dōryō"
-                  tr_en="a friend and colleague"
-                  tr_de="ein Freund und Kollege"
-                  explanation_en="The phrasing 〜であり〜 gives it a slightly formal or written tone."
-                  explanation_de="Das Konstrukt 〜であり〜 gibt dem Ausdruck einen formellen oder geschriebenen Ton."
-                  lvl="n3"
-                  origin="jpod101 audio"
-                  rem="verified with ChatGPT"
-                />
-                <sentence
-                  s="【二：ふた】【人：り】とも【私：わたし】の【同：どう】【僚：りょう】です。"
-                  rom="Futari to mo watashi no dōryō desu."
-                  tr_en="Both of them are my colleagues."
-                  tr_de="Beide sind meine Kollegen."
-                  lvl="n3"
-                  origin="lib0"
-                  rem="verified with ChatGPT"
                 />
             </word>
             <word
@@ -1061,6 +1138,8 @@
                 <keep_apart_from id="shūki-period" />
                 <!--
                     A period in the mathematical sense is 周期・しゅうき (n1)
+                    Nihongo no Mori uses 時期 in the sense of 'season':
+                    https://youtu.be/gv6Vp1c_vu8?si=-A3P9G4Cp_JJtK0z&t=135
                 -->
                 <phrase
                   ph="【適：てき】【切：せつ】な【時：じ】【期：き】に"
@@ -1108,6 +1187,7 @@
                 <keep_apart_from id="benkyō-study" />
                 <keep_apart_from id="chishiki-knowledge" />
                 <keep_apart_from id="gakushū-study" />
+                <keep_apart_from id="shōchi-knowledge" />
                 <phrase
                   ph="【学：がく】【問：もん】の【自：じ】【由：ゆう】"
                   rom="gakumon no jiyū"
@@ -1511,34 +1591,6 @@
                 />
             </word>
             <word
-              w="【見：み】【送：おく】り"
-              rom="mi-okuri"
-              tr_en="seeing one off; farewell; escort"
-              tr_de="Verabschiedung; Eskorte"
-              lvl="n3"
-              category="transportation"
-              id="miokuri-farewell"
-            >
-                <see id="miokuru-seesboff" type="verb" />
-                <keep_apart_from id="miokuru-seesboff" />
-                <phrase
-                  ph="【見：み】【送：おく】りに【行：い】く"
-                  rom="miokuri ni iku"
-                  tr_en="to go and see so. off"
-                  tr_de="zur Verabschiedung hingehen"
-                  lvl="n3"
-                  origin="lib0"
-                />
-                <sentence
-                  s="【彼：かれ】を【見：み】【送：おく】りに【空：くう】【港：こう】に【行：い】った。"
-                  rom="Kare o mi-okuri ni kūkō ni itta."
-                  tr_en="I went to the airport to see him off."
-                  tr_de="Ich ging zum Flughafen, um ihn zu verabschieden."
-                  lvl="n3"
-                  origin="lib0"
-                />
-            </word>
-            <word
               w="【取：と】り【替：か】え"
               rom="tori-kae"
               tr_en="swap; exchange"
@@ -1651,32 +1703,6 @@
                   lvl="n3"
                   origin="lib0"
                   rem="verified with ChatGPT; ChatGPT says, it's a somewhat old-fashioned proverb"
-                />
-            </word>
-            <word
-              w="【爆：ばく】【発：はつ】"
-              rom="bakuhatsu"
-              tr_en="explosion; detonation"
-              tr_de="Explosion; Detonation"
-              lvl="n3"
-              category="manga-anime, military"
-              id="bakuhatsu-explosion"
-            >
-                <phrase
-                  ph="【爆：ばく】【発：はつ】の【原：げん】【因：いん】"
-                  rom="bakuhatsu no gen'in"
-                  tr_en="the cause of the explosion"
-                  tr_de="der Grund der Explosion"
-                  lvl="n3"
-                  origin="lib0"
-                />
-                <sentence
-                  s="【爆：ばく】【発：はつ】で【建：たて】【物：もの】【全：ぜん】【体：たい】が【揺：ゆ】れた。"
-                  rom="Bakuhatsu de tatemono zentai ga yureta."
-                  tr_en="The explosion shook the whole building."
-                  tr_de="Durch die Explosion bebte das ganze Gebäude."
-                  lvl="n3"
-                  origin="lib0"
                 />
             </word>
             <word
@@ -1843,34 +1869,6 @@
                   tr_de="Diese Suppe schmeckt nach Zwiebeln."
                   lvl="n3"
                   origin="lib0"
-                />
-            </word>
-            <word
-              w="【実：じっ】【験：けん】"
-              rom="jikken"
-              tr_en="experiment"
-              tr_de="Experiment; experimentieren"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
-              lvl="n3"
-              category="science"
-              id="jikken-experiment"
-            >
-                <phrase
-                  ph="【実：じっ】【験：けん】を【行：おこな】う"
-                  rom="jikken o okonau"
-                  tr_en="to conduct an experiment"
-                  tr_de="ein Experiment durchführen"
-                  lvl="n3"
-                  origin="ChatGPT"
-                />
-                <sentence
-                  s="【来：らい】【週：しゅう】、【実：じっ】【験：けん】を【行：おこな】う【予：よ】【定：てい】です。"
-                  rom="Raishū, jikken o okonau yotei desu."
-                  tr_en="We plan to conduct the experiment next week."
-                  tr_de="Wir planen, das Experiment nächste Woche durchzuführen."
-                  lvl="n3"
-                  origin="ChatGPT"
                 />
             </word>
             <word

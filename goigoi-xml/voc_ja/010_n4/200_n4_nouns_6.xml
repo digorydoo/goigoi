@@ -1324,7 +1324,9 @@
             >
                 <keep_apart_from id="uchi-while" rem="avoid ambiguitiy in phrases and sentences" />
                 <keep_apart_from id="uchi-house" rem="avoid ambiguitiy in phrases and sentences" />
-                <keep_apart_from id="n5-katei" />
+                <keep_apart_from id="katei-home" />
+                <keep_apart_from id="taku-home" />
+                <keep_together id="taku-home" />
                 <phrase
                   ph="お【宅：たく】の【子：こ】【供：ども】さん"
                   rom="o-taku no kodomo-san"
@@ -1341,6 +1343,19 @@
                   lvl="n4"
                   origin="ChatGPT"
                 />
+            </word>
+            <word
+              w="【宅：たく】"
+              rom="taku"
+              tr_en="house; one's home; one's husband"
+              hint_en="noun; suffix"
+              lvl="n4"
+              id="taku-home"
+              HIDDEN="true"
+              rem="jisho has n3"
+            >
+                <keep_apart_from id="otaku-home" />
+                <keep_together id="otaku-home" />
             </word>
             <word
               w="【携：けい】【帯：たい】"

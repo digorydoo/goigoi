@@ -792,15 +792,18 @@ class Stats(
             }
 
         println("")
-        println("All readings with their kanjis:")
 
-        readings
-            .toSortedMap()
-            .forEach { (kana, kanjis) ->
-                println("   $kana: " + kanjis.sorted().joinToString("、"))
-            }
-
-        println("")
+        // Removed, because the above is enough for verifying newly added kanjis and their readings.
+        //
+        // println("All readings with their kanjis:")
+        //
+        // readings
+        //     .toSortedMap()
+        //     .forEach { (kana, kanjis) ->
+        //         println("   $kana: " + kanjis.sorted().joinToString("、"))
+        //     }
+        //
+        // println("")
     }
 
     private fun printHintStats() {
@@ -1070,6 +1073,7 @@ class Stats(
             "Kaname Naito",
             "Langenscheidt",
             "Miku",
+            "Nihongo no Mori",
             "Oxford",
             "Yuko",
             "duolingo",

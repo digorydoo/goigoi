@@ -164,6 +164,7 @@
               hint_de="Nomen; Suru-Verb"
               lvl="n2"
               id="ōen-cheer"
+              appearsIn="Dragon Ball 3, p.190"
             >
                 <phrase
                   ph="【大：おお】きな【声：こえ】で【応：おう】【援：えん】する"
@@ -474,7 +475,9 @@
               id="binbō-poverty"
               appearsIn="GENKI2 L22"
               rem="jisho has n1"
-            />
+            >
+                <keep_apart_from id="kyūbō-poverty" />
+            </word>
             <word
               w="【部：ぶ】【下：か】"
               rom="buka"
@@ -591,9 +594,8 @@
               tr_de="Lagerhaus"
               lvl="n2"
               id="sōko-warehouse"
-            >
-                <!-- should this have category shopping, or is it more the house? -->
-            </word>
+              appearsIn="Doraemon 20, p.7"
+            />
             <word
               w="【乗：の】り【換：か】え"
               rom="norikae"
@@ -715,7 +717,9 @@
               category="fashion"
               id="oshare-smartlydressed"
               appearsIn="GENKI2 p.84"
-            />
+            >
+                <see id="shareru-dressstylishly" type="verb" />
+            </word>
             <word
               w="【香：こう】【水：すい】"
               rom="kōsui"

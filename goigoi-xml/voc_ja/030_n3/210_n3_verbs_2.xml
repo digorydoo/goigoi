@@ -99,6 +99,7 @@
               id="kidzuku-notice"
             >
                 <keep_apart_from id="samasu-awaken" />
+                <keep_apart_from id="ki-mood2" rem="contains ki ga tsuku" />
                 <accept w="気付く" as="alt-spelling-same-word" />
                 <!--
                   ph="【正：しょう】【気：き】づく"
@@ -138,6 +139,17 @@
                   rem="verified with ChatGPT"
                 >
                     <ask w="【活：かっ】【気：き】づき" />
+                </sentence>
+                <sentence
+                  s="【家：いえ】を【出：で】てから、【忘：わす】れ【物：もの】に【気：き】づいた。"
+                  rom="Ie o dete kara, wasuremono ni kidzuita."
+                  tr_en="After leaving the house, I noticed I had forgotten something."
+                  tr_de="Nachdem ich aus dem Haus gegangen war, stellte ich fest, dass ich etwas vergessen hatte."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/gv6Vp1c_vu8?si=ygLrcz2OKZVeGsd3&amp;t=25"
+                >
+                    <ask w="【気：き】づいた" />
                 </sentence>
             </word>
             <word
@@ -1769,6 +1781,8 @@
               id="hirogaru-spread"
             >
                 <see id="hirogeru-widen" type="v.t." />
+                <see id="hiromeru-spread" type="closely related" />
+                <keep_apart_from id="hiromeru-spread" />
                 <!-- there are two nouns: hirogari and hirosa -->
                 <phrase
                   ph="【全：ぜん】【国：こく】に【広：ひろ】がる"
@@ -1878,6 +1892,7 @@
               lvl="n3"
               category="general, light"
               id="ateru-hit"
+              appearsIn="Doraemon 20, p.28"
             >
                 <see id="ataru-hit" type="v.i." />
                 <keep_apart_from id="naguru-hit" />

@@ -15,6 +15,7 @@ import io.github.digorydoo.goigoi.core.prog_study.QAPicker.Companion.MAX_NUM_CHA
 
 class WordChecker {
     private val romajisSet = mutableSetOf<String>()
+    private val kanjiKanaMap = mutableMapOf<String, CompilerWord>()
 
     fun check(word: CompilerWord, unyt: CompilerUnyt) {
         @Suppress("SimplifyBooleanWithConstants")
@@ -84,6 +85,24 @@ class WordChecker {
                     throw CheckFailed("Rōmaji (${ck1}) not contained in custom word id: ${word.id}")
                 }
             }
+        }
+
+        // Check that kanji・kana is unique in all of vocab
+
+        if (word.kanji != word.kana) {
+            val kanjiKana = "${word.kanji}・${word.kana}"
+
+            kanjiKanaMap[kanjiKana]?.let { duplicate ->
+                if (!word.allowDuplicate || !duplicate.allowDuplicate) {
+                    throw CheckFailed(
+                        "There is a duplicate of the word w=\"${word.primaryForm.raw}\"!\n" +
+                            "   A: ${word.id}, allowDuplicate=${word.allowDuplicate}\n" +
+                            "   B: ${duplicate.id}, allowDuplicate=${duplicate.allowDuplicate}"
+                    )
+                }
+            }
+
+            kanjiKanaMap[kanjiKana] = word
         }
 
         // Check that appearsIn uses the known origins
@@ -259,12 +278,6 @@ class WordChecker {
 
         if (word.romaji.isNotEmpty()) {
             romajisSet.add(word.romaji)
-        }
-
-        // Require rōmaji to contain at least one dash when primaryForm contains 々
-
-        if (unyt.hasRomaji && word.primaryForm.contains("々") && !word.romaji.contains("-")) {
-            throw CheckFailed("Rōmaji should contain a dash when primaryForm contains 々: ${word.romaji}")
         }
 
         // Brackets may only be specified if unyt supports furigana

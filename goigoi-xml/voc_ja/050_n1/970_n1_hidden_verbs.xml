@@ -17,17 +17,42 @@
         <section>
             <!-- unsorted -->
             <word
-              w="【励：はげ】む"
-              rom="hagemu"
-              tr_en="to work hard; to strive; to be zealous"
-              tr_de="hart arbeiten; sich anstrengen; eifrig sein"
-              hint_en="v.i."
+              w="【生：い】かす"
+              rom="ikasu"
+              tr_en="to make use of; to put to good use; to keep alive"
+              tr_de="nutzen; sinnvoll einsetzen; am Leben erhalten"
+              hint_en="v.t."
               lvl="n1"
-              id="hagemu-strive"
-              appearsIn="Dragon Ball 3, p.99"
+              id="ikasu-makeuse"
+              appearsIn="Dragon Ball 3, p.112"
             >
-                <keep_apart_from id="isshōkenmei-utmosteffort" />
-                <keep_apart_from id="omoikiri-withallstrength" />
+                <!--
+                    to make use of; to put to good use;
+                    to leverage (skills); to capitalize on (experience);
+                    to let live; to keep alive
+                -->
+            </word>
+            <word
+              w="【据：す】え【付：つ】ける"
+              rom="sue-tsukeru"
+              tr_en="to install; to equip; to set up"
+              tr_de="installieren; ausrüsten (mit); aufsetzen"
+              hint_en="v.t."
+              lvl="n1"
+              id="suetsukeru-install"
+              appearsIn="Doraemon 20, p.7"
+            />
+            <word
+              w="【果：は】たす"
+              rom="hatasu"
+              tr_en="to accomplish; to achieve; to carry out"
+              tr_de="bewirken; erreichen; durchführen"
+              hint_en="v.t."
+              lvl="n1"
+              id="hatasu-accomplish"
+              appearsIn="Dragon Ball 3, p.164"
+            >
+                <see id="hatashite-sureenough" type="closely related" />
             </word>
             <word
               w="【鍛：きた】える"
@@ -37,7 +62,7 @@
               hint_en="v.t."
               lvl="n1"
               id="kitaeru-forge"
-              appearsIn="Dragon Ball 3, p.93"
+              appearsIn="Dragon Ball 3, p.93; Dragon Ball 3, p.112"
             />
             <word
               w="【養：やしな】う"
@@ -496,7 +521,11 @@
               lvl="n1"
               category="looking"
               id="tsuburu-shut"
-            />
+            >
+                <!--
+                   Also has reading tsumuru; appears in Doraemon 20, p.42 as 目をつむる
+                -->
+            </word>
             <word
               w="【捗：はかど】る"
               rom="hakadoru"
@@ -573,16 +602,6 @@
               lvl="n1"
               id="yubisasu-pointat"
             />
-            <word
-              w="【果：は】たす"
-              rom="hatasu"
-              tr_en="to accomplish; to achieve; to carry out"
-              hint_en="v.t."
-              lvl="n1"
-              id="hatasu-accomplish"
-            >
-                <see id="hatashite-sureenough" type="closely related" />
-            </word>
             <word
               w="【改：あらた】まる"
               rom="aratamaru"
@@ -947,7 +966,10 @@
               tr_en="to finish up; to complete; to finish off; to get through; to polish off"
               hint_en="ichidan verb; v.t."
               lvl="n1"
-            />
+              id="shiageru-finishup"
+            >
+                <see id="shiage-finish" type="noun" />
+            </word>
             <word
               w="【出：で】【切：き】る"
               rom="dekiru"
@@ -998,6 +1020,7 @@
               tr_en="to change (into); to turn (into); to transform (into); to become / to influence"
               hint_en="suru verb - special class; v.t. &amp; i."
               lvl="n1"
+              id="kasuru-turninto"
             />
             <word
               w="【導：みちび】く"

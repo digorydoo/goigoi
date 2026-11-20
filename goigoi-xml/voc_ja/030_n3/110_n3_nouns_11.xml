@@ -17,150 +17,80 @@
       requiresPhrases="false"
     >
         <section>
+            <!-- unsorted -->
             <word
-              w="【営：えい】【業：ぎょう】"
-              rom="eigyō"
-              tr_en="business operations; sales promotion"
-              tr_de="Geschäftbetrieb; Verkaufsförderung"
-              hint_en="activity of generating business"
-              hint_de="geschäftsfördernde Tätigkeit"
+              w="【商：しょう】【売：ばい】"
+              rom="shōbai"
+              tr_en="trade; business; occupation"
+              tr_de="Handel; Geschäft; Branche"
               lvl="n3"
-              category="business, trade"
-              id="eigyō-trade"
+              category="trade, business"
+              id="shōbai-trade"
             >
-                <keep_apart_from id="shōbai-trade" />
+                <keep_apart_from id="eigyō-trade" />
                 <keep_apart_from id="hanbai-sales" />
                 <phrase
-                  ph="【営：えい】【業：ぎょう】【会：かい】【議：ぎ】"
-                  rom="eigyō-kaigi"
-                  tr_en="sales meeting"
-                  tr_de="Verkaufstagung"
+                  ph="【自：じ】【分：ぶん】の【商：しょう】【売：ばい】を【始：はじ】める"
+                  rom="jibun no shōbai o hajimeru"
+                  tr_en="to start one's own business"
+                  tr_de="ein eigenes Geschäft gründen"
                   lvl="n3"
-                  origin="jpod101 audio"
-                  rem="verified with the web"
-                />
-                <phrase
-                  ph="【自：じ】【営：えい】【業：ぎょう】"
-                  rom="ji-eigyō"
-                  tr_en="self-employment; independent business"
-                  tr_de="Selbstanstellung; unabhängiges Geschäft"
-                  lvl="n3"
-                  origin="lib0"
-                  rem="verified with ChatGPT; jisho has nx"
-                />
-                <sentence
-                  s="この【店：みせ】は【日：にち】【曜：よう】【日：び】も【営：えい】【業：ぎょう】しています。"
-                  rom="Kono mise wa nichi-yōbi mo eigyō shite imasu."
-                  tr_en="This shop does business (is open) even on Sundays."
-                  tr_de="Dieser Laden macht selbst an Sonntagen Geschäft (hat offen)."
-                  lvl="n3"
-                  origin="ChatGPT"
-                  rem="jpod101 audio has a similar but longer sentence"
-                />
-            </word>
-            <word
-              w="【単：たん】【位：い】"
-              rom="tan'i"
-              tr_en="unit; (academic) credits; in amounts of"
-              tr_de="Einheit; (akademische) Kreditpunkte; in Mengen von"
-              lvl="n3"
-              category="science"
-              id="tani-unit"
-            >
-                <phrase
-                  ph="【単：たん】【位：い】を【取：と】る"
-                  rom="tan'i o toru"
-                  tr_en="to earn (academic) credits"
-                  tr_de="(akademische) Kreditpunkte erhalten"
-                  lvl="n3"
-                  origin="ChatGPT"
-                />
-                <phrase
-                  ph="【単：たん】【位：い】を【落：お】とす"
-                  rom="tan'i o otosu"
-                  tr_en="to fail to earn (academic) credits; to fail a course"
-                  tr_de="(akademische) Kreditpunkte nicht erhalten"
-                  lvl="n3"
-                  origin="ChatGPT"
-                />
-                <sentence
-                  s="【長：なが】さの【単：たん】【位：い】はメートルです。"
-                  rom="Nagasa no tan'i wa mētoru desu."
-                  tr_en="The unit of length is the metre."
-                  tr_de="Die Einheit einer Länge ist der Meter."
-                  lvl="n3"
-                  origin="ChatGPT"
-                />
-                <sentence
-                  s="ボートを【時：じ】【間：かん】【単：たん】【位：い】で【借：か】りられる。"
-                  rom="Bōto o jikan-tan'i de karirareru."
-                  tr_en="You can hire a boat by the hour."
-                  tr_de="Du kannst ein Boot auf Stundenbasis mieten."
-                  lvl="n3"
-                  origin="lib0"
-                />
-            </word>
-            <word
-              w="【株：かぶ】"
-              rom="kabu"
-              tr_en="stock; share"
-              tr_de="Aktien; Aktienanteil"
-              lvl="n3"
-              category="finances, business"
-              id="kabu-stock"
-            >
-                <!--
-                    急落・きゅうらく・sudden fall (nx)・株価が急落した (lib0)
-                    急騰・きゅうとう・sudden rise (nx)・株価が急騰した (self)
-                -->
-                <keep_apart_from id="kabushiki-share" />
-                <phrase
-                  ph="【会：かい】【社：しゃ】の【株：かぶ】"
-                  rom="kaisha no kabu"
-                  tr_en="company shares"
-                  tr_de="Firmenaktien"
-                  lvl="n3"
-                  origin="lib0"
-                />
-                <sentence
-                  s="【最：さい】【近：きん】【株：かぶ】の【値：ね】【段：だん】が【落：お】ちている。"
-                  rom="Saikin kabu no nedan ga ochite iru."
-                  tr_en="The prices of shares have been falling recently."
-                  tr_de="Die Aktienpreise sind in letzter Zeit gefallen."
-                  lvl="n3"
-                  origin="Oxford p.44"
-                  rem="a more specific word for stock prices is 株価・かぶか, which is nx"
-                />
-            </word>
-            <word
-              w="【議：ぎ】【長：ちょう】"
-              rom="gichō"
-              tr_en="speaker of an assembly; chairman"
-              tr_de="Sprecher einer Versammlung; Vorsitzende"
-              lvl="n3"
-              category="politics, people"
-              id="gichō-chairman"
-            >
-                <keep_apart_from id="gīn-memberofparlia" />
-                <keep_apart_from id="iin-committeemember" />
-                <phrase
-                  ph="【議：ぎ】【長：ちょう】に【選：えら】ばれる"
-                  rom="gichō ni erabareru"
-                  tr_en="to be elected chairman"
-                  tr_de="zum Vorsitzenden gewählt werden"
-                  lvl="n3"
-                  origin="lib0"
+                  origin="self"
                   rem="verified with ChatGPT"
                 />
                 <sentence
-                  s="【彼：かれ】は【議：ぎ】【長：ちょう】に【選：えら】ばれた。"
-                  rom="Kare wa gichō ni erabareta."
-                  tr_en="He was elected chairman."
-                  tr_de="Er wurde zum Vorsitzenden gewählt."
-                  explanation_en="「選ばれる」is the passive form of「選ぶ」"
-                  explanation_de="「選ばれる」ist die passive Form von「選ぶ」"
+                  s="ご【商：しょう】【売：ばい】は【何：なん】ですか。"
+                  rom="Go-shōbai wa nan desu ka?"
+                  tr_en="What is your business?"
+                  tr_de="In welcher Branche sind Sie tätig?"
                   lvl="n3"
                   origin="lib0"
+                  rem="verified with ChatGPT, including pronounciation of 何"
+                />
+                <sentence
+                  s="【山：やま】【田：だ】さんは【商：しょう】【売：ばい】がうまい【人：ひと】だね。"
+                  rom="Yamada-san wa shōbai ga umai hito da ne."
+                  tr_en="Mr Yamada is a shrewd businessman, isn't he?"
+                  tr_de="Herr Yamada ist ein gewiefter Geschäftsmann, nicht wahr?"
+                  lvl="n3"
+                  origin="ChatGPT"
+                />
+            </word>
+            <word
+              w="【大：たい】【使：し】"
+              rom="taishi"
+              tr_en="ambassador"
+              tr_de="Botschafter"
+              hint_en="highest-ranking diplomat"
+              hint_de="Diplomat mit höchstem Rang"
+              lvl="n3"
+              category="politics, people"
+              id="taishi-ambassador"
+              rem="jisho has n5 for taishikan, n3 for taishi"
+            >
+                <keep_apart_from id="daitōryō-president" />
+                <keep_apart_from id="shushō-premier" />
+            </word>
+            <word
+              w="【制：せい】【限：げん】"
+              rom="seigen"
+              tr_en="restriction; restraint; limitation"
+              tr_de="Einschränkung; Zurückhaltung; Begrenzung"
+              hint_en="noun; suru verb"
+              hint_de="Nomen; Suru-Verb"
+              lvl="n3"
+              id="seigen-restrict"
+            >
+                <keep_apart_from id="kagiru-restrict" />
+                <keep_apart_from id="kagiri-limits" />
+                <keep_apart_from id="genkai-limit" />
+                <phrase
+                  ph="【無：む】【制：せい】【限：げん】"
+                  rom="museigen"
+                  tr_en="unlimited; unrestricted; limitless"
+                  tr_de="unlimitiert; uneingeschränkt; grenzenlos"
+                  lvl="n3"
+                  origin="Dragon Ball 3, p.168"
                 />
             </word>
             <word
@@ -213,123 +143,6 @@
                   lvl="n3"
                   origin="500mon q454"
                   rem="jisho has nx for washitsu, n2 for amado"
-                />
-            </word>
-            <word
-              w="【参：さん】【考：こう】"
-              rom="sankō"
-              tr_en="reference; consultation"
-              tr_de="Referenz; Konsultation"
-              lvl="n3"
-              id="sankō-ref"
-            >
-                <phrase
-                  ph="【参：さん】【考：こう】【書：しょ】"
-                  rom="sankō-sho"
-                  tr_en="reference book; study-aid book"
-                  tr_de="Referenzbuch; Studienhilfsbuch"
-                  lvl="n3"
-                  origin="500mon N3 q19"
-                />
-            </word>
-            <word
-              w="【供：きょう】【給：きゅう】"
-              rom="kyōkyū"
-              tr_en="supply; provision"
-              tr_de="Versorgung"
-              Langenscheidt="Versorgung"
-              lvl="n3"
-              id="kyōkyū-supply"
-            >
-                <phrase
-                  ph="【水：みず】の【供：きょう】【給：きゅう】"
-                  rom="mizu no kyōkyū"
-                  tr_en="water supply"
-                  tr_de="Wasserversorgung"
-                  lvl="n3"
-                  origin="ChatGPT"
-                />
-            </word>
-            <word
-              w="【議：ぎ】【会：かい】"
-              rom="gikai"
-              tr_en="parliament; congress"
-              tr_de="Parlament; Kongress"
-              lvl="n3"
-              category="government"
-              id="gikai-parliament"
-            >
-                <sentence
-                  s="【議：ぎ】【会：かい】は【解：かい】【散：さん】した。"
-                  rom="Gikai wa kaisan shita."
-                  tr_en="Parliament has been dissolved."
-                  tr_de="Das Parlament ist aufgelöst worden."
-                  lvl="n3"
-                  origin="lib0"
-                />
-            </word>
-            <word
-              w="【会：かい】【計：けい】"
-              rom="kaikei"
-              tr_en="accounting"
-              tr_de="Buchhaltung"
-              lvl="n3"
-              category="finances"
-              id="kaikei-account"
-            >
-                <phrase
-                  ph="【会：かい】【計：けい】【係：がかり】"
-                  rom="kaikei-gakari"
-                  tr_en="accountant; cashier"
-                  tr_de="Buchhalter; Kassierer"
-                  lvl="n3"
-                  origin="ChatGPT"
-                  rem="verified with jisho; jisho has nx, but n3 for kaikei, kakari"
-                />
-                <!--
-                お会計は、千円です。jpod101 audio
-                -->
-            </word>
-            <word
-              w="【経：けい】【営：えい】"
-              rom="keiei"
-              tr_en="management; administration; running a business"
-              tr_de="Unternehmensführung; Geschäftsleitung; ein Geschäft führen"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
-              lvl="n3"
-              id="keiei-management"
-              appearsIn="GENKI2 p.328"
-            >
-                <phrase
-                  ph="【経：けい】【営：えい】【学：がく】"
-                  rom="keieigaku"
-                  tr_en="management studies; field of business administration"
-                  tr_de="Management-Studien; Studium der Unternehmensführung"
-                  lvl="n3"
-                  origin="GENKI2 p.328"
-                />
-            </word>
-            <word
-              w="【請：せい】【求：きゅう】"
-              rom="seikyū"
-              tr_en="claim; demand; charge"
-              tr_de="Anspruch; beanspruchen"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
-              lvl="n3"
-              id="seikyū-claim"
-            >
-                <keep_apart_from id="shuchō-claim" />
-                <keep_apart_from id="chūmon-order" />
-                <keep_apart_from id="meijiru-command" />
-                <phrase
-                  ph="【保：ほ】【険：けん】を【請：せい】【求：きゅう】する"
-                  rom="hoken o seikyū suru"
-                  tr_en="to claim insurance"
-                  tr_de="Versicherung beanspruchen"
-                  lvl="n3"
-                  origin="ChatGPT"
                 />
             </word>
             <word
@@ -399,43 +212,6 @@
                   tr_de="Er hat den Rahmen seiner Studie ausgeweitet."
                   lvl="n3"
                   origin="lib0"
-                />
-            </word>
-            <word
-              w="【対：たい】【象：しょう】"
-              rom="taishō"
-              tr_en="target; object; subject"
-              tr_de="Rahmen; Umfang; Fokus"
-              studyInContext="preferred"
-              hint_en="noun"
-              hint_de="Nomen"
-              lvl="n3"
-              id="taishō-target"
-            >
-                <phrase
-                  ph="【研：けん】【究：きゅう】の【対：たい】【象：しょう】"
-                  rom="kenkyū no taishō"
-                  tr_en="the scope of the research"
-                  tr_de="der Umfang der Studie"
-                  lvl="n3"
-                  origin="lib0"
-                />
-                <phrase
-                  ph="【若：わか】【者：もの】を【対：たい】【象：しょう】にした【本：ほん】"
-                  rom="wakamono o taishō ni shita hon"
-                  tr_en="a book aimed at young people"
-                  tr_de="ein Buch für junge Leute"
-                  lvl="n3"
-                  origin="lib0"
-                />
-                <sentence
-                  s="それは【子：こ】【供：ども】を【対：たい】【象：しょう】にした【本：ほん】です。"
-                  rom="Sore wa kodomo o taishō ni shita hon desu."
-                  tr_en="That is a book aimed at children."
-                  tr_de="Dies ist ein Buch für Kinder."
-                  lvl="n3"
-                  origin="lib0 modified"
-                  rem="verified with ChatGPT; ~taishō to shita hon~ would also be correct"
                 />
             </word>
             <word
@@ -521,33 +297,6 @@
                   tr_de="Der Champion wurde mit lauter Stimme verkündet."
                   lvl="n3"
                   origin="ChatGPT"
-                />
-            </word>
-            <word
-              w="【担：たん】【当：とう】"
-              rom="tantō"
-              tr_en="being in charge; being responsible"
-              tr_de="für etw. verantwortlich sein"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
-              lvl="n3"
-              category="work, employment"
-              id="tantō-incharge"
-            >
-                <!--
-                    係・かかり: often appears in compound words
-                    担当・たんとう: can be used as a noun, or suru verb
-                -->
-                <keep_apart_from id="kakari-incharge" />
-                <keep_apart_from id="hikiukeru-takeon" />
-                <sentence
-                  s="このプロジェクトの【担：たん】【当：とう】は【誰：だれ】ですか。"
-                  rom="Kono purojekuto no tantō wa dare desu ka?"
-                  tr_en="Who is responsible for this project?"
-                  tr_de="Wer ist für dieses Projekt verantwortlich?"
-                  lvl="n3"
-                  origin="ChatGPT"
-                  rem="jisho has nx for purojekuto"
                 />
             </word>
             <word
@@ -677,6 +426,26 @@
                 />
             </word>
             <word
+              w="【期：き】【待：たい】"
+              rom="kitai"
+              tr_en="expectation; anticipation; hope"
+              tr_de="Erwartung; Hoffnung"
+              lvl="n3"
+              id="kitai-expectation"
+              appearsIn="Dragon Ball 3, p.106"
+            >
+                <!-- 無理な期待 - むりなきたい - Unrealistic expectations (ChatGPT) -->
+                <sentence
+                  s="【期：き】【待：たい】していた【結：けっ】【果：か】にならなかった。"
+                  rom="Kitai shite ita kekka ni naranakatta."
+                  tr_en="The result did not meet my expectations."
+                  tr_de="Das Resultat entsprach nicht meinen Erwartungen."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/gv6Vp1c_vu8?si=s7s5by9XilTJy-88&amp;t=111"
+                />
+            </word>
+            <word
               w="【歯：は】【磨：みが】き"
               rom="hamigaki"
               tr_en="toothpaste; brushing one's teeth"
@@ -781,16 +550,6 @@
                 <!-- implicit see-also link to bin-flight -->
             </word>
             <word
-              w="【期：き】【待：たい】"
-              rom="kitai"
-              tr_en="expectation; anticipation; hope"
-              tr_de="Erwartung; Hoffnung"
-              lvl="n3"
-              id="kitai-expectation"
-            >
-                <!-- 無理な期待 - むりなきたい - Unrealistic expectations (ChatGPT) -->
-            </word>
-            <word
               w="【合：ごう】【計：けい】"
               rom="gōkei"
               tr_en="sum; total amount"
@@ -861,218 +620,186 @@
               id="busshitsu-matter"
             />
             <word
-              w="【発：はっ】【行：こう】"
-              rom="hakkō"
-              tr_en="publication; issue"
-              tr_de="Veröffentlichung; Ausgabe"
+              w="【決：けっ】【定：てい】"
+              rom="kettei"
+              tr_en="decision; determination"
+              tr_de="Entscheidung"
               hint_en="noun; suru verb"
               hint_de="Nomen; Suru-Verb"
               lvl="n3"
-              category="news"
-              id="hakkō-publication"
-            />
+              id="kettei-decision"
+              appearsIn="Dragon Ball 3, p.124; Dragon Ball 3, p.141"
+            >
+                <!-- この決定は最終的だ。 This decision is final. (lib0) -->
+            </word>
             <word
-              w="【絶：ぜつ】【滅：めつ】"
-              rom="zetsumetsu"
-              tr_en="extinction; extermination; wiping out"
-              tr_de="Aussterben; Ausrottung; auslöschen"
+              w="【開：かい】【始：し】"
+              rom="kaishi"
+              tr_en="start; commencement; beginning"
+              tr_de="Start; Anfang; Beginn"
+              lvl="n3"
+              id="kaishi-start"
+              appearsIn="Dragon Ball 3, p.140"
+            >
+                <keep_apart_from id="hajime-start" />
+                <keep_apart_from id="hajimari-beginning" />
+            </word>
+            <word
+              w="【攻：こう】【撃：げき】"
+              rom="kōgeki"
+              tr_en="attack; assault; raid"
+              tr_de="Attacke; Angriff; Überfall"
               hint_en="noun; suru verb"
               hint_de="Nomen; Suru-Verb"
               lvl="n3"
-              category="not-good"
-              id="zetsumetsu-extinction"
+              category="government, crime"
+              id="kōgeki-attack"
+              appearsIn="Dragon Ball 3, p.103; Dragon Ball 3, p.160"
+            >
+                <!-- 攻撃に備える kōgeki ni sonaeru to prepare for an attack (lib0) -->
+            </word>
+            <word
+              w="【幕：まく】"
+              rom="maku"
+              tr_en="curtain; act (in a play); end (of a scene)"
+              tr_de="Vorhang; (Theater) Akt; Ende einer Szene"
+              hint_en="noun"
+              hint_de="Nomen"
+              lvl="n3"
+              id="maku-curtain"
+              appearsIn="Dragon Ball 3, p.164"
             />
             <word
-              w="【熱：ねっ】【中：ちゅう】"
-              rom="necchū"
-              tr_en="being enthusiastic about; being devoted to"
-              tr_de="enthusiastisch sein; sich etw. widmen"
+              w="【逮：たい】【捕：ほ】"
+              rom="taiho"
+              tr_en="arresting (of a criminal); capture"
+              tr_de="Verhaftung (eines Verbrechers); Gefangennahme"
               hint_en="noun; suru verb"
               hint_de="Nomen; Suru-Verb"
               lvl="n3"
-              category="mood"
-              id="necchū-enthusiastic"
-            />
+              category="crime"
+              appearsIn="Dragon Ball 3, p.30"
+              id="taiho-arrest"
+            >
+                <keep_apart_from id="tsukamaeru-catch" />
+            </word>
             <word
-              w="【真：ま】【心：ごころ】"
-              rom="magokoro"
-              tr_en="sincerity; true heart; devotion"
-              tr_de="Ehrlichkeit; Hingabe"
+              w="【故：ふる】【郷：さと】"
+              rom="furusato"
+              tr_en="hometown; birthplace; one's old home"
+              tr_de="Heimatstadt; Geburtsort; die alte Heimat"
+              hint_en="noun"
+              hint_de="Nomen"
               lvl="n3"
-              category="relationships, happiness"
-              id="magokoro-devotion"
-              rem="jisho has n1, but n5 for kokoro, n4 for mannaka, n3 for majime"
+              id="furusato-hometown"
+              appearsIn="Dragon Ball 3, p.45"
             />
             <word
-              w="【尊：そん】【敬：けい】"
-              rom="sonkei"
-              tr_en="respect; reverence; honour"
-              tr_de="Respekt; Achtung; ehren"
+              w="【承：しょう】【知：ち】"
+              rom="shōchi"
+              tr_en="knowledge; awareness; consent"
+              tr_de="Wissen; Kenntnisnahme; sich etw. bewusst sein"
               hint_en="noun; suru verb"
               hint_de="Nomen; Suru-Verb"
+              lvl="n3"
+              id="shōchi-knowledge"
+              appearsIn="500mon N3 q29"
+            >
+                <keep_apart_from id="gakumon-learning" />
+                <keep_apart_from id="chishiki-knowledge" />
+            </word>
+            <word
+              w="【条：じょう】【件：けん】"
+              rom="jōken"
+              tr_en="condition; requirement; prerequisite"
+              tr_de="Bedingung; Anforderung; Voraussetzung"
+              lvl="n3"
+              appearsIn="Dragon Ball 3, p.20"
+              id="jōken-condition"
+            />
+            <word
+              w="【痴：ち】【漢：かん】"
+              rom="chikan"
+              tr_en="groper; pervert"
+              tr_de="Grapscher; Perversling"
+              lvl="n3"
+              category="people, not-good"
+              id="chikan-groper"
+              appearsIn="GENKI2 L21"
+              rem="jisho has nx"
+            />
+            <word
+              w="【支：し】【店：てん】"
+              rom="shiten"
+              tr_en="branch office; branch store"
+              tr_de="Niederlassung; Filiale"
+              lvl="n3"
+              category="shopping, business"
+              id="shiten-branchstore"
+              appearsIn="GENKI2 L20"
+            />
+            <word
+              w="【招：まね】き"
+              rom="maneki"
+              tr_en="invitation"
+              tr_de="Einladung"
               lvl="n3"
               category="relationships"
-              id="sonkei-honour"
-            />
-            <word
-              w="【魅：み】【力：りょく】"
-              rom="miryoku"
-              tr_en="charm; fascination; appeal"
-              tr_de="Charme; Faszination; Reiz"
-              lvl="n3"
-              id="miryoku-charm"
-            />
-            <word
-              w="【影：えい】【響：きょう】"
-              rom="eikyō"
-              tr_en="influence; having an effect on"
-              tr_de="Auswirklung; Beeinflussung"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
-              lvl="n3"
-              id="eikyō-influence"
+              id="maneki-invitation"
+              rem="jisho has n1"
             >
-                <!-- phrase 影響を受ける (えいきょうをうける) - Be influenced (ChatGPT); compare to する -->
+                <see id="maneku-invite" type="verb" />
+                <keep_apart_from id="shōtai-invitation" />
+                <keep_apart_from id="ogoru-givetreat" />
             </word>
             <word
-              w="【帰：き】【宅：たく】"
-              rom="kitaku"
-              tr_en="returning home"
-              tr_de="Rückweg; nach Hause gehen"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
+              w="【額：がく】"
+              rom="gaku"
+              tr_en="picture frame; amount of money; sum"
+              tr_de="Bilderrahmen; (Geld) Betrag; Summe"
               lvl="n3"
-              category="transportation"
-              id="kitaku-returninghome"
-            />
-            <word
-              w="【信：しん】【用：よう】"
-              rom="shinyō"
-              tr_en="confidence; trust; reputation"
-              tr_de="Zuversicht; Vertrauen; Ruf"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
-              lvl="n3"
-              category="relationships"
-              id="shinyō-confidence"
+              id="gaku-frame"
             >
-                <sentence
-                  s="それ、ほんとに【信：しん】【用：よう】できるの？"
-                  rom="Sore, honto ni shinyō dekiru no?"
-                  tr_en="Can we really trust that (thing)?"
-                  tr_de="Können wir diesem (Ding) wirklich vertrauen?"
-                  lvl="n3"
-                  origin="Doraemon 15, p.28"
-                />
+                <keep_apart_from id="hitai-forehead" />
+                <!-- お釣りの額 (おつりのがく, otsuri no gaku) - The amount of change (ChatGPT) -->
             </word>
             <word
-              w="【友：ゆう】【人：じん】"
-              rom="yūjin"
-              tr_en="friend"
-              tr_de="Freund"
-              hint_en="formal"
-              hint_de="formell"
+              w="【位：くらい】"
+              rom="kurai"
+              tr_en="throne; government position; social standing"
+              tr_de="Thron; Regierungsstelle; soziale Stellung"
               lvl="n3"
-              category="relationships"
-              id="yūjin-friend"
+              category="government"
+              id="kurai-throne"
             >
-                <keep_apart_from id="tomodachi-friend" />
-                <phrase
-                  ph="【友：ゆう】【人：じん】と【出：で】【会：あ】う"
-                  rom="yūjin to deau"
-                  tr_en="to meet a friend"
-                  tr_de="einen Freund treffen"
-                  lvl="n3"
-                  origin="500mon N3 q5"
-                />
+                <!-- implicit see-also link to kurai-dark -->
             </word>
             <word
-              w="【感：かん】【謝：しゃ】"
-              rom="kansha"
-              tr_en="thanks; gratitude"
-              tr_de="Dank; Dankbarkeit"
+              w="【消：しょう】【防：ぼう】"
+              rom="shōbō"
+              tr_en="fire fighting; fire department; fire brigade"
+              tr_de="Feuerwehr; Feuerlöschen; Feuerbekämpfung"
               hint_en="noun; suru verb"
               hint_de="Nomen; Suru-Verb"
               lvl="n3"
-              category="relationships"
-              id="kansha-thanks"
+              category="fire, government"
+              id="shōbō-firebrigade"
             >
-                <keep_apart_from id="okage-grace" />
-                <keep_apart_from id="arigatou-thanks" />
-                <phrase
-                  ph="【感：かん】【謝：しゃ】を【表：あらわ】す"
-                  rom="kansha o arawasu"
-                  tr_en="to express thanks"
-                  tr_de="Dank ausdrücken"
-                  lvl="n3"
-                  origin="500mon N3 q9"
-                />
+                <keep_apart_from id="shōbōsho-firestation" />
             </word>
             <word
-              w="【診：しん】【察：さつ】"
-              rom="shinsatsu"
-              tr_en="medical examination"
-              tr_de="ärztliche Untersuchung"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
+              w="【作：さく】【物：もつ】"
+              rom="sakumotsu"
+              tr_en="crops; farm products; agricultural produce"
+              tr_de="Erzeugnis; landwirtschaftliche Produkte"
               lvl="n3"
-              category="health"
-              id="shinsatsu-medexamination"
+              id="sakumotsu-crops"
             >
-                <keep_apart_from id="kensa-examination" />
-                <keep_apart_from id="kenshin-healthcheckup" />
+                <!-- similar: shūkaku-harvest -->
+                <keep_apart_from id="sakuhin-work" />
+                <keep_apart_from id="shūkaku-harvest" />
+                <keep_apart_from id="seihin-product" />
             </word>
-            <word
-              w="【勢：いきお】い"
-              rom="ikioi"
-              tr_en="vigour; force; energy"
-              tr_de="Vitalität; Elan; Energie"
-              lvl="n3"
-              category="health"
-              id="ikioi-vigour"
-            >
-                <keep_apart_from id="genki-liveliness" />
-                <sentence
-                  s="すごい【勢：いきお】いで【走：はし】って【行：い】ったよ。"
-                  rom="Sugoi ikioi de hashitte itta yo."
-                  tr_en="He ran off at a tremendous pace."
-                  tr_de="Er ist mit unglaublicher Energie davongerannt."
-                  lvl="n3"
-                  origin="Doraemon 17, p.54"
-                />
-            </word>
-            <word
-              w="【論：ろん】【争：そう】"
-              rom="ronsō"
-              tr_en="controversy; debate; argument"
-              tr_de="Kontroverse; Debatte; Streitgespräch"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
-              lvl="n3"
-              category="quarrel"
-              id="ronsō-controversy"
-            />
-            <word
-              w="【通：つう】【行：こう】"
-              rom="tsūkō"
-              tr_en="passage; passing"
-              tr_de="Passage; Durchgang"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
-              lvl="n3"
-              category="transportation"
-              id="tsūkō-passage"
-            />
-            <word
-              w="【注：ちゅう】【目：もく】"
-              rom="chūmoku"
-              tr_en="notice; attention; paying attention"
-              tr_de="Vorsicht; Aufmerksamkeit; beachten"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
-              lvl="n3"
-              id="chūmoku-notice"
-            />
         </section>
     </unit>
 </vocabulary>

@@ -14,35 +14,6 @@
         <section>
             <!-- unsorted -->
             <word
-              w="【故：ふる】【郷：さと】"
-              rom="furusato"
-              tr_en="hometown; birthplace; one's old home"
-              tr_de="Heimatstadt; Geburtsort; die alte Heimat"
-              hint_en="noun"
-              hint_de="Nomen"
-              lvl="n3"
-              id="furusato-hometown"
-              appearsIn="Dragon Ball 3, p.45"
-            />
-            <word
-              w="【承：しょう】【知：ち】"
-              rom="shōchi"
-              tr_en="knowledge; awareness; consent"
-              tr_de="Wissen; Kenntnisnahme; sich etw. bewusst sein"
-              lvl="n3"
-              id="shōchi-knowledge"
-              appearsIn="500mon N3 q29"
-            />
-            <word
-              w="【条：じょう】【件：けん】"
-              rom="jōken"
-              tr_en="condition; requirement; prerequisite"
-              tr_de="Bedingung; Anforderung; Voraussetzung"
-              lvl="n3"
-              appearsIn="Dragon Ball 3, p.20"
-              id="jōken-condition"
-            />
-            <word
               w="【議：ぎ】【論：ろん】"
               rom="giron"
               tr_en="argument; discussion; controversy"
@@ -51,6 +22,22 @@
               id="giron-argument"
             >
                 <!-- 彼と議論しても無駄だ。It's no use arguing with him. (lib0) -->
+            </word>
+            <word
+              w="【景：けい】【気：き】"
+              rom="keiki"
+              tr_en="business conditions; economic climate; boom"
+              lvl="n3"
+              id="keiki-boom"
+            >
+                <sentence
+                  s="【景：けい】【気：き】が【悪：わる】くて【給：きゅう】【料：りょう】が【少：すく】ない。"
+                  rom="Keiki ga warukute kyūryō ga sukunai."
+                  tr_en="The economy is bad, so salaries are low."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/gv6Vp1c_vu8?si=SjPpyAve576KQHMT&amp;t=82"
+                />
             </word>
             <word
               w="【奇：き】【妙：みょう】"
@@ -130,7 +117,7 @@
                 <!--
                     Acc. to ChatGPT, 気味・きみ as a noun of its own is uncommon nowadays.
                     It is usually used as a suffix and pronounced as 〜ぎみ and is used to indicate a slight tendency or
-                    feeling of something. Therefore, we should set studyInContext to true.
+                    feeling of something.
                 -->
                 <keep_apart_from id="ki-mood" />
                 <keep_apart_from id="kibun-feeling" />
@@ -139,6 +126,7 @@
                 <keep_apart_from id="kimochi-sensation" />
                 <keep_apart_from id="kigen-temper" />
                 <keep_apart_from id="kankaku-sense" />
+                <keep_apart_from id="kokochi-feeling" />
                 <!--
                     s="最近ちょっと風邪気味なんです。"
                     rom="Saikin chotto kazegimi nan desu."
@@ -623,6 +611,7 @@
               id="setsu-theory"
             >
                 <keep_apart_from id="gakusetsu-theory" />
+                <keep_apart_from id="zatsuon-noise" rem="can also mean gossip" />
             </word>
             <word
               w="【可：か】"
@@ -1129,13 +1118,6 @@
               id="yachin-rent"
             />
             <word
-              w="【宅：たく】"
-              rom="taku"
-              tr_en="house; home; one's house; one's home; one's husband"
-              hint_en="noun; suffix"
-              lvl="n3"
-            />
-            <word
               w="【定：てい】【期：き】"
               rom="teiki"
               tr_en="fixed period; fixed term; regular; periodic; periodical; fixed-term commuter pass; fixed-term deposit; futures contracts"
@@ -1205,6 +1187,30 @@
               tr_en="cabinet minister"
               hint_en="noun"
               lvl="n3"
+            />
+            <word
+              w="【行：い】き"
+              rom="iki"
+              tr_en="the way there; bound for ..."
+              lvl="n3"
+              id="iki-way"
+            />
+            <word
+              w="【部：ぶ】【分：ぶん】"
+              rom="bubun"
+              tr_en="portion; section; part"
+              hint_en="noun"
+              lvl="n3"
+              id="bubun-part"
+            >
+                <keep_apart_from id="bun-part" />
+            </word>
+            <word
+              w="【大：だい】【部：ぶ】【分：ぶん】"
+              rom="dai-bubun"
+              tr_en="majority; the most part"
+              lvl="n3"
+              id="daibubun-majority"
             />
             <word
               w="【大：たい】【陸：りく】"
@@ -1386,16 +1392,6 @@
               rem="rōmaji not unique; typically as ~ no sei de, so studyInContext should be set here"
             />
             <word
-              w="【性：せい】"
-              rom="sei"
-              tr_en="nature (of a person); sex; gender; -ty; -ity; -ness; -cy"
-              hint_en="noun; suffix"
-              lvl="n3"
-              id="sei-gender"
-              HIDDEN="true"
-              rem="rōmaji not unique"
-            />
-            <word
               w="【我：われ】【々：われ】"
               rom="ware-ware"
               tr_en="we"
@@ -1422,6 +1418,7 @@
               rom="kyōchō"
               tr_en="emphasis; stress; highlight"
               lvl="n3"
+              id="kyōchō-stress"
             />
             <word
               w="【関：かん】【連：れん】"
@@ -1480,12 +1477,6 @@
               w="【援：えん】【助：じょ】"
               rom="enjo"
               tr_en="assistance; aid; support"
-              lvl="n3"
-            />
-            <word
-              w="【開：かい】【始：し】"
-              rom="kaishi"
-              tr_en="start; commencement; beginning"
               lvl="n3"
             />
             <word
@@ -1646,12 +1637,6 @@
               lvl="n3"
             />
             <word
-              w="【癖：くせ】"
-              rom="kuse"
-              tr_en="habit; vice"
-              lvl="n3"
-            />
-            <word
               w="【運：うん】"
               rom="un"
               tr_en="fortune; luck"
@@ -1666,13 +1651,6 @@
               lvl="n3"
               category="hands"
               id="akushu-handshake"
-            />
-            <word
-              w="【疑：ぎ】【問：もん】"
-              rom="gimon"
-              tr_en="doubt; suspicion"
-              tr_de="Zweifel; Verdacht"
-              lvl="n3"
             />
             <word
               w="【行：ぎょう】【儀：ぎ】"
@@ -1898,13 +1876,6 @@
               lvl="n3"
             />
             <word
-              w="【食：しょく】【欲：よく】"
-              rom="shokuyoku"
-              tr_en="appetite (for food)"
-              hint_en="noun"
-              lvl="n3"
-            />
-            <word
               w="【知：ち】【能：のう】"
               rom="chinō"
               tr_en="intelligence; intellect; brains"
@@ -2007,15 +1978,6 @@
               id="jijō-circumstances"
             />
             <word
-              w="【台：だい】"
-              rom="dai"
-              tr_en="stand; counter for machines, incl. vehicles"
-              hint_en="noun; counter"
-              lvl="n3"
-              category="technical"
-              id="dai-machines"
-            />
-            <word
               w="【怠：なま】ける"
               rom="namakeru"
               tr_en="to be lazy; to be idle; to slack / to neglect (e.g. one's work); to be neglectful of; to skip (e.g. school)"
@@ -2030,14 +1992,6 @@
               hint_en="noun"
               lvl="n3"
               id="yōbi-dayofweek"
-            />
-            <word
-              w="【幕：まく】"
-              rom="maku"
-              tr_en="curtain; act (in a play); end (of a scene); role (to play)"
-              hint_en="noun"
-              lvl="n3"
-              id="maku-curtain"
             />
             <word
               w="【武：ぶ】【器：き】"
@@ -2078,13 +2032,6 @@
               hint_en="noun"
               lvl="n3"
               id="sai-occasion"
-            />
-            <word
-              w="【景：けい】【気：き】"
-              rom="keiki"
-              tr_en="business conditions; economic climate; boom"
-              lvl="n3"
-              id="keiki-boom"
             />
             <word
               w="【権：けん】【利：り】"

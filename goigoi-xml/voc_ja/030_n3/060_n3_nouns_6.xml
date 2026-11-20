@@ -19,6 +19,94 @@
         <section>
             <!-- unsorted -->
             <word
+              w="【刀：かたな】"
+              rom="katana"
+              tr_en="Samurai sword; one-sided blade"
+              tr_de="Samuraischwert; Langschwert"
+              lvl="n3"
+              category="entertainment, crime"
+              id="katana-sword"
+            >
+                <phrase
+                  ph="【刀：かたな】を【振：ふ】る"
+                  rom="katana o furu"
+                  tr_en="to wield (swing) a sword"
+                  tr_de="das Schwert schwingen"
+                  lvl="n3"
+                  origin="DeepL"
+                />
+                <sentence
+                  s="その【刀：かたな】は【王：おう】【子：じ】にふさわしい。"
+                  rom="Sono katana wa ōji ni fusawashii."
+                  tr_en="This Samurai sword is fit for a price."
+                  tr_de="Dieses Samuraischwert ist eines Prinzen würdig."
+                  lvl="n3"
+                  origin="lib0"
+                  rem="jisho has n1 for fusawashii"
+                />
+            </word>
+            <word
+              w="【老：ろう】【人：じん】"
+              rom="rōjin"
+              tr_en="elderly person; the aged"
+              tr_de="ältere Person; Senioren"
+              lvl="n3"
+              category="people"
+              id="rōjin-aged"
+            >
+                <phrase
+                  ph="【元：げん】【気：き】な【老：ろう】【人：じん】"
+                  rom="genki na rōjin"
+                  tr_en="a lively elderly person"
+                  tr_de="eine rüstige ältere Person"
+                  lvl="n3"
+                  origin="lib0"
+                />
+                <sentence
+                  s="【老：ろう】【人：じん】に【親：しん】【切：せつ】にしなさい。"
+                  rom="Rōjin ni shinsetsu ni shinasai."
+                  tr_en="Be kind to elderly people."
+                  tr_de="Sei freundlich zu älteren Menschen."
+                  lvl="n3"
+                  origin="lib0"
+                />
+            </word>
+            <word
+              w="【畑：はたけ】"
+              rom="hatake"
+              tr_en="field; cultivated land"
+              tr_de="Feld; kultiviertes Land"
+              lvl="n3"
+              category="countryside"
+              id="hatake-field"
+            >
+                <phrase
+                  ph="【畑：はたけ】【違：ちが】い"
+                  rom="hatake-chigai"
+                  tr_en="outside one's field; out of one's line"
+                  tr_de="anderes Fachgebiet; fachfremd"
+                  lvl="n3"
+                  origin="lib0"
+                />
+                <sentence
+                  s="ここは【昔：むかし】、【畑：はたけ】だった。"
+                  rom="Koko wa mukashi, hatake datta."
+                  tr_en="This place used to be a field."
+                  tr_de="Hier war früher einmal ein Feld."
+                  lvl="n3"
+                  origin="lib0"
+                />
+                <sentence
+                  s="【農：のう】【家：か】の【人：ひと】は【畑：はたけ】で【働：はたら】いている。"
+                  rom="Nōka no hito wa hatake de hataraite iru."
+                  tr_en="The farmers are working in the field."
+                  tr_de="Die Bauern arbeiten im Feld."
+                  lvl="n3"
+                  origin="lib0 modified"
+                  rem="ChatGPT says 農民 is old-fashioned; nowadays 農家の人 is more common"
+                />
+            </word>
+            <word
               w="【悪：わる】【口：ぐち】"
               rom="waruguchi"
               tr_en="insult; slander; bad-mouthing"
@@ -1712,36 +1800,6 @@
                 />
             </word>
             <word
-              w="【高：こう】【速：そく】"
-              rom="kōsoku"
-              tr_en="high-speed; rapid; express"
-              tr_de="Hochgeschwindigkeit; Express"
-              hint_en="noun; na-adjective"
-              hint_de="Nomen; Na-Adjektiv"
-              lvl="n3"
-              category="transportation"
-              id="kōsoku-hispeed"
-            >
-                <!-- kōsoku-dōro is a phrase of dōro -->
-                <phrase
-                  ph="【高：こう】【速：そく】【道：どう】【路：ろ】を【走：はし】るトラック"
-                  rom="kōsoku-dōro o hashiru torakku"
-                  tr_en="a truck driving on a highway"
-                  tr_de="ein auf der Autobahn fahrender Truck"
-                  lvl="n3"
-                  origin="jpod101 audio"
-                />
-                <sentence
-                  s="【高：こう】【速：そく】【道：どう】【路：ろ】は【何：なん】【千：ぜん】もの【車：くるま】で【渋：じゅう】【滞：たい】した。"
-                  rom="Kōsoku-dōro wa nanzen mo no kuruma de jūtai shita."
-                  tr_en="The highway was congested with thousands of cars."
-                  tr_de="Auf der Autobahn staute sich der Verkehr mit tausenden von Autos."
-                  lvl="n3"
-                  origin="lib0"
-                  rem="jisho has nx for nanzen"
-                />
-            </word>
-            <word
               w="【作：さく】【品：ひん】"
               rom="sakuhin"
               tr_en="works of art; piece of work"
@@ -1898,64 +1956,6 @@
                   tr_de="Ist diese Methode akzeptabel?"
                   lvl="n3"
                   origin="ChatGPT"
-                />
-            </word>
-            <word
-              w="【一：ひと】【言：こと】"
-              rom="hito-koto"
-              tr_en="a few words; brief comment"
-              tr_de="ein paar Worte; kurzer Kommentar"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
-              lvl="n3"
-              category="talking"
-              id="hitokoto-fewwords"
-            >
-                <phrase
-                  ph="【一：ひと】【言：こと】も【言：い】わないで【出：で】て【行：い】く"
-                  rom="hito-koto mo iwanai de dete iku"
-                  tr_en="to leave without saying a word"
-                  tr_de="hinausgehen, ohne ein Wort zu sagen"
-                  lvl="n3"
-                  origin="lib0 modified"
-                />
-                <sentence
-                  s="【彼：かれ】は【一：ひと】【言：こと】も【答：こた】えなかった。"
-                  rom="Kare wa hito-koto mo kotaenakatta."
-                  tr_en="He did not answer with a single word."
-                  tr_de="Er antwortete kein Wort."
-                  lvl="n3"
-                  origin="lib0"
-                />
-            </word>
-            <word
-              w="【最：さい】【終：しゅう】"
-              rom="saishū"
-              tr_en="last; final; closing"
-              tr_de="letzte(r); finale(r)"
-              hint_en="noun"
-              hint_de="Nomen"
-              lvl="n3"
-              id="saishū-final"
-            >
-                <see id="saigo-end" type="closely related" />
-                <keep_apart_from id="owari-end" />
-                <keep_apart_from id="saigo-end" />
-                <phrase
-                  ph="【最：さい】【終：しゅう】バスに【遅：おく】れる"
-                  rom="saishū basu ni okureru"
-                  tr_en="to be late for the last bus"
-                  tr_de="den letzten Bus verpassen"
-                  lvl="n3"
-                  origin="lib0"
-                />
-                <sentence
-                  s="【最：さい】【終：しゅう】【電：でん】【車：しゃ】はいつ【出：で】ますか。"
-                  rom="Saishū densha wa itsu demasu ka?"
-                  tr_en="When does the last train leave?"
-                  tr_de="Wann fährt der letzte Zug?"
-                  lvl="n3"
-                  origin="lib0"
                 />
             </word>
         </section>

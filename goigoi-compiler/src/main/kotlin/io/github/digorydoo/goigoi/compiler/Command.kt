@@ -6,6 +6,7 @@ import io.github.digorydoo.goigoi.compiler.vocab.CompilerVocab
 import io.github.digorydoo.goigoi.compiler.vocab.CompilerWord
 import io.github.digorydoo.goigoi.compiler.vocab.VocabXmlParser
 import io.github.digorydoo.goigoi.compiler.writer.KanjiIndexWriter
+import io.github.digorydoo.goigoi.compiler.writer.PhraseSentenceIndexWriter
 import io.github.digorydoo.goigoi.compiler.writer.VocabIndexWriter
 import io.github.digorydoo.goigoi.compiler.writer.WordFileWriter
 import io.github.digorydoo.goigoi.compiler.writer.WordIndexWriter
@@ -169,7 +170,7 @@ class Command(private val options: Options) {
         logInfo("Writing word files...")
         writeWordVocFiles(vocab)
 
-        // Write the JSON word index
+        // Write the JSON indices
 
         val wordIndexWriter = WordIndexWriter(vocab)
 
@@ -178,14 +179,16 @@ class Command(private val options: Options) {
             wordIndexWriter.writeWordIndex(file)
         }
 
+        val phraseSentenceIndexWriter = PhraseSentenceIndexWriter(vocab)
+
         options.generatePhraseIndexFile?.let { file ->
             logInfo("Writing ${file.name}...")
-            wordIndexWriter.writePhraseIndex(file)
+            phraseSentenceIndexWriter.writePhraseIndex(file)
         }
 
         options.generateSentenceIndexFile?.let { file ->
             logInfo("Writing ${file.name}...")
-            wordIndexWriter.writeSentenceIndex(file)
+            phraseSentenceIndexWriter.writeSentenceIndex(file)
         }
     }
 

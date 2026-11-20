@@ -353,12 +353,13 @@
               w="【夕：ゆう】【飯：はん】"
               rom="yūhan"
               tr_en="evening meal; supper"
-              tr_de="Abendessen"
+              tr_de="Abendessen; Abendbrot"
               lvl="n5"
               category="gastronomy"
-              id="n5-yūhan"
+              id="yūhan-supper"
             >
                 <keep_apart_from id="bangohan-dinner" />
+                <keep_apart_from id="yūshoku-dinner" />
                 <phrase
                   ph="【夕：ゆう】【飯：はん】の【時：じ】【間：かん】"
                   rom="yūhan no jikan"
@@ -633,8 +634,9 @@
               tr_de="Kühlschrank"
               lvl="n5"
               category="home, cooking"
-              id="n5-reizōko"
+              id="reizōko-fridge"
             >
+                <keep_apart_from id="reizō-fridge" />
                 <phrase
                   ph="【冷：れい】【蔵：ぞう】【庫：こ】を【開：あ】ける"
                   rom="reizōko o akeru"

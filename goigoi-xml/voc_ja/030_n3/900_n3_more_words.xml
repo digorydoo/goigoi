@@ -82,7 +82,9 @@
               id="tokorodokoro-inplaces"
               appearsIn="500mon N3 q20"
               rem="jisho has n2"
-            />
+            >
+                <keep_apart_from id="achikochi-hereandthere" />
+            </word>
             <word
               w="【一：ひと】【人：り】【一：ひと】【人：り】"
               rom="hitori-hitori"
@@ -836,41 +838,6 @@
                 <keep_apart_from id="dairi-agency" />
                 <keep_apart_from id="arawasu-reveal" />
             </word>
-            <word
-              w="【期：き】【間：かん】"
-              rom="kikan"
-              tr_en="period; term; interval"
-              lvl="n3"
-              id="kikan-period"
-              HIDDEN="true"
-            />
-            <word
-              w="【行：い】き"
-              rom="iki"
-              tr_en="the way there; bound for ..."
-              lvl="n3"
-              id="iki-way"
-              HIDDEN="true"
-            />
-            <word
-              w="【部：ぶ】【分：ぶん】"
-              rom="bubun"
-              tr_en="portion; section; part"
-              hint_en="noun"
-              lvl="n3"
-              id="bubun-part"
-              HIDDEN="true"
-            >
-                <keep_apart_from id="bun-part" />
-            </word>
-            <word
-              w="【大：だい】【部：ぶ】【分：ぶん】"
-              rom="dai-bubun"
-              tr_en="majority; the most part"
-              lvl="n3"
-              id="daibubun-majority"
-              HIDDEN="true"
-            />
 
             <!-- adverbial expressions -->
             <word
@@ -988,6 +955,7 @@
               tr_de="wie man es nennt; sogenannt"
               lvl="n3"
               id="iwayuru-socalled"
+              appearsIn="Dragon Ball 3, p.160"
             />
             <word
               w="あらゆる"

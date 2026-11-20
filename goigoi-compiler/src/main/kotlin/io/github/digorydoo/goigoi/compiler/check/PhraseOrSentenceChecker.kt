@@ -169,12 +169,10 @@ class PhraseOrSentenceChecker {
             var askingUnchangedForm = false
 
             if (word.usuallyInKana) {
-                if (kanaToAsk.contains(word.kana)) {
-                    if (word.kanji == word.kana || !wordFormToAsk.raw.contains(word.primaryForm.raw)) {
-                        askingUnchangedForm = true
-                    }
+                if (kanaToAsk == word.kana && word.kanji == word.kana) {
+                    askingUnchangedForm = true
                 }
-            } else if (wordFormToAsk.raw.contains(word.primaryForm.raw)) {
+            } else if (wordFormToAsk.raw == word.primaryForm.raw) {
                 askingUnchangedForm = true
             }
 

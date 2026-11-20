@@ -19,6 +19,132 @@
         <section>
             <!-- unsorted -->
             <word
+              w="【気：き】"
+              rom="ki"
+              tr_en="spirit; motivation; feeling"
+              tr_de="Geist; Motivation; Gefühl"
+              Langenscheidt="Geist"
+              studyInContext="required"
+              lvl="n3"
+              category="mood"
+              id="ki-mood2"
+              allowDuplicate="true"
+              rem="duplicate is n4's ki-mood; we add additional phrases and sentences here"
+            >
+                <keep_apart_from id="ki-mood" />
+                <keep_apart_from id="kidzuku-notice" />
+
+                <!-- ki ga tsuku -->
+                <phrase
+                  ph="【気：き】が【付：つ】く"
+                  rom="ki ga tsuku"
+                  tr_en="to notice sth.; to become aware of sth."
+                  tr_de="etw. bemerken; sich etw. bewusst werden"
+                  lvl="n3"
+                  origin="GENKI2 p.209"
+                >
+                    <ask w="【付：つ】く" />
+                </phrase>
+                <sentence
+                  s="【大：たい】【切：せつ】なことに【気：き】がついた。"
+                  rom="Taisetsu na koto ni ki ga tsuita."
+                  tr_en="I noticed something important."
+                  tr_de="Ich bemerkte etwas wichtiges."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/gv6Vp1c_vu8?si=TvIkyFiy5-Akj_0w&amp;t=34"
+                >
+                    <ask w="ついた" rem="not asking full word because of ambiguity with 気づく" />
+                </sentence>
+
+                <!-- ki ga suru -->
+                <phrase
+                  ph="【気：き】がする"
+                  rom="ki ga suru"
+                  tr_en="to feel like"
+                  tr_de="sich fühlen, als ob"
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                >
+                    <ask w="がする" />
+                </phrase>
+                <sentence
+                  s="【何：なに】か【忘：わす】れている【気：き】がする。"
+                  rom="Nanika wasurete iru ki ga suru."
+                  tr_en="I feel like I forgot something."
+                  tr_de="Ich habe das Gefühl, etwas vergessen zu haben."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/gv6Vp1c_vu8?si=RhBmM0KKe7B3PA-i&amp;t=42"
+                >
+                    <ask w="【気：き】がする" />
+                </sentence>
+
+                <!-- ki ni suru -->
+                <phrase
+                  ph="【気：き】にする"
+                  rom="ki ni suru"
+                  tr_en="to mind sth."
+                  tr_de="sich über etw. Gedanken machen"
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                >
+                    <ask w="にする" />
+                    <!-- is ki ni naru also OK here? -->
+                </phrase>
+                <sentence
+                  s="【失：しっ】【敗：ぱい】しても【気：き】にしないでください。"
+                  rom="Shippai shite mo ki ni shinaide kudasai."
+                  tr_en="Even if you fail, please do not mind it."
+                  tr_de="Auch wenn du einen Fehler machst, mach dir keine Gedanken."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/gv6Vp1c_vu8?si=m4w1_9vxDAHoG_3_&amp;t=52"
+                >
+                    <ask w="【気：き】にしないで" />
+                </sentence>
+
+                <!-- ki ni naru -->
+                <phrase
+                  ph="【気：き】になる"
+                  rom="ki ni naru"
+                  tr_en="to be curious about sth.; to be interested in sth."
+                  tr_de="neugierig auf etw. sein; sich für etw. interessieren"
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                />
+                <sentence
+                  s="【駅：えき】【前：まえ】にできたカフェが【気：き】になっている。"
+                  rom="Eki-mae ni dekita kafe ga ki ni natte iru."
+                  tr_en="I am curious about the café that opened in front of the station."
+                  tr_de="Ich bin neugierig auf das neu eroffnete Café vor dem Bahnhof."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/gv6Vp1c_vu8?si=bebh35mSicuZ2vR5&amp;t=63"
+                />
+
+                <!-- ki ni iru -->
+                <phrase
+                  ph="【気：き】に【入：い】る"
+                  rom="ki ni iru"
+                  tr_en="being pleased with; to take a liking to"
+                  tr_de="mit etw. zufrieden sein; Gefallen finden an"
+                  lvl="n3"
+                  origin="Langenscheidt"
+                />
+                <sentence
+                  s="このカバンが【一：いち】【番：ばん】【気：き】に【入：い】っています。"
+                  rom="Kono kaban ga ichiban ki ni itte imasu."
+                  tr_en="I like this bag the most."
+                  tr_de="Ich mag diese Tasche am meisten."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/gv6Vp1c_vu8?si=LGlPyR3nG3B-eb2r&amp;t=72"
+                >
+                    <ask w="【気：き】に【入：い】って" />
+                </sentence>
+            </word>
+            <word
               w="【袋：ふくろ】"
               rom="fukuro"
               tr_en="bag; sack"
@@ -656,6 +782,17 @@
                   lvl="n3"
                   origin="lib0"
                   rem="jisho has nx"
+                >
+                    <!-- also appears in https://youtu.be/gv6Vp1c_vu8?si=-4uhDZ93rkgMsV4M&t=174 -->
+                </phrase>
+                <phrase
+                  ph="【学：がっ】【期：き】【末：まつ】"
+                  rom="gakki matsu"
+                  tr_en="end of the semester"
+                  tr_de="das Ende des Semesters"
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/gv6Vp1c_vu8?si=xzJj1GTcd8CWpyln&amp;t=166"
                 />
                 <sentence
                   s="【四：し】【月：がつ】から【新：しん】【学：がっ】【期：き】が【始：はじ】まる。"
@@ -1960,42 +2097,6 @@
                   tr_de="Du bist aber mutig!"
                   lvl="n3"
                   origin="lib0"
-                />
-            </word>
-            <word
-              w="【人：にん】【間：げん】"
-              rom="ningen"
-              tr_en="human being"
-              tr_de="Mensch"
-              lvl="n3"
-              category="people"
-              id="ningen-human"
-            >
-                <phrase
-                  ph="【普：ふ】【通：つう】の【人：にん】【間：げん】"
-                  rom="futsū no ningen"
-                  tr_en="an ordinary man"
-                  tr_de="ein ganz gewöhnlicher Mensch"
-                  lvl="n3"
-                  origin="lib0"
-                />
-                <phrase
-                  ph="【人：にん】【間：げん】【性：せい】"
-                  rom="ningensei"
-                  tr_en="humanity; human nature"
-                  tr_de="Menschheit; die menschliche Natur"
-                  lvl="n3"
-                  origin="lib0"
-                  rem="jisho has nx"
-                />
-                <sentence
-                  s="【犬：いぬ】は【人：にん】【間：げん】にとって【最：さい】【高：こう】の【友：とも】です。"
-                  rom="Inu wa ningen ni totte saikō no tomo desu."
-                  tr_en="A dog is a human's best friend."
-                  tr_de="Der Hund ist des Menschen bester Freund."
-                  lvl="n3"
-                  origin="lib0 modified"
-                  rem="verified with ChatGPT; jisho has nx for ni totte"
                 />
             </word>
         </section>

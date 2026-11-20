@@ -204,6 +204,7 @@
                 <keep_apart_from id="kigen-temper" />
                 <keep_apart_from id="kimi-feeling" />
                 <keep_apart_from id="kankaku-sense" />
+                <keep_apart_from id="kokochi-feeling" />
                 <phrase
                   ph="いい【感：かん】じ"
                   rom="ii kanji"
@@ -351,6 +352,7 @@
               id="tachiba-pov"
             >
                 <keep_apart_from id="mikata-angle" />
+                <keep_apart_from id="kenchi-pov" />
                 <phrase
                   ph="【両：りょう】【方：ほう】の【立：たち】【場：ば】"
                   rom="ryōhō no tachiba"
@@ -402,6 +404,15 @@
                   tr_de="Wir haben jede Menge an Esswaren."
                   lvl="n3"
                   origin="lib0"
+                />
+                <sentence
+                  s="【食：しょく】【物：もつ】の【不：ふ】【足：そく】が【問：もん】【題：だい】になっている。"
+                  rom="Shokumotsu no fusoku ga mondai ni natte iru."
+                  tr_en="Food shortages are becoming a problem."
+                  tr_de="Die Knappheit der Esswaren wird zu einem Problem."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/gv6Vp1c_vu8?si=RFHePQoIyLIZlGhO&amp;t=184"
                 />
             </word>
             <word
@@ -1260,8 +1271,12 @@
               lvl="n3"
               category="relationships"
               id="tsukiai-socialising"
+              appearsIn="Doraemon 20, p.45"
             >
                 <see id="tsukiau-gooutwith" type="verb" />
+                <!--
+                   appears in Doraemon 20, p.45 as 長い付き合い: langjährige Beziehung
+                -->
                 <phrase
                   ph="【近：きん】【所：じょ】【付：づ】き【合：あ】い"
                   rom="kinjo-dzukiai"
@@ -1546,6 +1561,7 @@
                 <see id="shaberu-chat" type="verb" />
                 <keep_apart_from id="uwasa-rumour" />
                 <keep_apart_from id="muda-waste" rem="ambiguity with mudabanashi" />
+                <keep_apart_from id="zatsuon-noise" rem="can also mean gossip" />
                 <phrase
                   ph="おしゃべりな【人：ひと】"
                   rom="o-shaberi na hito"

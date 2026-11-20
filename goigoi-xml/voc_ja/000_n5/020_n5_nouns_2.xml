@@ -275,6 +275,7 @@
               category="gastronomy"
               id="hirugohan-lunch"
             >
+                <keep_apart_from id="chūshoku-lunch" />
                 <phrase
                   ph="【昼：ひる】ご【飯：はん】を【作：つく】る"
                   rom="hiru-gohan o tsukuru"
@@ -311,7 +312,8 @@
               category="gastronomy"
               id="bangohan-dinner"
             >
-                <keep_apart_from id="n5-yūhan" />
+                <keep_apart_from id="yūhan-supper" />
+                <keep_apart_from id="yūshoku-dinner" />
                 <phrase
                   ph="【晩：ばん】ご【飯：はん】を【食：た】べに【行：い】く"
                   rom="ban-gohan o tabe ni iku"
@@ -643,7 +645,7 @@
               id="uchi-house"
             >
                 <keep_apart_from id="ie-house" />
-                <keep_apart_from id="n5-katei" />
+                <keep_apart_from id="katei-home" />
                 <keep_apart_from id="otaku-home" rem="avoid ambiguitiy in phrases and sentences" />
                 <phrase
                   ph="うちの【庭：にわ】"

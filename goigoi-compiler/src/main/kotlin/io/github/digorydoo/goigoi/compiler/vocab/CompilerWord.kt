@@ -33,6 +33,7 @@ class CompilerWord {
     var hidden = false
     var common: Boolean? = null // corresponds to jisho's common word flag (true=green, null=our XML lacks the flag)
     var hasCombinedReading = false
+    var allowDuplicate = false
     var fileName = ""
     var remark = ""
 

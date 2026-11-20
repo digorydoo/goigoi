@@ -47,6 +47,7 @@ val knownFirstnames = mapOf(
     "Risa" to Firstname("chan"),
 )
 
+// See also Stats.Companion.originPrefixes
 val allowedOrigins = arrayOf(
     Regex("self"),
     Regex("500mon(| N3| N2| N1) q[0-9.]*(|, q[0-9.]*)(| modified)"),
@@ -59,6 +60,7 @@ val allowedOrigins = arrayOf(
     Regex("Kaname Naito(| modified)"),
     Regex("Langenscheidt(| p\\.[0-9]+)"),
     Regex("Miku(| modified)"),
+    Regex("Nihongo no Mori(| modified)"),
     Regex("Oxford p\\.[0-9]+(| modified)"),
     Regex("Yuko Sensei(| modified)"),
     Regex("duolingo(| modified)"),

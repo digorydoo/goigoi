@@ -394,6 +394,7 @@ class VocabXmlParser {
             checkAttributes(
                 root,
                 arrayOf(
+                    "allowDuplicate",
                     "appearsIn",
                     "category",
                     "common",
@@ -509,6 +510,7 @@ class VocabXmlParser {
                 common = getBooleanAttrOrNull(root, "common")
                 crossDict = getBooleanAttr(root, "crossDict")
                 hasCombinedReading = getBooleanAttr(root, "hasCombinedReading")
+                allowDuplicate = getBooleanAttr(root, "allowDuplicate")
                 href = getOptionalAttr(root, "href") ?: ""
             }
 
@@ -890,7 +892,7 @@ class VocabXmlParser {
                 errorCtx += " ($stem + $suffix)"
             }
 
-            checkAttributes(root, arrayOf("w", "stem", "suffix"))
+            checkAttributes(root, arrayOf("w", "stem", "suffix", "rem"))
 
             if (phraseOrSentence.wordFormToAsk.isNotEmpty()) {
                 throw ParsingFailed("The <ask> tag can only appear once")

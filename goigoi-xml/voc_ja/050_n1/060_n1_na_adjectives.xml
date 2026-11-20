@@ -76,10 +76,6 @@
                 <keep_together id="roku-indecent" />
                 <keep_apart_from id="roku-indecent" />
             </word>
-
-            <!--
-                FIXME verify that all of these are actually na-adjectives
-            -->
             <word
               w="【完：かん】【璧：ぺき】"
               rom="kanpeki"
@@ -148,106 +144,27 @@
               appearsIn="Dragon Ball 3, p.5"
             />
             <word
-              w="【重：ちょう】【宝：ほう】"
-              rom="chōhō"
-              tr_en="convenient; useful; coming in handy"
-              tr_de="praktisch; nützlich; gelegen kommen"
-              hint_en="na-adjective; noun; suru verb"
-              hint_de="Na-Adjektiv; Nomen; Suru-Verb"
-              lvl="n1"
-              id="chōhō-convenient"
-            >
-                <!--
-                    chōhō needs passive form when the useful thing is the subject as indicated by が,
-                    see https://hinative.com/questions/22668739
-                    (The sentence is already assigned to sandaru-sandals.)
-                -->
-            </word>
-            <word
-              w="【区：まち】【々：まち】"
-              rom="machi-machi"
-              tr_en="different; divergent; conflicting"
-              tr_de="anders; abweichend; widersprüchlich"
-              Langenscheidt="-"
-              hint_en="na-adjective"
-              hint_de="Na-Adjektiv"
+              w="【矢：や】【鱈：たら】"
+              rom="yatara"
+              tr_en="indiscriminately; thoughtlessly; at random"
+              tr_de="wahllos; gedankenlos; willkürlich"
+              hint_en="adverb; na-adjective"
+              hint_de="Adverb; Na-Adjektiv"
               usuallyInKana="true"
               lvl="n1"
-              id="machimachi-several"
+              id="yatara-atrandom"
+              appearsIn="Dragon Ball 3, p.142"
             />
             <word
-              w="【強：きょう】【硬：こう】"
-              rom="kyōkō"
-              tr_en="unyielding; stubborn; uncompromising"
-              tr_de="unnachgiebig; stur; kompromisslos"
+              w="【大：おお】げさ"
+              rom="ōgesa"
+              tr_en="exaggerated; overblown; bombastic"
+              tr_de="übertrieben; aufgeblasen; bombastisch"
               hint_en="na-adjective"
               hint_de="Na-Adjektiv"
               lvl="n1"
-              id="kyōkō-stubborn"
-            />
-            <word
-              w="【健：けん】【全：ぜん】"
-              rom="kenzen"
-              tr_en="healthy (lungs, etc.); sound (mind, etc.)"
-              tr_de="gesund (Lungen, Verstand, usw.)"
-              hint_en="na-adjective"
-              hint_de="Na-Adjektiv"
-              lvl="n1"
-              category="health"
-              id="kenzen-healthy"
-            />
-            <word
-              w="【密：みっ】【接：せつ】"
-              rom="missetsu"
-              tr_en="close (relationship, connection, etc.); intimate; near"
-              tr_de="eng(e Freundschaft); stark(e Beziehung); intim"
-              hint_en="na-adjective"
-              hint_de="Na-Adjektiv"
-              lvl="n1"
-              id="missetsu-intimate"
-            />
-            <word
-              w="【臆：おく】【病：びょう】"
-              rom="okubyō"
-              tr_en="cowardly; timid; easily frightened"
-              tr_de="feige; schüchtern; leicht zu erschrecken"
-              hint_en="na-adjective; noun"
-              hint_de="Na-Adjektiv; Nomen"
-              lvl="n1"
-              category="mood, not-good"
-              id="okubyō-timid"
-            />
-            <word
-              w="【詳：しょう】【細：さい】"
-              rom="shōsai"
-              tr_en="details; particulars; specifics"
-              tr_de="Details; Einzelheiten"
-              lvl="n1"
-              id="shōsai-details"
-            />
-            <word
-              w="【円：えん】【滑：かつ】"
-              rom="enkatsu"
-              tr_en="smooth; undisturbed; harmonious"
-              tr_de="glatt; ungestört; harmonisch"
-              lvl="n1"
-              id="enkatsu-smooth"
-            />
-            <word
-              w="【切：せつ】【実：じつ】"
-              rom="setsujitsu"
-              tr_en="earnest; urgent; severe"
-              tr_de="ernst; dringend; schlimm"
-              lvl="n1"
-              id="setsujitsu-urgent"
-            />
-            <word
-              w="【種：しゅ】【々：じゅ】"
-              rom="shu-ju"
-              tr_en="various; all kinds of; diverse"
-              tr_de="vielerlei; alle Arten von; diverse"
-              lvl="n1"
-              id="shuju-various"
+              id="ōgesa-exaggerated"
+              appearsIn="Doraemon 20, p.27"
             />
             <word
               w="【一：いち】【律：りつ】"
@@ -277,6 +194,118 @@
             />
 
             <!-- HIDDEN -->
+            <word
+              w="【重：ちょう】【宝：ほう】"
+              rom="chōhō"
+              tr_en="convenient; useful; coming in handy"
+              tr_de="praktisch; nützlich; gelegen kommen"
+              hint_en="na-adjective; noun; suru verb"
+              hint_de="Na-Adjektiv; Nomen; Suru-Verb"
+              lvl="n1"
+              id="chōhō-convenient"
+              HIDDEN="true"
+            >
+                <!--
+                    chōhō needs passive form when the useful thing is the subject as indicated by が,
+                    see https://hinative.com/questions/22668739
+                    (The sentence is already assigned to sandaru-sandals.)
+                -->
+            </word>
+            <word
+              w="【区：まち】【々：まち】"
+              rom="machi-machi"
+              tr_en="different; divergent; conflicting"
+              tr_de="anders; abweichend; widersprüchlich"
+              Langenscheidt="-"
+              hint_en="na-adjective"
+              hint_de="Na-Adjektiv"
+              usuallyInKana="true"
+              lvl="n1"
+              id="machimachi-several"
+              HIDDEN="true"
+            />
+            <word
+              w="【種：しゅ】【々：じゅ】"
+              rom="shu-ju"
+              tr_en="various; all kinds of; diverse"
+              tr_de="vielerlei; alle Arten von; diverse"
+              lvl="n1"
+              id="shuju-various"
+              HIDDEN="true"
+            />
+            <word
+              w="【健：けん】【全：ぜん】"
+              rom="kenzen"
+              tr_en="healthy (lungs, etc.); sound (mind, etc.)"
+              tr_de="gesund (Lungen, Verstand, usw.)"
+              hint_en="na-adjective"
+              hint_de="Na-Adjektiv"
+              lvl="n1"
+              category="health"
+              id="kenzen-healthy"
+              HIDDEN="true"
+            />
+            <word
+              w="【密：みっ】【接：せつ】"
+              rom="missetsu"
+              tr_en="close (relationship, connection, etc.); intimate; near"
+              tr_de="eng(e Freundschaft); stark(e Beziehung); intim"
+              hint_en="na-adjective"
+              hint_de="Na-Adjektiv"
+              lvl="n1"
+              id="missetsu-intimate"
+              HIDDEN="true"
+            />
+            <word
+              w="【臆：おく】【病：びょう】"
+              rom="okubyō"
+              tr_en="cowardly; timid; easily frightened"
+              tr_de="feige; schüchtern; leicht zu erschrecken"
+              hint_en="na-adjective; noun"
+              hint_de="Na-Adjektiv; Nomen"
+              lvl="n1"
+              category="mood, not-good"
+              id="okubyō-timid"
+              HIDDEN="true"
+            />
+            <word
+              w="【詳：しょう】【細：さい】"
+              rom="shōsai"
+              tr_en="details; particulars; specifics"
+              tr_de="Details; Einzelheiten"
+              lvl="n1"
+              id="shōsai-details"
+              HIDDEN="true"
+            />
+            <word
+              w="【円：えん】【滑：かつ】"
+              rom="enkatsu"
+              tr_en="smooth; undisturbed; harmonious"
+              tr_de="glatt; ungestört; harmonisch"
+              lvl="n1"
+              id="enkatsu-smooth"
+              HIDDEN="true"
+            />
+            <word
+              w="【切：せつ】【実：じつ】"
+              rom="setsujitsu"
+              tr_en="earnest; urgent; severe"
+              tr_de="ernst; dringend; schlimm"
+              lvl="n1"
+              id="setsujitsu-urgent"
+              HIDDEN="true"
+            />
+            <word
+              w="【強：きょう】【硬：こう】"
+              rom="kyōkō"
+              tr_en="unyielding; stubborn; uncompromising"
+              tr_de="unnachgiebig; stur; kompromisslos"
+              hint_en="na-adjective"
+              hint_de="Na-Adjektiv"
+              lvl="n1"
+              id="kyōkō-stubborn"
+              HIDDEN="true"
+            />
             <word
               w="【上：うわ】【手：て】"
               rom="uwate"

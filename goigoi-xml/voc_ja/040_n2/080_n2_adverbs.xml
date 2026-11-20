@@ -111,6 +111,15 @@
               appearsIn="Doraemon 13, p.111"
             />
             <word
+              w="【相：あい】【変：か】わらず"
+              rom="aikawarazu"
+              tr_en="as ever; as usual; the same"
+              tr_de="wie immer; wie gewöhnlich; dasselbe"
+              lvl="n2"
+              id="aikawarazu-asever"
+              appearsIn="Dragon Ball 3, p.154; Doraemon 20, p.27"
+            />
+            <word
               w="【転：てん】【々：てん】"
               rom="ten-ten"
               tr_en="moving from place to place; being passed around repeatedly"
@@ -132,14 +141,28 @@
               id="akumade-stubbornly"
             />
             <word
-              w="あちらこちら"
-              rom="achira kochira"
-              tr_en="here and there; all around"
-              tr_de="hier und dort; überall"
-              hint_en="adverb"
-              hint_de="Adverb"
+              w="【一：いち】【々：いち】"
+              rom="ichi-ichi"
+              tr_en="one by one; each and every"
+              tr_de="einer nach dem anderen; jeder"
               lvl="n2"
-              id="achirakochira-hereandthere"
+              id="ichiichi-onebyone"
+            />
+            <word
+              w="すっきり"
+              rom="sukkiri"
+              tr_en="feeling refreshed; shapely"
+              tr_de="sich erholt fühlen; wohlgeformt"
+              lvl="n2"
+              id="sukkiri-feelingrefreshed"
+            />
+            <word
+              w="【若：も】しかすると"
+              rom="moshikasuruto"
+              tr_en="perhaps; possibly; maybe"
+              tr_de="vielleicht; möglicherweise"
+              lvl="n2"
+              id="moshikasuruto-perhaps"
             />
             <word
               w="【改：あらた】めて"
@@ -162,39 +185,30 @@
               id="ikinari-abruptly"
             />
             <word
-              w="【一：いち】【々：いち】"
-              rom="ichi-ichi"
-              tr_en="one by one; each and every"
-              tr_de="einer nach dem anderen; jeder"
+              w="ぶつぶつ"
+              rom="butsu-butsu"
+              tr_en="grunt; grumble; mutter"
+              tr_de="Grunzen; Grummeln; Gemurmel"
+              hint_en="noun; adverb"
+              hint_de="Nomen; Adverb"
               lvl="n2"
-              id="ichiichi-onebyone"
-            />
-            <word
-              w="すっきり"
-              rom="sukkiri"
-              tr_en="feeling refreshed; shapely"
-              tr_de="sich erholt fühlen; wohlgeformt"
-              lvl="n2"
-              id="sukkiri-feelingrefreshed"
-            />
-            <word
-              w="【相：あい】【変：か】わらず"
-              rom="aikawarazu"
-              tr_en="as ever; as usual; the same"
-              tr_de="wie immer; wie gewöhnlich; dasselbe"
-              lvl="n2"
-              id="aikawarazu-asever"
-            />
-            <word
-              w="【若：も】しかすると"
-              rom="moshikasuruto"
-              tr_en="perhaps; possibly; maybe"
-              tr_de="vielleicht; möglicherweise"
-              lvl="n2"
-              id="moshikasuruto-perhaps"
+              id="butsubutsu-grunt"
             />
 
             <!-- HIDDEN -->
+            <word
+              w="あちらこちら"
+              rom="achira kochira"
+              tr_en="here and there; all around"
+              tr_de="hier und dort; überall"
+              hint_en="adverb"
+              hint_de="Adverb"
+              lvl="n2"
+              id="achirakochira-hereandthere"
+              HIDDEN="true"
+            >
+                <keep_apart_from id="achikochi-hereandthere" />
+            </word>
             <word
               w="【再：さい】【三：さん】"
               rom="saisan"
@@ -222,14 +236,6 @@
                 <keep_apart_from id="ōzappa-rough" />
                 <keep_apart_from id="zatto-roughly" />
             </word>
-            <word
-              w="ぶつぶつ"
-              rom="butsu-butsu"
-              tr_en="grunt; grumble; complaint; mutter / pimples; spots; eruption; rash / cutting into small pieces / simmering"
-              hint_en="noun; adverb (fukushi); adverb taking the 'to' particle"
-              lvl="n2"
-              HIDDEN="true"
-            />
             <word
               w="【続：ぞく】【々：ぞく】"
               rom="zoku-zoku"

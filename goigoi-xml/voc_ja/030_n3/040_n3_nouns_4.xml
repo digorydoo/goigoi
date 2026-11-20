@@ -13,11 +13,47 @@
       defaultHint_en="noun"
       defaultHint_de="Nomen"
       lvl="n3"
-      requiresSentences="true"
-      requiresPhrases="true"
+      requiresSentences="false"
+      requiresPhrases="false"
     >
         <section>
             <!-- unsorted -->
+            <word
+              w="【人：にん】【間：げん】"
+              rom="ningen"
+              tr_en="human being"
+              tr_de="Mensch"
+              lvl="n3"
+              category="people"
+              id="ningen-human"
+            >
+                <phrase
+                  ph="【普：ふ】【通：つう】の【人：にん】【間：げん】"
+                  rom="futsū no ningen"
+                  tr_en="an ordinary man"
+                  tr_de="ein ganz gewöhnlicher Mensch"
+                  lvl="n3"
+                  origin="lib0"
+                />
+                <phrase
+                  ph="【人：にん】【間：げん】【性：せい】"
+                  rom="ningensei"
+                  tr_en="humanity; human nature"
+                  tr_de="Menschheit; die menschliche Natur"
+                  lvl="n3"
+                  origin="lib0"
+                  rem="jisho has nx"
+                />
+                <sentence
+                  s="【犬：いぬ】は【人：にん】【間：げん】にとって【最：さい】【高：こう】の【友：とも】です。"
+                  rom="Inu wa ningen ni totte saikō no tomo desu."
+                  tr_en="A dog is a human's best friend."
+                  tr_de="Der Hund ist des Menschen bester Freund."
+                  lvl="n3"
+                  origin="lib0 modified"
+                  rem="verified with ChatGPT; jisho has nx for ni totte"
+                />
+            </word>
             <word
               w="【王：おう】"
               rom="ō"
@@ -850,6 +886,29 @@
                 />
             </word>
             <word
+              w="【朝：ちょう】【食：しょく】"
+              rom="chōshoku"
+              tr_en="breakfast"
+              tr_de="Frühstück"
+              lvl="n3"
+              category="gastronomy"
+              id="chōshoku-breakfast"
+              rem="jisho has nx"
+            >
+                <see id="chūshoku-lunch" type="closely related" />
+                <keep_together id="chūshoku-lunch" />
+                <keep_apart_from id="asagohan-breakfast" />
+                <sentence
+                  s="【家：いえ】で【朝：ちょう】【食：しょく】を【食：た】べる。"
+                  rom="Ie de chōshoku o taberu."
+                  tr_en="I eat breakfast at home."
+                  tr_de="Ich esse das Frühstück zu Hause."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/gv6Vp1c_vu8?si=Z1hatCSqYjcg0S2-&amp;t=201"
+                />
+            </word>
+            <word
               w="【昼：ちゅう】【食：しょく】"
               rom="chūshoku"
               tr_en="lunch; midday meal"
@@ -858,6 +917,9 @@
               category="gastronomy, cooking"
               id="chūshoku-lunch"
             >
+                <see id="chōshoku-breakfast" type="closely related" />
+                <keep_together id="chōshoku-breakfast" />
+                <keep_apart_from id="hirugohan-lunch" />
                 <keep_apart_from id="gohan-meal" />
                 <keep_apart_from id="meshi-meal" />
                 <keep_apart_from id="shokuji-meal" />
@@ -877,6 +939,35 @@
                   tr_de="Lass uns mittagessen."
                   lvl="n3"
                   origin="lib0"
+                />
+                <sentence
+                  s="【友：とも】【達：だち】と【昼：ちゅう】【食：しょく】を【食：た】べる。"
+                  rom="Tomodachi to chūshoku o taberu."
+                  tr_en="I eat lunch with a friend."
+                  tr_de="Ich esse das Mittagessen mit einem Freund."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/gv6Vp1c_vu8?si=QeB-N7MLTOkfsO16&amp;t=209"
+                />
+            </word>
+            <word
+              w="【夕：ゆう】【食：しょく】"
+              rom="yūshoku"
+              tr_en="evening meal; dinner"
+              tr_de="Abendessen; Abendbrot"
+              lvl="n3"
+              id="yūshoku-dinner"
+            >
+                <keep_apart_from id="yūhan-supper" />
+                <keep_apart_from id="bangohan-dinner" />
+                <sentence
+                  s="レストランで【夕：ゆう】【食：しょく】を【食：た】べる。"
+                  rom="Resutoran de yūshoku o taberu."
+                  tr_en="I eat dinner at a restaurant."
+                  tr_de="Ich esse das Abendessen in einem Restaurant."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/gv6Vp1c_vu8?si=qKIJJEz6gB1WwEGu&amp;t=217"
                 />
             </word>
             <word
@@ -1119,6 +1210,14 @@
                   tr_de="Buchstaben, die nicht ausgesprochen werden"
                   lvl="n3"
                   origin="lib0"
+                />
+                <phrase
+                  ph="【文：も】【字：じ】【通：どお】り"
+                  rom="moji-dōri"
+                  tr_en="literally; to the letter"
+                  tr_de="wörtlich; buchstäblich"
+                  lvl="n3"
+                  origin="Dragon Ball 3, p.124"
                 />
                 <sentence
                   s="その【文：も】【字：じ】は【小：ちい】さすぎて、【読：よ】めない。"
@@ -1673,101 +1772,6 @@
                   lvl="n3"
                   origin="lib0"
                   rem="verified with ChatGPT that it's indeed pronounced busoku here, not fusoku."
-                />
-            </word>
-            <word
-              w="【骨：こっ】【折：せつ】"
-              rom="kossetsu"
-              tr_en="bone fracture"
-              tr_de="Knochenbruch"
-              lvl="n3"
-              category="health"
-              id="kossetsu-bonefracture"
-            >
-                <see id="hone-bone" type="closely related" />
-                <phrase
-                  ph="【腕：うで】を【骨：こっ】【折：せつ】する"
-                  rom="ude o kossetsu suru"
-                  tr_en="to break one's arm"
-                  tr_de="sich den Arm brechen"
-                  lvl="n3"
-                  origin="lib0"
-                />
-                <sentence
-                  s="【右：みぎ】【腕：うで】を【骨：こっ】【折：せつ】したようです。"
-                  rom="Migi-ude o kossetsu shita yō desu."
-                  tr_en="I think my right arm is broken."
-                  tr_de="Ich glaube, mein rechter Arm ist gebrochen."
-                  lvl="n3"
-                  origin="lib0"
-                  rem="verified with ChatGPT; shita mitai desu would also be correct, but slightly more casual"
-                />
-            </word>
-            <word
-              w="【記：き】【録：ろく】"
-              rom="kiroku"
-              tr_en="record; score"
-              tr_de="Rekord; Punktzahl; punkten"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
-              lvl="n3"
-              category="sports"
-              id="kiroku-score"
-            >
-                <phrase
-                  ph="【記：き】【録：ろく】を【破：やぶ】る"
-                  rom="kiroku o yaburu"
-                  tr_en="to break the record (score)"
-                  tr_de="den Rekord brechen"
-                  lvl="n3"
-                  origin="lib0"
-                  rem="ChatGPT says yaburu is more emphatic than 更新する (nx)"
-                />
-                <phrase
-                  ph="【世：せ】【界：かい】【記：き】【録：ろく】"
-                  rom="sekai kiroku"
-                  tr_en="world record"
-                  tr_de="Weltrekord"
-                  lvl="n3"
-                  origin="lib0"
-                  rem="verified with ChatGPT"
-                />
-                <sentence
-                  s="【彼：かれ】の【記：き】【録：ろく】は【誰：だれ】にも【破：やぶ】れない。"
-                  rom="Kare no kiroku wa dare ni mo yaburenai."
-                  tr_en="Nobody can break his record."
-                  tr_de="Niemand kann seinen Rekord brechen."
-                  lvl="n3"
-                  origin="lib0 modified"
-                  rem="rephrased by ChatGPT"
-                />
-            </word>
-            <word
-              w="【落：お】ち【葉：ば】"
-              rom="ochiba"
-              tr_en="fallen leaves; defoliation"
-              tr_de="Laub; herabgefallene Blätter"
-              lvl="n3"
-              category="plant, nature"
-              id="ochiba-fallenleaves"
-              rem="jisho has n1, but n4 for ochiru, ha"
-            >
-                <phrase
-                  ph="【落：お】ち【葉：ば】の【山：やま】"
-                  rom="ochiba no yama"
-                  tr_en="a heap of fallen leaves"
-                  tr_de="einen Haufen mit herabgefallenen Blättern"
-                  lvl="n3"
-                  origin="DeepL"
-                  rem="verified with ChatGPT"
-                />
-                <sentence
-                  s="【庭：にわ】は【落：お】ち【葉：ば】で【覆：おお】われていた。"
-                  rom="Niwa wa ochiba de ōwarete ita."
-                  tr_en="The garden  was covered with fallen leaves."
-                  tr_de="Der Garten war von heruntergefallenen Blättern überdeckt."
-                  lvl="n3"
-                  origin="lib0"
                 />
             </word>
             <word

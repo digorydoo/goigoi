@@ -132,6 +132,7 @@
         <xs:attribute name="id" type="xs:string" />
         <xs:attribute name="usuallyInKana" type="xs:boolean" />
         <xs:attribute name="hasCombinedReading" type="xs:boolean" />
+        <xs:attribute name="allowDuplicate" type="xs:boolean" />
         <xs:attribute name="common" type="xs:boolean" />
         <xs:attribute name="studyInContext" type="StudyInContext" />
         <xs:attribute name="href" type="xs:anyURI" />
@@ -338,6 +339,7 @@
         <xs:attribute name="w" type="xs:string" />
         <xs:attribute name="stem" type="xs:string" />
         <xs:attribute name="suffix" type="xs:string" />
+        <xs:attribute name="rem" type="xs:string" />
     </xs:complexType>
 
     <!--

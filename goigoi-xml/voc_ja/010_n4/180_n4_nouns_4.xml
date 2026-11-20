@@ -433,6 +433,7 @@
                 <keep_apart_from id="shiai-match" />
                 <keep_apart_from id="kyōgi-contest" />
                 <keep_apart_from id="taikai-grandevent" />
+                <keep_apart_from id="shōbu-victoryordefeat" />
                 <phrase
                   ph="【自：じ】【転：てん】【車：しゃ】【競：きょう】【争：そう】"
                   rom="jitensha kyōsō"
@@ -1010,7 +1011,10 @@
               lvl="n4"
               category="mood"
               id="ki-mood"
+              allowDuplicate="true"
+              rem="duplicate is ki-mood2, which contains n3 phrases and sentences based on this word"
             >
+                <keep_apart_from id="ki-mood2" />
                 <keep_apart_from id="kūki-air" />
                 <keep_apart_from id="kibun-feeling" />
                 <keep_apart_from id="kanjō-emotion" />
@@ -1019,18 +1023,7 @@
                 <keep_apart_from id="kigen-temper" />
                 <keep_apart_from id="kimi-feeling" />
                 <keep_apart_from id="kankaku-sense" />
-
-                <keep_apart_from id="kiniiru-bepleased" />
-                <keep_together id="kiniiru-bepleased" />
-                <!-- TODO move some of these sentences -->
-                <phrase
-                  ph="【気：き】にする"
-                  rom="ki ni suru"
-                  tr_en="to worry about sth."
-                  tr_de="sich um etw. Sorgen machen"
-                  lvl="n4"
-                  origin="ChatGPT"
-                />
+                <keep_apart_from id="kokochi-feeling" />
                 <phrase
                   ph="【気：き】を【悪：わる】くする"
                   rom="ki o waruku suru"
@@ -1055,23 +1048,6 @@
                   lvl="n4"
                   origin="ChatGPT"
                 />
-                <!--
-                  ph="【気：き】に【入：い】る"
-                  rom="ki ni iru"
-                  tr_en="to be pleased with; to take a liking to"
-                  tr_de="mit etw. zufrieden sein; Gefallen finden (an)"
-                  lvl="n4"
-                  origin="Langenscheidt"
-                  rem="jisho has furigana iru, not hairu; ChatGPT is confused but seems to agree"
-                -->
-                <sentence
-                  s="【気：き】に【入：い】っています。"
-                  rom="Ki ni itte imasu."
-                  tr_en="I like it."
-                  tr_de="Ich mag das."
-                  lvl="n4"
-                  origin="Langenscheidt"
-                />
                 <sentence
                   s="【今日：きょう】は【何：なに】かが【起：お】こる【気：き】がする。"
                   rom="Kyō wa nanika ga okoru ki ga suru."
@@ -1088,26 +1064,6 @@
                   lvl="n4"
                   origin="Oxford p.94"
                 />
-                <sentence
-                  s="【彼：かれ】の【言：い】うことが【気：き】になる。"
-                  rom="Kare no iu koto ga ki ni naru."
-                  tr_en="I'm worried about what he says."
-                  tr_de="Ich bin betroffen über das, was er gesagt hat."
-                  lvl="n4"
-                  origin="ChatGPT"
-                />
-            </word>
-            <word
-              w="【気：き】に【入：い】る"
-              rom="ki ni iru"
-              tr_en="being pleased with; to take a liking to"
-              lvl="n4"
-              id="kiniiru-bepleased"
-              HIDDEN="true"
-              rem="is now a phrase of ki; jisho has n3"
-            >
-                <keep_apart_from id="ki-mood" />
-                <keep_together id="ki-mood" />
             </word>
             <word
               w="におい"
@@ -1606,6 +1562,7 @@
             >
                 <see id="hajimaru-begin" type="verb" />
                 <keep_apart_from id="hajime-start" />
+                <keep_apart_from id="kaishi-start" />
                 <!-- TODO what's the difference between hajimari and hajime -->
                 <phrase
                   ph="【小：しょう】【説：せつ】の【始：はじ】まり"

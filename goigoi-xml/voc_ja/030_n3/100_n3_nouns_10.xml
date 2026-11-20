@@ -17,6 +17,134 @@
       requiresPhrases="false"
     >
         <section>
+            <!-- unsorted -->
+            <word
+              w="【理：り】【想：そう】"
+              rom="risō"
+              tr_en="ideal; ideals"
+              tr_de="Ideale; ideal"
+              hint_en="noun"
+              hint_de="Nomen"
+              lvl="n3"
+              id="risō-ideal"
+              appearsIn="GENKI2 L23"
+            >
+                <keep_apart_from id="suijun-level" />
+                <keep_apart_from id="kakkō-shape" />
+                <phrase
+                  ph="【理：り】【想：そう】の【夫：おっと】"
+                  rom="risō no otto"
+                  tr_en="the ideal husband"
+                  tr_de="der ideale Ehemann"
+                  lvl="n3"
+                  origin="lib0"
+                />
+                <phrase
+                  ph="【理：り】【想：そう】が【高：たか】い"
+                  rom="risō ga takai"
+                  tr_en="to have high standards"
+                  tr_de="hohe Ideale haben"
+                  lvl="n3"
+                  origin="ChatGPT"
+                />
+                <sentence
+                  s="【理：り】【想：そう】と【現：げん】【実：じつ】のギャップに【悩：なや】んでいる。"
+                  rom="Risō to genjitsu no gyappu ni nayande iru."
+                  tr_en="I'm troubled by the gap between ideals and reality."
+                  tr_de="Die Lücke zwischen Ideal und Realität macht mir Sorgen."
+                  lvl="n3"
+                  origin="ChatGPT"
+                />
+            </word>
+            <word
+              w="【首：しゅ】【相：しょう】"
+              rom="shushō"
+              tr_en="Prime Minister; chancellor; premier"
+              tr_de="Premierminister; Kanzler"
+              lvl="n3"
+              category="politics, people"
+              id="shushō-premier"
+              appearsIn="GENKI2 p.116"
+            >
+                <keep_apart_from id="daitōryō-president" />
+                <keep_apart_from id="taishi-ambassador" />
+                <sentence
+                  s="【国：こく】【民：みん】はだれでも【首：しゅ】【相：しょう】を【尊：そん】【敬：けい】している。"
+                  rom="Kokumin wa daredemo shushō o sonkei shite iru."
+                  tr_en="The people of the country respect the Prime Minister."
+                  tr_de="Das Volk respektiert den Premierminister."
+                  lvl="n3"
+                  origin="lib0"
+                />
+            </word>
+            <word
+              w="【意：い】【識：しき】"
+              rom="ishiki"
+              tr_en="consciousness; awareness"
+              tr_de="Bewusstsein; sich etw. bewusst sein"
+              lvl="n3"
+              category="health, thinking"
+              id="ishiki-awareness"
+            >
+                <keep_apart_from id="kanshin-concern" />
+                <keep_apart_from id="sameru-wakeup" />
+                <phrase
+                  ph="【意：い】【識：しき】を【失：うしな】う"
+                  rom="ishiki o ushinau"
+                  tr_en="to lose consciousness"
+                  tr_de="das Bewusstsein verlieren"
+                  lvl="n3"
+                  origin="lib0"
+                />
+                <phrase
+                  ph="【意：い】【識：しき】を【取：と】り【戻：もど】す"
+                  rom="ishiki o tori-modosu"
+                  tr_en="to regain consciousness"
+                  tr_de="das Bewusstsein zurückerlangen"
+                  lvl="n3"
+                  origin="ChatGPT"
+                  rem="also correct: 意識を回復する; jisho has n1 for tori-modosu, but n5 for toru, n3 for modosu"
+                />
+                <sentence
+                  s="【人：にん】【間：げん】は【意：い】【識：しき】のある【生：い】き【物：もの】だ。"
+                  rom="Ningen wa ishiki no aru ikimono da."
+                  tr_en="Humans are beings that have consciousness."
+                  tr_de="Menschen sind Wesen mit einem Bewusstsein."
+                  lvl="n3"
+                  origin="lib0 modified"
+                  rem="verified with ChatGPT"
+                />
+            </word>
+            <word
+              w="【商：しょう】【人：にん】"
+              rom="shōnin"
+              tr_en="merchant; tradesman; dealer"
+              tr_de="Händler; Kaufmann"
+              lvl="n3"
+              category="trade, occupations"
+              id="shōnin-merchant"
+            >
+                <!-- implicit see-also link to shōnin-recognition -->
+                <!-- ChatGPT says 商人 is somewhat old-fashioned or literary -->
+                <phrase
+                  ph="【成：せい】【功：こう】した【商：しょう】【人：にん】"
+                  rom="seikō shita shōnin"
+                  tr_en="a successful merchant"
+                  tr_de="ein erfolgreicher Kaufmann"
+                  lvl="n3"
+                  origin="DeepL"
+                  rem="verified with ChatGPT; ChatGPT is ambiguous whether it thinks it natural"
+                />
+                <sentence
+                  s="【商：しょう】【人：にん】は【商：しょう】【品：ひん】を【売：う】り【買：か】いする【人：ひと】だ。"
+                  rom="Shōnin wa shōhin o uri-kai suru hito da."
+                  tr_en="A merchant is a person who sells and buys goods."
+                  tr_de="Ein Händler ist eine Person, die Handelsgüter verkauft und kauft."
+                  lvl="n3"
+                  origin="lib0"
+                  rem="verified with ChatGPT; jisho has nx for uri-kai"
+                />
+            </word>
             <word
               w="【企：き】【業：ぎょう】"
               rom="kigyō"
@@ -170,6 +298,7 @@
               lvl="n3"
               category="technical"
               id="sekkei-design"
+              appearsIn="Doraemon 20, p.5"
             >
                 <keep_apart_from id="tsukuru-make" />
                 <keep_apart_from id="seisan-production" />
@@ -237,6 +366,24 @@
                   explanation_de="zwei Schulen, die eine speziell enge Verbindung haben"
                   lvl="n3"
                   origin="GENKI2 p.329"
+                />
+            </word>
+            <word
+              w="【食：しょく】【欲：よく】"
+              rom="shokuyoku"
+              tr_en="appetite"
+              tr_de="Appetit"
+              lvl="n3"
+              id="shokuyoku-appetite"
+            >
+                <sentence
+                  s="【風邪：かぜ】を【引：ひ】いて【食：しょく】【欲：よく】がない。"
+                  rom="Kaze o hiite shokuyoku ga nai."
+                  tr_en="I have no appetite, because I caught a cold."
+                  tr_de="Ich habe keinen Appetit, weil ich mich erkältet habe."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/gv6Vp1c_vu8?si=aw1lTKCiOfuK1tC7&amp;t=194"
                 />
             </word>
             <word
@@ -582,21 +729,6 @@
               id="jikoku-time"
             />
             <word
-              w="【承：しょう】【認：にん】"
-              rom="shōnin"
-              tr_en="consent; agreement; to approve"
-              tr_de="Zustimmung; Bestätigung; bestätigen"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
-              lvl="n3"
-              category="relationships"
-              id="shōnin-recognition"
-            >
-                <!-- implicit see-also link to shōnin-merchant -->
-                <keep_apart_from id="kakunin-check" />
-                <!-- phrase 承認を受ける (しょうにんをうける) - Receive approval (ChatGPT) -->
-            </word>
-            <word
               w="【残：ざん】【業：ぎょう】"
               rom="zangyō"
               tr_en="overtime work"
@@ -609,21 +741,6 @@
               appearsIn="GENKI2 p.116"
               rem="jisho has nx"
             />
-            <word
-              w="【大：たい】【使：し】"
-              rom="taishi"
-              tr_en="ambassador"
-              tr_de="Botschafter"
-              hint_en="highest-ranking diplomat"
-              hint_de="Diplomat mit höchstem Rang"
-              lvl="n3"
-              category="politics, people"
-              id="taishi-ambassador"
-              rem="jisho has n5 for taishikan, n3 for taishi"
-            >
-                <keep_apart_from id="daitōryō-president" />
-                <keep_apart_from id="shushō-premier" />
-            </word>
             <word
               w="【進：すす】み"
               rom="susumi"
@@ -703,18 +820,19 @@
                 <keep_apart_from id="shina-item" />
                 <keep_apart_from id="shinamono-article" />
                 <keep_apart_from id="sakuhin-work" />
+                <keep_apart_from id="sakumotsu-crops" />
             </word>
             <word
-              w="【作：さく】【物：もつ】"
-              rom="sakumotsu"
-              tr_en="crops; farm products; agricultural produce"
-              tr_de="Erzeugnis; landwirtschaftliche Produkte"
+              w="【愛：あい】【情：じょう】"
+              rom="aijō"
+              tr_en="love; affection"
+              tr_de="Liebe; Zuneigung"
               lvl="n3"
-              id="sakumotsu-crops"
+              category="relationships"
+              id="aijō-love"
             >
-                <!-- similar: shūkaku-harvest -->
-                <keep_apart_from id="sakuhin-work" />
-                <keep_apart_from id="shūkaku-harvest" />
+                <keep_apart_from id="ai-love" />
+                <keep_apart_from id="koi-love" />
             </word>
             <word
               w="【出：で】【会：あ】い"
@@ -736,6 +854,7 @@
               lvl="n3"
               category="home"
               id="ima-livingroom"
+              appearsIn="Doraemon 20, p.7"
             >
                 <!-- implicit see-also link to ima-now -->
                 <keep_apart_from id="washitsu-japanesestyleroom" />
@@ -747,137 +866,6 @@
                   lvl="n3"
                   origin="jpod101 audio"
                 />
-            </word>
-            <word
-              w="【消：しょう】【防：ぼう】"
-              rom="shōbō"
-              tr_en="fire fighting; fire department; fire brigade"
-              tr_de="Feuerwehr; Feuerlöschen; Feuerbekämpfung"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
-              lvl="n3"
-              category="fire, government"
-              id="shōbō-firebrigade"
-            >
-                <keep_apart_from id="shōbōsho-firestation" />
-            </word>
-            <word
-              w="【服：ふく】【装：そう】"
-              rom="fukusō"
-              tr_en="costume; garments; attire"
-              tr_de="Kostüm; Kleidung; Tracht"
-              lvl="n3"
-              category="fashion"
-              id="fukusō-costume"
-            >
-                <keep_apart_from id="fuku-clothes" />
-                <keep_apart_from id="ifuku-clothes" />
-            </word>
-            <word
-              w="【症：しょう】【状：じょう】"
-              rom="shōjō"
-              tr_en="symptoms"
-              tr_de="Symptome"
-              lvl="n3"
-              category="health"
-              id="shōjō-symptoms"
-            />
-            <word
-              w="【心：しん】【臓：ぞう】"
-              rom="shinzō"
-              tr_en="heart (anatomy); central part"
-              tr_de="Herz (Anatomie); Kernstück"
-              lvl="n3"
-              category="body"
-              id="shinzō-heart"
-            />
-            <word
-              w="【栄：えい】【養：よう】"
-              rom="eiyō"
-              tr_en="nutrition; nourishment"
-              tr_de="Ernährung; Nahrung"
-              lvl="n3"
-              category="cooking, health"
-              id="eiyō-nutrition"
-            />
-            <word
-              w="【苦：く】【痛：つう】"
-              rom="kutsū"
-              tr_en="pain; agony; bitterness"
-              tr_de="Schmerzen; Qual; Bitterkeit"
-              lvl="n3"
-              category="health"
-              id="kutsū-pain"
-            >
-                <keep_apart_from id="itami-pain" />
-            </word>
-            <word
-              w="【成：せい】【長：ちょう】"
-              rom="seichō"
-              tr_en="growth; development"
-              tr_de="Wachstum; Entwicklung"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
-              lvl="n3"
-              id="seichō-growing"
-              rem="Note that there is also seichō-growth, which is n2 and uses different kanji"
-            >
-                <!-- 日本経済は成長している - Nihon keizai wa seichō shite iru - The Japanese economy is growing (ChatGPT) -->
-                <see id="teitai-stagnation" type="antonym" />
-            </word>
-            <word
-              w="【招：まね】き"
-              rom="maneki"
-              tr_en="invitation"
-              tr_de="Einladung"
-              lvl="n3"
-              category="relationships"
-              id="maneki-invitation"
-              rem="jisho has n1"
-            >
-                <see id="maneku-invite" type="verb" />
-                <keep_apart_from id="shōtai-invitation" />
-                <keep_apart_from id="ogoru-givetreat" />
-            </word>
-            <word
-              w="【額：がく】"
-              rom="gaku"
-              tr_en="picture frame; amount of money; sum"
-              tr_de="Bilderrahmen; (Geld) Betrag; Summe"
-              lvl="n3"
-              id="gaku-frame"
-            >
-                <keep_apart_from id="hitai-forehead" />
-                <!-- お釣りの額 (おつりのがく, otsuri no gaku) - The amount of change (ChatGPT) -->
-            </word>
-            <word
-              w="【位：くらい】"
-              rom="kurai"
-              tr_en="throne; government position; social standing"
-              tr_de="Thron; Regierungsstelle; soziale Stellung"
-              lvl="n3"
-              category="government"
-              id="kurai-throne"
-            >
-                <!-- implicit see-also link to kurai-dark -->
-            </word>
-            <word
-              w="【限：げん】【界：かい】"
-              rom="genkai"
-              tr_en="limit; bound"
-              tr_de="Limite; Grenze"
-              lvl="n3"
-              id="genkai-limit"
-            >
-                <keep_apart_from id="kagiri-limits" />
-                <keep_apart_from id="seigen-restrict" />
-                <keep_apart_from id="kagiru-restrict" />
-                <!--
-                    緊張で限界が来た
-                    きんちょうでげんかいがきた
-                    Reached the limit (lost composure) due to tension
-                    (ChatGPT)
-                -->
             </word>
             <word
               w="【金：きん】"
@@ -933,46 +921,62 @@
               id="sanso-oxygen"
             />
             <word
-              w="【痴：ち】【漢：かん】"
-              rom="chikan"
-              tr_en="groper; pervert"
-              tr_de="Grapscher; Perversling"
+              w="【警：けい】【告：こく】"
+              rom="keikoku"
+              tr_en="warning; advice"
+              tr_de="Warnung; Ratschlag"
+              hint_en="noun; suru verb"
+              hint_de="Nomen; Suru-Verb"
               lvl="n3"
-              category="people, not-good"
-              id="chikan-groper"
-              appearsIn="GENKI2 L21"
-              rem="jisho has nx"
-            />
-            <word
-              w="【支：し】【店：てん】"
-              rom="shiten"
-              tr_en="branch office; branch store"
-              tr_de="Niederlassung; Filiale"
-              lvl="n3"
-              category="shopping, business"
-              id="shiten-branchstore"
-              appearsIn="GENKI2 L20"
-            />
-            <word
-              w="【犯：はん】【罪：ざい】"
-              rom="hanzai"
-              tr_en="crime; offence"
-              tr_de="Verbrechen; Delikt"
-              lvl="n3"
-              category="crime"
-              id="hanzai-crime"
-            />
-            <word
-              w="【収：しゅう】【入：にゅう】"
-              rom="shūnyū"
-              tr_en="income; revenue"
-              tr_de="Einkommen; Einnahmen"
-              lvl="n3"
-              category="business, finances"
-              id="shūnyū-income"
+              id="keikoku-advice"
+              appearsIn="Doraemon 20, p.12"
             >
-                <keep_apart_from id="kyūryō-salary" />
-                <keep_apart_from id="chingin-wages" />
+                <keep_apart_from id="chūi-caution" />
+                <keep_apart_from id="susumeru-recommend" />
+                <keep_apart_from id="adobaisu-advice" />
+            </word>
+            <word
+              w="【基：き】【本：ほん】"
+              rom="kihon"
+              tr_en="foundation; basis; fundamentals"
+              tr_de="Grundlagen; Basis; Fundament"
+              lvl="n3"
+              id="kihon-basis"
+              appearsIn="Dragon Ball 3, p.55; Dragon Ball 3, p.112"
+            />
+            <word
+              w="【疑：ぎ】【問：もん】"
+              rom="gimon"
+              tr_en="doubt; suspicion"
+              tr_de="Zweifel; Verdacht"
+              lvl="n3"
+              id="gimon-doubt"
+              appearsIn="Dragon Ball 3, p.114; Dragon Ball 3, p.137"
+            />
+            <word
+              w="【羽：はね】"
+              rom="hane"
+              tr_en="feather; wing"
+              tr_de="Feder; Flügel"
+              lvl="n3"
+              category="bird"
+              id="hane-wing"
+              rem="jisho originally had n2, they moved it to n3"
+            >
+                <keep_apart_from id="tsubasa-wing" />
+            </word>
+            <word
+              w="【真：ま】【似：ね】"
+              rom="mane"
+              tr_en="imitating; copying; mimicry"
+              tr_de="Imitation; Kopie; nachahmen"
+              hint_en="noun; suru verb"
+              hint_de="Nomen; Suru-Verb"
+              lvl="n3"
+              id="mane-imitate"
+              appearsIn="Dragon Ball 3, p.30"
+            >
+                <keep_apart_from id="utsusu-imitate" />
             </word>
         </section>
     </unit>
