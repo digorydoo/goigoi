@@ -9,7 +9,7 @@
       name_fr="Les mots d'emprunt N2 ②"
       name_it="Parole di prestito N2 ②"
       hasRomaji="true"
-      hasFurigana="false"
+      hasFurigana="true"
       defaultHint_en="loanword"
       defaultHint_de="Lehnwort"
       lvl="n2"
@@ -308,6 +308,16 @@
               lvl="n2"
               id="rōnchi-launch"
             />
+            <word
+              w="セメント"
+              rom="semento"
+              tr_en="cement"
+              tr_de="Zement"
+              hint_en="noun"
+              hint_de="Nomen"
+              lvl="n2"
+              id="semento-cement"
+            />
 
             <!-- HIDDEN -->
             <word
@@ -330,9 +340,76 @@
                 />
             </word>
             <word
+              w="ゴム"
+              rom="gomu"
+              tr_en="gum; rubber; eraser"
+              hint_en="noun"
+              lvl="n2"
+              id="gomu-gum"
+              HIDDEN="true"
+            >
+                <keep_apart_from id="gomu-gumalt" />
+                <keep_together id="gomu-gumalt" />
+            </word>
+            <word
+              w="【護：ご】【謨：む】"
+              rom="gomu"
+              tr_en="gum; rubber; eraser"
+              usuallyInKana="true"
+              lvl="n2"
+              HIDDEN="true"
+              id="gomu-gumalt"
+              rem="rare kanji form"
+            >
+                <keep_apart_from id="gomu-gum" />
+                <keep_together id="gomu-gum" />
+            </word>
+            <word
               w="コンクール"
               rom="konkūru"
               tr_en="competition; contest"
+              hint_en="noun"
+              lvl="n2"
+              HIDDEN="true"
+            />
+            <word
+              w="アンテナ"
+              rom="antena"
+              tr_en="antenna"
+              tr_de="Antenne"
+              hint_en="e.g. of a radio"
+              hint_de="z.B. eines Radios"
+              lvl="n2"
+              id="antena-antenna"
+              HIDDEN="true"
+            />
+            <word
+              w="スチュワーデス"
+              rom="suchuwādesu"
+              tr_en="stewardess; female flight attendant"
+              lvl="n2"
+              id="suchuwādesu-stewardess"
+              HIDDEN="true"
+            />
+            <word
+              w="レンズ"
+              rom="renzu"
+              tr_en="lens"
+              lvl="n2"
+              HIDDEN="true"
+            />
+            <word
+              w="ベテラン"
+              rom="beteran"
+              tr_en="veteran (in a particular field); person with a lot of experience; old hand"
+              hint_en="noun"
+              lvl="n2"
+              HIDDEN="true"
+            />
+            <word
+              w="パターン"
+              rom="patān"
+              tr_en="pattern; behavioural pattern; force of habit"
               hint_en="noun"
               lvl="n2"
               HIDDEN="true"
@@ -465,29 +542,6 @@
               HIDDEN="true"
             />
             <word
-              w="スチュワーデス"
-              rom="suchuwādesu"
-              tr_en="stewardess; female flight attendant"
-              lvl="n2"
-              id="suchuwādesu-stewardess"
-              HIDDEN="true"
-            />
-            <word
-              w="レンズ"
-              rom="renzu"
-              tr_en="lens"
-              lvl="n2"
-              HIDDEN="true"
-            />
-            <word
-              w="ベテラン"
-              rom="beteran"
-              tr_en="veteran (in a particular field); person with a lot of experience; old hand"
-              hint_en="noun"
-              lvl="n2"
-              HIDDEN="true"
-            />
-            <word
               w="ゼミ"
               rom="zemi"
               tr_en="seminar"
@@ -508,6 +562,94 @@
               rom="burausu"
               tr_en="blouse"
               hint_en="noun"
+              lvl="n2"
+              HIDDEN="true"
+            />
+            <word
+              w="レクリエーション"
+              rom="rekuriēshon"
+              tr_en="recreation; re-creation"
+              hint_en="noun; only applies to リクリエーション"
+              lvl="n2"
+              HIDDEN="true"
+            />
+            <word
+              w="エチケット"
+              rom="echiketto"
+              tr_en="politeness; good manners; courtesy; etiquette; (wine) label"
+              hint_en="noun"
+              lvl="n2"
+              HIDDEN="true"
+            />
+            <word
+              w="ブローチ"
+              rom="burōchi"
+              tr_en="brooch"
+              hint_en="noun"
+              lvl="n2"
+              HIDDEN="true"
+            />
+            <word
+              w="オーバーコート"
+              rom="ōbākōto"
+              tr_en="overcoat"
+              hint_en="noun"
+              lvl="n2"
+              HIDDEN="true"
+            />
+            <word
+              w="インタビュー"
+              rom="intabyū"
+              tr_en="interview (on television, in a newspaper, etc.)"
+              hint_en="noun; suru verb; v.t. &amp; i."
+              lvl="n2"
+              HIDDEN="true"
+            />
+            <word
+              w="モーター"
+              rom="mōtā"
+              tr_en="motor"
+              hint_en="noun"
+              lvl="n2"
+              HIDDEN="true"
+            />
+            <word
+              w="クーラー"
+              rom="kūrā"
+              tr_en="air conditioner; cooler"
+              hint_en="noun"
+              lvl="n2"
+              HIDDEN="true"
+            />
+            <word
+              w="ロビー"
+              rom="robī"
+              tr_en="lobby; lounge"
+              hint_en="noun"
+              lvl="n2"
+              HIDDEN="true"
+            />
+            <word
+              w="ネックレス"
+              rom="nekkuresu"
+              tr_en="necklace"
+              hint_en="noun"
+              lvl="n2"
+              HIDDEN="true"
+            />
+            <word
+              w="ギャング"
+              rom="gyangu"
+              tr_en="gang; gangster"
+              hint_en="noun"
+              lvl="n2"
+              HIDDEN="true"
+            />
+            <word
+              w="センチ"
+              rom="senchi"
+              tr_en="centimeter; centimetre; centi-; 10^-2; sentimental"
+              hint_en="noun; prefix; na-adjective"
               lvl="n2"
               HIDDEN="true"
             />

@@ -19,6 +19,54 @@
         <section>
             <!-- unsorted -->
             <word
+              w="【安：あん】【定：てい】"
+              rom="antei"
+              tr_en="stability; steadiness; equilibrium"
+              tr_de="Stabilität; Beständigkeit; Gleichgewicht"
+              lvl="n3"
+              id="antei-stability"
+            >
+                <phrase
+                  ph="【不：ふ】【安：あん】【定：てい】"
+                  rom="fuantei"
+                  tr_en="instability; unsteadiness"
+                  tr_de="Instabilität; Unbeständigkeit"
+                  lvl="n3"
+                  rem="from jisho; jisho has nx"
+                />
+                <!-- 日本経済は安定している - Nihon keizai wa antei shite iru - The Japanese economy is stable (ChatGPT) -->
+            </word>
+            <word
+              w="【癖：くせ】"
+              rom="kuse"
+              tr_en="(bad) habit; vice"
+              tr_de="(schlechte) Angewohnheit; Laster"
+              hint_en="noun"
+              hint_de="Nomen"
+              lvl="n3"
+              id="kuse-vice"
+              appearsIn="Dragon Ball 3, p.142"
+            >
+                <!-- better with context
+                  ph="のクセに"
+                  rom="no kuse ni"
+                  tr_en="in spite of; and yet"
+                  tr_de="trotz; und dennoch"
+                  lvl="n3"
+                  origin="Dragon Ball 3, p.142"
+                -->
+                <phrase
+                  ph="クセになる"
+                  rom="kuse ni naru"
+                  tr_en="to become a bad habit; to be addictive"
+                  tr_de="zur schlechten Gewohnheit werden; süchtig machen"
+                  lvl="n3"
+                  origin="jisho"
+                >
+                    <ask w="クセ" />
+                </phrase>
+            </word>
+            <word
               w="【理：り】【想：そう】"
               rom="risō"
               tr_en="ideal; ideals"
@@ -78,6 +126,88 @@
                 />
             </word>
             <word
+              w="【差：さ】"
+              rom="sa"
+              tr_en="difference; variation"
+              tr_de="Differenz; Variation"
+              hint_en="noun"
+              hint_de="Nomen"
+              lvl="n3"
+              category="maths, general"
+              id="sa-difference"
+              rem="jisho says this may also be a suffix"
+            >
+                <phrase
+                  ph="【気：き】【温：おん】の【差：さ】"
+                  rom="kion no sa"
+                  tr_en="difference in temperature"
+                  tr_de="Temperaturdifferenz"
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/N40z9sjwk84?si=FdzsJ2vq5prEzmI7&amp;t=141"
+                />
+                <sentence
+                  s="【一：いっ】【分：ぷん】の【差：さ】で【列：れっ】【車：しゃ】に【乗：の】り【遅：おく】れた。"
+                  rom="Ippun no sa de ressha ni nori-okureta."
+                  tr_en="I missed the train by one minute."
+                  tr_de="Ich habe den Zug um eine Minute verpasst."
+                  lvl="n3"
+                  origin="lib0 modified"
+                />
+            </word>
+            <word
+              w="【機：き】【嫌：げん】"
+              rom="kigen"
+              tr_en="humour; temper; well-being"
+              tr_de="Stimmung; Temperament; Wohlbefinden"
+              lvl="n3"
+              category="mood, happiness"
+              id="kigen-temper"
+            >
+                <keep_apart_from id="ki-mood" />
+                <keep_apart_from id="kibun-feeling" />
+                <keep_apart_from id="kanjō-emotion" />
+                <keep_apart_from id="kanji-feeling" />
+                <keep_apart_from id="kimochi-sensation" />
+                <keep_apart_from id="kimi-feeling" />
+                <keep_apart_from id="kankaku-sense" />
+                <phrase
+                  ph="ご【機：き】【嫌：げん】よう"
+                  rom="go-kigen yō"
+                  tr_en="farewell"
+                  tr_de="auf Wiedersehen"
+                  explanation_en="Polite and somewhat old-fashioned greeting that comes from: 「ご機嫌がようございますね」"
+                  explanation_de="Höflicher und etwas altmodischer Gruss, der von 「ご機嫌がようございますね」 kommt."
+                  lvl="n3"
+                  rem="From Bombom TV; ChatGPT says it's a very polite and somewhat old-fashioned greeting."
+                />
+                <phrase
+                  ph="【不：ふ】【機：き】【嫌：げん】"
+                  rom="fukigen"
+                  tr_en="ill humour; sullenness; displeasure"
+                  tr_de="schlechte Laune; Mürrischkeit; Unmut"
+                  lvl="n3"
+                  origin="lib0"
+                  rem="appears in Doraemon 17, p.150; jisho has nx"
+                />
+                <sentence
+                  s="ご【機：き】【嫌：げん】いかがですか。"
+                  rom="Go-kigen ikaga desu ka?"
+                  tr_en="How are you feeling? (How's your health?)"
+                  tr_de="Wie fühlen Sie sich? (Wie geht es Ihrer Gesundheit?)"
+                  lvl="n3"
+                  origin="ChatGPT"
+                />
+                <sentence
+                  s="ハルトさんは【朝：あさ】から【機：き】【嫌：げん】が【悪：わる】いみたい。"
+                  rom="Haruto-san wa asa kara kigen ga warui mitai."
+                  tr_en="Haruto seems to be in a bad mood since morning."
+                  tr_de="Haruto scheint seit dem Morgen in schlechter Stimmung zu sein."
+                  lvl="n3"
+                  origin="ChatGPT"
+                />
+            </word>
+            <word
               w="【意：い】【識：しき】"
               rom="ishiki"
               tr_en="consciousness; awareness"
@@ -88,6 +218,9 @@
             >
                 <keep_apart_from id="kanshin-concern" />
                 <keep_apart_from id="sameru-wakeup" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/4qvXd0Mw20k?si=LYd5IAJzY2-1dv4t&t=672
+                -->
                 <phrase
                   ph="【意：い】【識：しき】を【失：うしな】う"
                   rom="ishiki o ushinau"
@@ -155,6 +288,9 @@
               id="kigyō-enterprise"
             >
                 <keep_apart_from id="kaisha-firm" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/4TmSn3yoWCM?si=dBER6Fyov9AaPgOk&t=584
+                -->
                 <phrase
                   ph="【国：こく】【際：さい】【企：き】【業：ぎょう】"
                   rom="kokusai kigyō"
@@ -234,6 +370,9 @@
             >
                 <keep_apart_from id="kawari-substitute" />
                 <keep_apart_from id="torikae-swap" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/4TmSn3yoWCM?si=uUJH02jWDq5sPiBg&t=422
+                -->
                 <sentence
                   s="これを【交：こう】【換：かん】したいのです。"
                   rom="Kore o kōkan shitai no desu."
@@ -522,36 +661,6 @@
                 />
             </word>
             <word
-              w="【機：き】【能：のう】"
-              rom="kinō"
-              tr_en="function; mechanism; feature"
-              tr_de="Funktion; Mechanismus"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
-              lvl="n3"
-              category="technical"
-              id="kinō-facility"
-            >
-                <!-- implicit see-also link to kinō-yesterday -->
-                <phrase
-                  ph="【機：き】【能：のう】【不：ふ】【全：ぜん】"
-                  rom="kinō fuzen"
-                  tr_en="malfunction; dysfunction"
-                  tr_de="Fehlfunktion; Funktionsstörung"
-                  lvl="n3"
-                  origin="ChatGPT"
-                  rem="jisho has nx for kinō fuzen, nx for fuzen"
-                />
-                <sentence
-                  s="その【機：き】【能：のう】は【働：はたら】かなくなるだろう。"
-                  rom="Sono kinō wa hatarakanaku naru darō."
-                  tr_en="I guess that mechanism will cease to work."
-                  tr_de="Ich glaube, dieser Mechanismus wird nicht mehr funktionieren."
-                  lvl="n3"
-                  origin="lib0"
-                />
-            </word>
-            <word
               w="【検：けん】【査：さ】"
               rom="kensa"
               tr_en="examination; scan; checking"
@@ -562,6 +671,9 @@
               category="general, health"
               id="kensa-examination"
             >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/CZDGufAlmfE?si=wO_BHk9dmIoKtBqn&t=489
+                -->
                 <keep_apart_from id="shinsatsu-medexamination" />
                 <keep_apart_from id="kenshin-healthcheckup" />
                 <keep_apart_from id="chōsa-survey" />
@@ -635,6 +747,7 @@
               id="yaku-role"
               rem="is this the correct word for a role in a film? category entertainment?"
             >
+                <keep_apart_from id="yakunitatsu-helpful" />
                 <keep_apart_from id="kinmu-duty" />
                 <keep_apart_from id="sekinin-duty" />
                 <keep_apart_from id="kakari-incharge" />
@@ -720,6 +833,203 @@
                 />
             </word>
             <word
+              w="【発：はっ】【生：せい】"
+              rom="hassei"
+              tr_en="outbreak; incidence; springing forth"
+              tr_de="(Feuer) Ausbruch; Vorfall; entspringen"
+              hint_en="noun; suru verb"
+              hint_de="Nomen; Suru-Verb"
+              lvl="n3"
+              id="hassei-outbreak"
+              rem="jisho has n1"
+            >
+                <keep_apart_from id="okoru-occur" />
+                <!--
+                    住宅火災が発生しました。
+                    A residential fire broke out.
+                    ChatGPT
+                -->
+                <sentence
+                  s="【台：たい】【風：ふう】が【発：はっ】【生：せい】した。"
+                  rom="Taifū ga hassei shita."
+                  tr_en="A typhoon occurred (has developed)."
+                  tr_de="Ein Taifun ist aufgetreten (ist entstanden)."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/gv6Vp1c_vu8?si=tIF7Z-vnvLtoYXEJ&amp;t=299"
+                />
+            </word>
+            <word
+              w="【新：しん】【入：にゅう】【生：せい】"
+              rom="shinnyūsei"
+              tr_en="new student; entrants; freshman"
+              tr_de="neuer Schüler; Studienanfänger; Neuling"
+              lvl="n3"
+              id="shinnyūsei-freshman"
+              rem="jisho has n1"
+            >
+                <sentence
+                  s="【新：しん】【入：にゅう】【生：せい】を【代：だい】【表：ひょう】してスピーチした。"
+                  rom="Shinnyūsei o daihyō shite supīchi shita."
+                  tr_en="I gave a speech as a representative of the new students."
+                  tr_de="Ich hielt eine Rede als Repräsentant der Studienanfänger."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/gv6Vp1c_vu8?si=VUd1b3iGB8kWZn7x&amp;t=306"
+                />
+            </word>
+            <word
+              w="【申：もう】し【込：こ】み"
+              rom="mōshikomi"
+              tr_en="application; subscription; proposal"
+              tr_de="Anmeldung; Anfrage; Antrag"
+              lvl="n3"
+              id="mōshikomi-application"
+              rem="jisho has n1"
+            >
+                <see id="mōshikomu-applyfor" type="verb" />
+                <keep_apart_from id="mōshikomisho-applform" />
+                <keep_together id="mōshikomisho-applform" />
+                <keep_apart_from id="yōshi-sheet" rem="ambiguity in phrases" />
+                <keep_apart_from id="shinsei-petition" />
+                <phrase
+                  ph="【申：もうし】【込：こみ】【書：しょ】"
+                  rom="mōshikomi-sho"
+                  tr_en="written application; application form"
+                  tr_de="schriftlicher Antrag; Antragsformular"
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/gv6Vp1c_vu8?si=L_Pjh5-yd3DlGOGx&amp;t=362"
+                >
+                    <ask w="【申：もうし】【込：こみ】">
+                        <accept w="申し込み" as="correct" />
+                    </ask>
+                </phrase>
+            </word>
+            <word
+              w="【申：もうし】【込：こみ】【書：しょ】"
+              rom="mōshikomi-sho"
+              tr_en="written application; application form"
+              lvl="n3"
+              id="mōshikomisho-applform"
+              HIDDEN="true"
+              rem="just to provide the furigana; is now a phrase of mōshikomi; jisho has nx"
+            >
+                <keep_apart_from id="mōshikomi-application" />
+                <keep_together id="mōshikomi-application" />
+            </word>
+            <word
+              w="【全：ぜん】【力：りょく】"
+              rom="zenryoku"
+              tr_en="all one's power; one's utmost"
+              tr_de="volle Kraft; zum Äussersten"
+              studyInContext="preferred"
+              lvl="n3"
+              id="zenryoku-utmost"
+            >
+                <!-- appears in Nihongo no Mori N3; jisho has nx -->
+                <phrase
+                  ph="【仕：し】【事：ごと】に【全：ぜん】【力：りょく】を【注：そそ】ぐ"
+                  rom="shigoto ni zenryoku o sosogu"
+                  tr_en="to concentrate all one's energy into one's work"
+                  tr_de="bis zum Äussersten die eigene Kraft in die Arbeit stecken"
+                  lvl="n3"
+                  origin="self"
+                  rem="verified with ChatGPT"
+                />
+                <sentence
+                  s="【最：さい】【後：ご】まで【全：ぜん】【力：りょく】で【走：はし】った。"
+                  rom="Saigo made zenryoku de hashitta."
+                  tr_en="I ran with full power until the end."
+                  tr_de="Ich bin mit voller Kraft bis ans Ende gerannt."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/4TmSn3yoWCM?si=Tiw5BdPNRKnY7iFB&amp;t=40"
+                />
+                <sentence
+                  s="【全：ぜん】【力：りょく】でその【箱：はこ】を【持：も】ち【上：あ】げようとした。"
+                  rom="Zenryoku de sono hako o mochi-ageyō to shita."
+                  tr_en="I tried to lift that box with all my strength."
+                  tr_de="Ich habe mit aller Kraft versucht, die Kiste zu heben."
+                  lvl="n3"
+                  origin="lib0 modified"
+                />
+            </word>
+            <word
+              w="【引：いん】【退：たい】"
+              rom="intai"
+              tr_en="retirement; stepping back from a career"
+              tr_de="Ruhestand; von einer Karriere zurücktreten"
+              hint_en="noun; suru verb"
+              hint_de="Nomen; Suru-Verb"
+              lvl="n3"
+              category="employment"
+              id="intai-retirement"
+            >
+                <keep_apart_from id="taishoku-retirement" />
+                <!--
+                   引退: carries a sense of leaving a career behind (athletes, entertainers, politicians)
+                   退職: simply means leaving a job or resigning from a position
+                -->
+                <phrase
+                  ph="【若：わか】くして【引：いん】【退：たい】する"
+                  rom="wakaku shite intai suru"
+                  tr_en="to retire at a young age"
+                  tr_de="in jungem Alter in den Ruhestand gehen"
+                  lvl="n3"
+                  origin="ChatGPT"
+                  rem="ChatGPT confirms that 若い is OK here and does not necessarily mean 'young' in absolute terms"
+                />
+                <sentence
+                  s="【石：いし】【川：かわ】さんは【年：とし】を【取：と】ってから【引：いん】【退：たい】しました。"
+                  rom="Ishikawa-san wa toshi o totte kara intai shimashita."
+                  tr_en="Mr Ishikawa retired because of old age."
+                  tr_de="Herr Ishikawa ist wegen hohem Alter vom Job zurückgetreten."
+                  lvl="n3"
+                  origin="ChatGPT"
+                />
+                <sentence
+                  s="【祖：そ】【父：ふ】は、さ【来：らい】【年：ねん】【引：いん】【退：たい】する【予：よ】【定：てい】です。"
+                  rom="Sofu wa, sarainen intai suru yotei desu."
+                  tr_en="My grandfather is planning to retire the year after next."
+                  tr_de="Mein Grossvater plant, übernächstes Jahr in den Ruhestand zu gehen."
+                  lvl="n3"
+                  origin="lib0"
+                />
+                <sentence
+                  s="テニス【選：せん】【手：しゅ】は【30：さんじゅっ】【歳：さい】ぐらいで【引：いん】【退：たい】する【人：ひと】が【多：おお】いと【聞：き】きました。"
+                  rom="Tenisu-senshu wa san-jussai gurai de intai suru hito ga ōi to kikimashita."
+                  tr_en="I have heard that many tennis players step back from their career when around 30 years old."
+                  tr_de="Ich habe gehört, viele Tennisspieler treten von ihrer Karriere zurück, wenn sie etwa 30 Jahre alt sind."
+                  lvl="n3"
+                  origin="self"
+                  rem="verified with ChatGPT"
+                />
+            </word>
+            <word
+              w="【記：き】【入：にゅう】"
+              rom="kinyū"
+              tr_en="entry (in a form); filling in"
+              tr_de="Eintrag; (Formular) ausfüllen"
+              hint_en="noun; suru verb"
+              hint_de="Nomen; Suru-Verb"
+              lvl="n3"
+              category="business"
+              id="kinyū-fillin"
+            >
+                <!-- implicit see-also link to kinyū-finances -->
+                <sentence
+                  s="この【用：よう】【紙：し】に【情：じょう】【報：ほう】を【記：き】【入：にゅう】してください。"
+                  rom="Kono yōshi ni jōhō o kinyū shite kudasai."
+                  tr_en="Please fill in the information on this form."
+                  tr_de="Bitte füllen Sie dieses Formular aus mit den Informationen."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/4qvXd0Mw20k?si=nJrfPLmXaFpBfsuS&amp;t=21"
+                  rem="jisho has n1 for yōshi"
+                />
+            </word>
+            <word
               w="【時：じ】【刻：こく】"
               rom="jikoku"
               tr_en="time; favourable time; opportunity"
@@ -729,18 +1039,27 @@
               id="jikoku-time"
             />
             <word
-              w="【残：ざん】【業：ぎょう】"
-              rom="zangyō"
-              tr_en="overtime work"
-              tr_de="Überstunden (Arbeit)"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
+              w="【知：ち】【識：しき】"
+              rom="chishiki"
+              tr_en="knowledge; information"
+              tr_de="Wissen; Kenntnis; Information"
               lvl="n3"
-              category="employment"
-              id="zangyō-overtime"
-              appearsIn="GENKI2 p.116"
-              rem="jisho has nx"
-            />
+              category="education, culture"
+              id="chishiki-knowledge"
+            >
+                <keep_apart_from id="jōhō-info" />
+                <keep_apart_from id="gakumon-learning" />
+                <keep_apart_from id="shōchi-knowledge" />
+                <phrase
+                  ph="【本：ほん】を【読：よ】んで【知：ち】【識：しき】を【増：ふ】やす"
+                  rom="hon o yonde chishiki o fuyasu"
+                  tr_en="to increase one's knowledge by reading books"
+                  tr_de="die Kenntnis durch Bücherlesen vermehren"
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/4TmSn3yoWCM?si=UZ74iPEP71EIZ9VR&amp;t=699"
+                />
+            </word>
             <word
               w="【進：すす】み"
               rom="susumi"
@@ -777,36 +1096,6 @@
                 <keep_apart_from id="umare-birth" />
             </word>
             <word
-              w="【損：そん】【害：がい】"
-              rom="songai"
-              tr_en="damage; injury; loss"
-              tr_de="Schaden; Verletzung; Verlust"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
-              lvl="n3"
-              category="not-good"
-              id="songai-damage"
-            >
-                <keep_apart_from id="kega-injury" />
-                <keep_apart_from id="gai-harm" />
-            </word>
-            <word
-              w="【感：かん】【覚：かく】"
-              rom="kankaku"
-              tr_en="sense; feeling; intuition"
-              tr_de="Sinn; Gefühl; Intuition"
-              lvl="n3"
-              id="kankaku-sense"
-            >
-                <keep_apart_from id="ki-mood" />
-                <keep_apart_from id="kibun-feeling" />
-                <keep_apart_from id="kanjō-emotion" />
-                <keep_apart_from id="kanji-feeling" />
-                <keep_apart_from id="kimochi-sensation" />
-                <keep_apart_from id="kigen-temper" />
-                <keep_apart_from id="kimi-feeling" />
-            </word>
-            <word
               w="【製：せい】【品：ひん】"
               rom="seihin"
               tr_en="manufactured goods; finished goods; product"
@@ -815,12 +1104,32 @@
               category="business, factory"
               id="seihin-product"
             >
-                <!-- 会社が新しい製品の発表を行った。 The company made an announcement about a new product. (ChatGPT) -->
                 <keep_apart_from id="shōhin-commodity" />
                 <keep_apart_from id="shina-item" />
                 <keep_apart_from id="shinamono-article" />
                 <keep_apart_from id="sakuhin-work" />
                 <keep_apart_from id="sakumotsu-crops" />
+                <!--
+                    会社が新しい製品の発表を行った。 The company made an announcement about a new product. (ChatGPT)
+                -->
+                <phrase
+                  ph="【新：しん】【製：せい】【品：ひん】"
+                  rom="shinseihin"
+                  tr_en="new product"
+                  tr_de="neues Produkt"
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/2v8AWbCtZbA?si=YzDoHpPK7Nf9Vo1p&amp;t=489"
+                />
+                <sentence
+                  s="この【製：せい】【品：ひん】は【日：に】【本：ほん】で【作：つく】られています。"
+                  rom="Kono seihin wa Nihon de tsukurarete imasu."
+                  tr_en="This product is made in Japan."
+                  tr_de="Dieses Produkt wird in Japan hergestellt."
+                  lvl="n3"
+                  origin="Nihongo no Mori modified"
+                  href="https://youtu.be/2v8AWbCtZbA?si=4GWirn7LxTEVjMrD&amp;t=479"
+                />
             </word>
             <word
               w="【愛：あい】【情：じょう】"
@@ -868,59 +1177,6 @@
                 />
             </word>
             <word
-              w="【金：きん】"
-              rom="kin"
-              tr_en="gold (metal); golden (colour)"
-              tr_de="Gold (Metall); goldig"
-              lvl="n3"
-              category="science"
-              id="kin-gold"
-            >
-                <keep_together id="gin-silver" />
-                <keep_apart_from id="kinzoku-metal" />
-            </word>
-            <word
-              w="【銀：ぎん】"
-              rom="gin"
-              tr_en="silver (metal); silver (colour)"
-              tr_de="Silber (Metall); silbrig"
-              lvl="n3"
-              category="science"
-              id="gin-silver"
-            >
-                <keep_together id="kin-gold" />
-                <keep_apart_from id="kinzoku-metal" />
-                <phrase
-                  ph="【銀：ぎん】のスプーン"
-                  rom="gin no supūn"
-                  tr_en="a silver spoon"
-                  tr_de="ein silberner Löffel"
-                  lvl="n3"
-                  origin="jpod101 audio"
-                />
-            </word>
-            <word
-              w="【鉄：てつ】"
-              rom="tetsu"
-              tr_en="iron (Fe)"
-              tr_de="Eisen (Fe)"
-              lvl="n3"
-              category="science"
-              id="tetsu-iron"
-            >
-                <see id="dō-copper" type="closely related" />
-                <keep_apart_from id="kinzoku-metal" />
-            </word>
-            <word
-              w="【酸：さん】【素：そ】"
-              rom="sanso"
-              tr_en="oxygen"
-              tr_de="Sauerstoff"
-              lvl="n3"
-              category="science"
-              id="sanso-oxygen"
-            />
-            <word
               w="【警：けい】【告：こく】"
               rom="keikoku"
               tr_en="warning; advice"
@@ -943,6 +1199,84 @@
               lvl="n3"
               id="kihon-basis"
               appearsIn="Dragon Ball 3, p.55; Dragon Ball 3, p.112"
+            >
+                <phrase
+                  ph="【料：りょう】【理：り】の【基：き】【本：ほん】を【学：まな】ぶ"
+                  rom="ryōri no kihon o manabu"
+                  tr_en="to learn the basics of cooking"
+                  tr_de="die Grundlagen des Kochens lernen"
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/4qvXd0Mw20k?si=Sj-9nhKELLfh_ZTR&amp;t=580"
+                />
+                <sentence
+                  s="パソコンの【基：き】【本：ほん】【的：てき】な【使：つか】い【方：かた】を【学：まな】ぶ。"
+                  rom="Pasokon no kihon-teki na tsukai-kata o manabu."
+                  tr_en="I'll learn the basic computer skills."
+                  tr_de="Ich werde die grundlegenden Computerkenntnisse erwerben."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/4qvXd0Mw20k?si=Mflx3jr6SgkHAnB2&amp;t=589"
+                  rem="Verb is in dictionary form, but sentence is too long for [phrase]"
+                />
+            </word>
+            <word
+              w="【体：たい】【重：じゅう】"
+              rom="taijū"
+              tr_en="body weight"
+              tr_de="Körpergewicht"
+              lvl="n3"
+              category="health"
+              id="taijū-bodyweight"
+              appearsIn="GENKI2 p.328"
+              rem="jisho has nx"
+            >
+                <sentence
+                  s="【運：うん】【動：どう】【不：ぶ】【足：そく】で【体：たい】【重：じゅう】が【増：ふ】えてしまった。"
+                  rom="Undōbusoku de taijū ga fuete shimatta."
+                  tr_en="I've gained weight due to lack of exercise."
+                  tr_de="Ich habe zugenommen, weil ich mich zuwenig bewege."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/a2aPcydAzv8?si=6C9EVYegMbD56GJF&amp;t=49"
+                >
+                    <!--
+                        also Nihongo no Mori N3 https://youtu.be/CZDGufAlmfE?si=6lHTeWYidTEap7Lb&t=339
+                        (another sentence)
+                    -->
+                </sentence>
+            </word>
+            <word
+              w="【服：ふく】【装：そう】"
+              rom="fukusō"
+              tr_en="costume; clothing; attire"
+              tr_de="Kostüm; Kleidung; Tracht"
+              lvl="n3"
+              category="fashion"
+              id="fukusō-costume"
+            >
+                <keep_apart_from id="fuku-clothes" />
+                <keep_apart_from id="ifuku-clothes" />
+                <phrase
+                  ph="【暖：あたた】かい【服：ふく】【装：そう】で"
+                  rom="atatakai fukusō de"
+                  tr_en="in warm clothing"
+                  tr_de="in warmen Kleidern"
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/XdPMnJfUJ_Y?si=koYnWJFD6LkmzQR5&amp;t=281"
+                />
+            </word>
+            <word
+              w="【冒：ぼう】【険：けん】"
+              rom="bōken"
+              tr_en="adventure; risky attempt"
+              tr_de="Abenteuer; riskantes Unterfangen"
+              hint_en="noun; suru verb"
+              hint_de="Nomen; Suru-Verb"
+              lvl="n3"
+              category="entertainment, mood"
+              id="bōken-adventure"
             />
             <word
               w="【疑：ぎ】【問：もん】"
@@ -978,6 +1312,16 @@
             >
                 <keep_apart_from id="utsusu-imitate" />
             </word>
+            <word
+              w="【支：し】【店：てん】"
+              rom="shiten"
+              tr_en="branch office; branch store"
+              tr_de="Niederlassung; Filiale"
+              lvl="n3"
+              category="shopping, business"
+              id="shiten-branchstore"
+              appearsIn="GENKI2 L20"
+            />
         </section>
     </unit>
 </vocabulary>

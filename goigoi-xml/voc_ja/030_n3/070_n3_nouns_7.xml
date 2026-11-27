@@ -13,11 +13,159 @@
       defaultHint_en="noun"
       defaultHint_de="Nomen"
       lvl="n3"
-      requiresSentences="false"
-      requiresPhrases="false"
+      requiresSentences="true"
+      requiresPhrases="true"
     >
         <section>
             <!-- unsorted -->
+            <word
+              w="【知：し】り【合：あ】い"
+              rom="shiriai"
+              tr_en="acquaintance"
+              tr_de="Bekanntschaft"
+              hint_en="noun"
+              hint_de="Nomen"
+              lvl="n3"
+              category="people, relationships"
+              id="shiriai-acquaintance"
+              rem="jisho has n2"
+            >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/4TmSn3yoWCM?si=vNNWPmm9Vsj15OLH&t=707
+                -->
+                <phrase
+                  ph="【知：し】り【合：あ】いになる"
+                  rom="shiriai ni naru"
+                  tr_en="to get to know so."
+                  tr_de="jem. kennenlernen"
+                  lvl="n3"
+                  origin="lib0"
+                />
+                <sentence
+                  s="【山：やま】【口：ぐち】さんと【知：し】り【合：あ】いです。"
+                  rom="Yamaguchi-san to shiriai desu."
+                  tr_en="I am acquainted with Mr Yamaguchi."
+                  tr_de="Ich kenne Herrn Yamaguchi."
+                  lvl="n3"
+                  origin="lib0 modified"
+                  rem="verified with ChatGPT"
+                />
+                <sentence
+                  s="あ、お【知：し】り【合：あ】いなんですか。"
+                  rom="A, o-shiriai na n desu ka?"
+                  tr_en="Ah, so you know him?"
+                  tr_de="Ah, Sie kennen ihn also?"
+                  lvl="n3"
+                  origin="lib0 modified"
+                  rem="verified with ChatGPT"
+                />
+            </word>
+            <word
+              w="【列：れつ】"
+              rom="retsu"
+              tr_en="row; queue; rank"
+              tr_de="Reihe; Personenschlange; Rang"
+              lvl="n3"
+              category="people"
+              id="retsu-queue"
+              rem="also a counter for rows"
+            >
+                <!--
+                  陳列品・ちんれつひん (nx): exhibit; showpiece; article on display (lib0)
+                     lib0 also has 陳列物, but jisho doesn't list it.
+                  最前列・さいぜんれつ (nx): front row (e.g. seats) (lib0)
+                  最後列・さいこうれつ (nx): back row; last row
+                -->
+                <phrase
+                  ph="【列：れつ】を【作：つく】って【並：なら】ぶ"
+                  rom="retsu o tsukutte narabu"
+                  tr_en="to line up in a queue"
+                  tr_de="in einer Schlange anstehen"
+                  lvl="n3"
+                />
+                <sentence
+                  s="【窓：まど】【口：ぐち】の【前：まえ】で【長：なが】い【列：れつ】ができていました。"
+                  rom="Madoguchi no mae de nagai retsu ga dekite imashita."
+                  tr_en="A long queue had formed in front of the ticket window."
+                  tr_de="Es hatte sich eine lange Schlage vor dem Schalter gebildet."
+                  lvl="n3"
+                  origin="lib0 modified"
+                  rem="verified with ChatGPT"
+                />
+            </word>
+            <word
+              w="【頼：たよ】り"
+              rom="tayori"
+              tr_en="reliance; dependence"
+              tr_de="Zuverlässigkeit; Abhängigkeit"
+              lvl="n3"
+              id="tayori-reliance"
+              appearsIn="Doraemon 0, p.25"
+              rem="jisho has nx, but n3 for tayoru"
+            >
+                <!-- appears in Doraemon 0, p.25 as tayori nai -->
+                <see id="tayoru-relyon" type="verb" />
+                <phrase
+                  ph="【頼：たよ】りない"
+                  rom="tayori nai"
+                  tr_en="unreliable"
+                  tr_de="unzuverlässig"
+                  lvl="n3"
+                  origin="Doraemon 0, p.25"
+                />
+                <phrase
+                  ph="【頼：たよ】りになる【人：ひと】"
+                  rom="tayori ni naru hito"
+                  tr_en="a person you can depend on"
+                  tr_de="eine Person, auf die man sich verlassen kann"
+                  lvl="n3"
+                  origin="lib0"
+                />
+                <sentence
+                  s="あまり【両：りょう】【親：しん】を【頼：たよ】りすぎてはいけない。"
+                  rom="Amari ryōshin o tayori-sugite wa ikenai."
+                  tr_en="Don't depend on your parents too much."
+                  tr_de="Verlasse dich nicht zu sehr auf deine Eltern."
+                  lvl="n3"
+                  origin="lib0"
+                />
+            </word>
+            <word
+              w="【発：はつ】【明：めい】"
+              rom="hatsumei"
+              tr_en="invention; to invent"
+              tr_de="Erfindung; erfinden"
+              hint_en="noun; suru verb"
+              hint_de="Nomen; Suru-Verb"
+              lvl="n3"
+              category="science"
+              id="hatsumei-invention"
+            >
+                <phrase
+                  ph="【偉：い】【大：だい】な【発：はつ】【明：めい】"
+                  rom="idai na hatsumei"
+                  tr_en="a great invention"
+                  tr_de="eine grossartige Erfindung"
+                  lvl="n3"
+                  origin="lib0"
+                />
+                <phrase
+                  ph="【発：はつ】【明：めい】【家：か】"
+                  rom="hatsumeika"
+                  tr_en="an inventor"
+                  tr_de="ein Erfinder"
+                  lvl="n3"
+                  rem="jisho has nx"
+                />
+                <sentence
+                  s="【研：けん】【究：きゅう】【者：しゃ】は【新：あたら】しい【技：ぎ】【術：じゅつ】を【発：はつ】【明：めい】しました。"
+                  rom="Kenkyūsha wa atarashii gijutsu o hatsumei shimashita."
+                  tr_en="The researcher invented a new technique."
+                  tr_de="Der Forscher erfand eine neue Technik."
+                  lvl="n3"
+                  origin="ChatGPT"
+                />
+            </word>
             <word
               w="【高：こう】【速：そく】"
               rom="kōsoku"
@@ -89,6 +237,7 @@
                 <see id="saigo-end" type="closely related" />
                 <keep_apart_from id="owari-end" />
                 <keep_apart_from id="saigo-end" />
+                <keep_apart_from id="tōtō-finally" rem="saishūtekini also means finally" />
                 <phrase
                   ph="【最：さい】【終：しゅう】バスに【遅：おく】れる"
                   rom="saishū basu ni okureru"
@@ -97,6 +246,15 @@
                   lvl="n3"
                   origin="lib0"
                 />
+                <phrase
+                  ph="【旅：りょ】【行：こう】の【最：さい】【終：しゅう】【日：び】"
+                  rom="ryokō no saishūbi"
+                  tr_en="the last day of the trip"
+                  tr_de="der letzte Tag der Reise"
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/4TmSn3yoWCM?si=Z9MnHEFIyoPpl2_u&amp;t=248"
+                />
                 <sentence
                   s="【最：さい】【終：しゅう】【電：でん】【車：しゃ】はいつ【出：で】ますか。"
                   rom="Saishū densha wa itsu demasu ka?"
@@ -104,6 +262,15 @@
                   tr_de="Wann fährt der letzte Zug?"
                   lvl="n3"
                   origin="lib0"
+                />
+                <sentence
+                  s="【最：さい】【終：しゅう】【的：てき】に【問：もん】【題：だい】は【解：かい】【決：けつ】した。"
+                  rom="Saishū-teki ni mondai wa kaiketsu shita."
+                  tr_en="Finally, the problem was solved."
+                  tr_de="Endlich wurde das Problem gelöst."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/4TmSn3yoWCM?si=oTCjxUEfQQT5PP-p&amp;t=257"
                 />
             </word>
             <word
@@ -246,6 +413,9 @@
               category="time"
               id="kako-thepast"
             >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/a2aPcydAzv8?si=19sqhcMg62fx28GF&t=635
+                -->
                 <phrase
                   ph="【過：か】【去：こ】を【思：おも】い【出：だ】す"
                   rom="kako o omoidasu"
@@ -272,6 +442,8 @@
               category="talking"
               id="enzetsu-speech"
             >
+                <keep_apart_from id="supīchi-speech" />
+                <keep_apart_from id="kōen-speech" />
                 <phrase
                   ph="つまらない【演：えん】【説：ぜつ】"
                   rom="tsumaranai enzetsu"
@@ -343,31 +515,6 @@
                   lvl="n3"
                   origin="Oxford p.128"
                   rem="ChatGPT says のために would also be correct if perhaps slightly more formal"
-                />
-            </word>
-            <word
-              w="【正：しょう】【午：ご】"
-              rom="shōgo"
-              tr_en="noon; midday"
-              tr_de="Mittag"
-              lvl="n3"
-              category="time"
-              id="shōgo-noon"
-            >
-                <phrase
-                  ph="【正：しょう】【午：ご】ちょうど"
-                  rom="shōgo chōdo"
-                  tr_en="exactly noon"
-                  tr_de="genau Mittag"
-                  lvl="n3"
-                />
-                <sentence
-                  s="【正：しょう】【午：ご】まで【待：ま】とう。"
-                  rom="Shōgo made matō."
-                  tr_en="Let's wait until noon."
-                  tr_de="Lass uns bis Mittag warten."
-                  lvl="n3"
-                  origin="lib0"
                 />
             </word>
             <word
@@ -450,6 +597,11 @@
               id="shōhin-commodity"
             >
                 <!--
+                    appears in Nihongo no Mori N3 as 'product'
+                    https://youtu.be/XdPMnJfUJ_Y?si=\-\-UbfmUZVxAfHN57&t=613
+                    followed by shin-shōhin: new product
+                -->
+                <!--
                     品物（しなもの）an item
                     製品 (せいひん) a manufactured product
                     商品（しょうひん）goods for sale
@@ -495,6 +647,9 @@
               category="business, work"
               id="shomei-signature"
             >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/a2aPcydAzv8?si=tjix9Qf25DhO6Gqb&t=471
+                -->
                 <keep_apart_from id="sain-sign" />
                 <keep_apart_from id="aizu-sign" />
                 <keep_apart_from id="shingō-signal" />
@@ -702,6 +857,9 @@
               appearsIn="Doraemon 13, p.184"
             >
                 <keep_apart_from id="atari-hit" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/a2aPcydAzv8?si=dNqF29qkOtJcePTN&t=578
+                -->
                 <phrase
                   ph="【成：せい】【功：こう】を【望：のぞ】む"
                   rom="seikō o nozomu"
@@ -814,6 +972,9 @@
               category="work, education"
               id="doryoku-effort"
             >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/4TmSn3yoWCM?si=7gDR4hW7MrwWETtx&t=319
+                -->
                 <phrase
                   ph="【大：たい】【変：へん】な【努：ど】【力：りょく】"
                   rom="taihen na doryoku"
@@ -881,6 +1042,9 @@
               id="senshu-athlete"
             >
                 <keep_apart_from id="aite-companion" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/CZDGufAlmfE?si=ijMUQSu9MyqQ-jwQ&t=577
+                -->
                 <phrase
                   ph="サッカー【選：せん】【手：しゅ】"
                   rom="sakkā senshu"
@@ -897,42 +1061,6 @@
                   tr_de="Wer ist dein Lieblingsathlet?"
                   lvl="n3"
                   origin="lib0"
-                />
-            </word>
-            <word
-              w="【物：ぶっ】【価：か】"
-              rom="bukka"
-              tr_en="cost of living; prices of commodities"
-              tr_de="Lebenskosten; Preise von Wirtschaftsgütern"
-              lvl="n3"
-              category="finances"
-              id="bukka-costofliving"
-            >
-                <phrase
-                  ph="【物：ぶっ】【価：か】の【安：やす】い【国：くに】"
-                  rom="bukka no yasui kuni"
-                  tr_en="a country with cheap cost of living"
-                  tr_de="ein Land mit tiefen Lebenskosten"
-                  lvl="n3"
-                  origin="self"
-                />
-                <sentence
-                  s="ロンドンの【物：ぶっ】【価：か】は【東：とう】【京：きょう】ほど【高：たか】くない。"
-                  rom="Rondon no bukka wa Tōkyō hodo takakunai."
-                  tr_en="London prices are not as high as Tokyo (prices)."
-                  tr_de="Die Lebenskosten in London sind nicht so hoch wie in Tokyo."
-                  lvl="n3"
-                  origin="Oxford p.106"
-                  rem="jisho has nx for Rondon, Tōkyō"
-                />
-                <sentence
-                  s="【日：に】【本：ほん】は【物：ぶっ】【価：か】の【高：たか】い【国：くに】だと【思：おも】います。"
-                  rom="Nihon wa bukka no takai kuni da to omoimasu."
-                  tr_en="I think Japan is a country with high prices."
-                  tr_de="Ich denke, Japan ist ein Land mit hohen Lebenskosten."
-                  lvl="n3"
-                  origin="self"
-                  rem="verified with ChatGPT"
                 />
             </word>
             <word
@@ -1001,42 +1129,34 @@
                 />
             </word>
             <word
-              w="【発：はっ】【見：けん】"
-              rom="hakken"
-              tr_en="discovery; detection; finding"
-              tr_de="Entdeckung; finden"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
+              w="【遊：ゆう】【園：えん】【地：ち】"
+              rom="yūenchi"
+              tr_en="amusement park"
+              tr_de="Vergnügungspark"
               lvl="n3"
-              category="science, technical"
-              id="hakken-discovery"
+              category="holidays"
+              id="yūenchi-amusementpark"
+              rem="jisho has n2"
             >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/2v8AWbCtZbA?si=oq82cb-o1igb4Cy2&t=413
+                -->
                 <phrase
-                  ph="【重：じゅう】【大：だい】な【発：はっ】【見：けん】"
-                  rom="jūdai na hakken"
-                  tr_en="a significant discovery"
-                  tr_de="eine bedeutende Entdeckung"
+                  ph="【友：とも】【達：だち】と【遊：ゆう】【園：えん】【地：ち】で【遊：あそ】ぶ"
+                  rom="tomodachi to yūenchi de asobu"
+                  tr_en="to hang out in the amusement park with friends"
+                  tr_de="mit Freunden im Vergnügungspark rumhängen"
                   lvl="n3"
-                  origin="lib0"
-                />
-                <phrase
-                  ph="【驚：おどろ】くべき【発：はっ】【見：けん】"
-                  rom="odoroku-beki hakken"
-                  tr_en="an astonishing discovery"
-                  tr_de="eine erstaunliche Entdeckung"
-                  lvl="n3"
-                  origin="lib0"
-                  rem="verified with ChatGPT; not sure if 〜べき is actually N3, though"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/2v8AWbCtZbA?si=ZLk8tcaVHaFPMc9M&amp;t=413"
                 />
                 <sentence
-                  s="【学：がく】【生：せい】には【自：じ】【分：ぶん】で【発：はっ】【見：けん】させるようにした【方：ほう】がいい。"
-                  rom="Gakusei ni wa jibun de hakken saseru yō ni shita hō ga ii."
-                  tr_en="You had better leave the students to find out for themselves."
-                  tr_de="Es ist besser, wenn man die Schüler es selber herausfinden lässt."
-                  explanation_en="「させる」is the causative form of「する」"
-                  explanation_de="「させる」ist die kausative Form von「する」"
-                  lvl="n3"
+                  s="その【遊：ゆう】【園：えん】【地：ち】を【建：けん】【築：ちく】するのに【10：じゅう】【年：ねん】かかった。"
+                  rom="Sono yūenchi o kenchiku suru no ni jū-nen kakatta."
+                  tr_en="It took ten years to build that amusement park."
+                  tr_de="Der Bau dieses Vergnügungsparks dauerte zehn Jahre."
                   origin="lib0"
+                  lvl="n3"
                 />
             </word>
             <word
@@ -1425,45 +1545,6 @@
                 />
             </word>
             <word
-              w="【両：りょう】【替：がえ】"
-              rom="ryōgae"
-              tr_en="money exchange; change money"
-              tr_de="Geldwechsel; Geld wechseln"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
-              lvl="n3"
-              category="trade, finances"
-              id="ryōgae-exchange"
-              appearsIn="GENKI2 p.91"
-            >
-                <phrase
-                  ph="【両：りょう】【替：がえ】【所：じょ】"
-                  rom="ryōgaejo"
-                  tr_en="currency exchange counter"
-                  tr_de="Wechselbüro; Geldwechsel-Schalter"
-                  lvl="n3"
-                  origin="lib0"
-                  rem="verified with ChatGPT"
-                />
-                <sentence
-                  s="アメリカドルを【日：に】【本：ほん】【円：えん】に【両：りょう】【替：がえ】できますか。"
-                  rom="Amerika-doru o Nihon-en ni ryōgae dekimasu ka?"
-                  tr_en="Can you change US dollars to Japanese yen?"
-                  tr_de="Können Sie US-Dollar in japanische Yen wechseln?"
-                  lvl="n3"
-                  origin="GENKI2 p.91"
-                />
-                <sentence
-                  s="【銀：ぎん】【行：こう】に【行：い】って、【両：りょう】【替：がえ】します。"
-                  rom="Ginkō ni itte, ryōgae shimasu."
-                  tr_en="I'll go to the bank and exchange the money."
-                  tr_de="Ich werde auf die Bank gehen und das Geld wechseln."
-                  lvl="n3"
-                  origin="self"
-                  rem="verified with ChatGPT"
-                />
-            </word>
-            <word
               w="【予：よ】【報：ほう】"
               rom="yohō"
               tr_en="forecast; prediction"
@@ -1508,59 +1589,6 @@
                   tr_de="Die Wetterprognose für heute ist sonnig."
                   lvl="n3"
                   origin="jpod101 audio"
-                />
-            </word>
-            <word
-              w="【使：し】【用：よう】"
-              rom="shiyō"
-              tr_en="use; utilisation; application"
-              tr_de="Gebrauch; Verwendung; Anwendung"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
-              lvl="n3"
-              category="technical"
-              id="shiyō-use"
-            >
-                <keep_apart_from id="tekiyō-apply" />
-                <keep_apart_from id="yō-use" />
-                <keep_apart_from id="riyō-use" />
-                <!--
-                    使用・しよう: to use something
-                    利用・りよう: to make use of something for one's benefit or purpose
-                -->
-                <phrase
-                  ph="【使：し】【用：よう】【中：ちゅう】"
-                  rom="shiyō-chū"
-                  tr_en="currently in use; occupied"
-                  tr_de="wird momentan verwendet; besetzt"
-                  lvl="n3"
-                  origin="lib0"
-                  rem="verified with ChatGPT"
-                />
-                <phrase
-                  ph="【使：し】【用：よう】【方：ほう】【法：ほう】"
-                  rom="shiyō-hōhō"
-                  tr_en="way of using; instructions for use"
-                  tr_de="wie man es verwendet; Gebrauchsanweisung"
-                  lvl="n3"
-                  origin="lib0"
-                  rem="verified with ChatGPT"
-                />
-                <sentence
-                  s="この【会：かい】【議：ぎ】【室：しつ】は【使：し】【用：よう】【中：ちゅう】です。"
-                  rom="Kono kaigi-shitsu wa shiyō-chū desu."
-                  tr_en="This meeting room is currently occupied."
-                  tr_de="Dieser Sitzungsraum ist momentan besetzt."
-                  lvl="n3"
-                  origin="ChatGPT"
-                />
-                <sentence
-                  s="【使：し】【用：よう】【方：ほう】【法：ほう】をお【読：よ】みください。"
-                  rom="Shiyō-hōhō o o-yomi kudasai."
-                  tr_en="Please read the instructions for use."
-                  tr_de="Bitte lesen Sie die Gebrauchsanweisung."
-                  lvl="n3"
-                  origin="ChatGPT"
                 />
             </word>
             <word

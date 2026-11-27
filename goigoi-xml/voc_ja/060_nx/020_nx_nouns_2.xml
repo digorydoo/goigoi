@@ -406,6 +406,30 @@
                 />
             </word>
             <word
+              w="【人：にん】【数：ずう】"
+              rom="ninzū"
+              tr_en="the number of people; many people"
+              tr_de="die Anzahl Leute; viele Leute"
+              lvl="-"
+              id="ninzū-numpeople"
+            >
+                <!-- appears in Nihongo no Mori N3 https://youtu.be/4TmSn3yoWCM?si=mq5FrufqBgLMDw_s&t=219 -->
+            </word>
+            <word
+              w="【一：ひと】【人：り】【暮：ぐ】らし"
+              rom="hitori-gurashi"
+              tr_en="living alone"
+              tr_de="alleinstehend; alleine wohnend"
+              lvl="-"
+              id="hitorigurashi-livingalone"
+              appearsIn="GENKI2 p.230"
+              rem="jisho has nx; is now a phrase of kurashi-livelihood"
+            >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/gv6Vp1c_vu8?si=E_XXG7DdqWgw_sDz&t=619
+                -->
+            </word>
+            <word
               w="【海：うみ】【辺：べ】"
               rom="umibe"
               tr_en="beach; seashore"
@@ -446,16 +470,6 @@
               appearsIn="GENKI2 p.283"
             />
             <word
-              w="【若：わか】【者：もの】"
-              rom="wakamono"
-              tr_en="young person; youth"
-              tr_de="junge Person; Jüngling"
-              lvl="-"
-              category="people"
-              id="wakamono-youth"
-              appearsIn="GENKI2 p.289"
-            />
-            <word
               w="【履：り】【歴：れき】【書：しょ】"
               rom="rirekisho"
               tr_en="resumé; curriculum vitæ"
@@ -468,16 +482,6 @@
               appearsIn="GENKI2 p.48"
             />
             <word
-              w="【体：たい】【重：じゅう】"
-              rom="taijū"
-              tr_en="body weight"
-              tr_de="Körpergewicht"
-              lvl="-"
-              category="health"
-              id="taijū-bodyweight"
-              appearsIn="GENKI2 p.328"
-            />
-            <word
               w="【二：ふつ】【日：か】【酔：よ】い"
               rom="futsukayoi"
               tr_en="hangover"
@@ -487,16 +491,6 @@
               id="futsukayoi-hangover"
               appearsIn="GENKI1 p.268"
               rem="jisho has nx"
-            />
-            <word
-              w="【一：ひと】【人：り】【暮：ぐ】らし"
-              rom="hitori-gurashi"
-              tr_en="living alone"
-              tr_de="alleinstehend; alleine wohnend"
-              lvl="-"
-              id="hitorigurashi-livingalone"
-              appearsIn="GENKI2 p.230"
-              rem="jisho has nx; is now a phrase of kurashi-livelihood"
             />
             <word
               w="【歌：か】【舞：ぶ】【伎：き】"
@@ -669,16 +663,6 @@
               id="hoshikusanoyama-haystack"
             />
             <word
-              w="【折：お】り【紙：がみ】"
-              rom="origami"
-              tr_en="the art of paper folding"
-              tr_de="die Kunst des Papierfaltens"
-              lvl="-"
-              category="culture, top-words"
-              id="origami-paperfolding"
-              rem="this is now also a phrase of oru-fold"
-            />
-            <word
               w="【裏：うら】【通：どう】り"
               rom="uradōri"
               tr_en="side street; alleyway"
@@ -726,6 +710,26 @@
               lvl="-"
               category="holidays, light"
               id="nikkōyoku-sunbathing"
+            />
+            <word
+              w="【漬：つけ】【物：もの】"
+              rom="tsukemono"
+              tr_en="Japanese pickled vegetables"
+              tr_de="japanisches eingelegtes Gemüse"
+              lvl="-"
+              id="tsukemono-pickled"
+              rem="is also a phrase of tsukeru"
+            >
+                <keep_apart_from id="tsukeru-soak" />
+            </word>
+            <word
+              w="【淡：あわ】【雪：ゆき】"
+              rom="awayuki"
+              tr_en="light snowfall"
+              tr_de="leichter Schneefall"
+              lvl="-"
+              category="weather"
+              id="awayuki-lightsnowfall"
             />
         </section>
     </unit>

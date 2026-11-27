@@ -70,6 +70,9 @@
               category="relationships"
               id="gozonji-knowing"
             >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/XdPMnJfUJ_Y?si=oSlZsaT2FbeNm3jK&t=769
+                -->
                 <phrase
                   ph="ご【存：ぞん】じでしたら"
                   rom="go-zonji de shitara"
@@ -182,6 +185,9 @@
               category="culture, top-words"
               id="jinja-shrine"
             >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/4qvXd0Mw20k?si=rdxkk7GDGLotz6L3&t=442
+                -->
                 <phrase
                   ph="【神：じん】【社：じゃ】の【祭：まつ】り"
                   rom="jinja no matsuri"
@@ -210,6 +216,9 @@
               category="culture"
               id="bunka-culture"
             >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/4qvXd0Mw20k?si=K8MLTNzZiZyLYMok&t=488
+                -->
                 <phrase
                   ph="【文：ぶん】【化：か】【活：かつ】【動：どう】"
                   rom="bunka katsudō"
@@ -422,6 +431,9 @@
               appearsIn="GENKI2 p.73"
               rem="jisho has n3"
             >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/CZDGufAlmfE?si=N3t_KN6xuQs7r-jd&t=354
+                -->
                 <phrase
                   ph="【計：けい】【画：かく】を【発：はっ】【表：ぴょう】する"
                   rom="keikaku o happyō suru"
@@ -790,6 +802,9 @@
               category="home, fire"
               id="danbō-heating"
             >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/XdPMnJfUJ_Y?si=o4bhRw1k0OeJZsGI&t=631
+                -->
                 <phrase
                   ph="【暖：だん】【房：ぼう】をつける"
                   rom="danbō o tsukeru"
@@ -938,7 +953,7 @@
             </word>
             <word
               w="【引：ひ】き【出：だ】し"
-              rom="hikidashi"
+              rom="hiki-dashi"
               tr_en="drawer (of a cupboard); withdrawal (of money)"
               tr_de="Schublade; Zurückziehen; Abheben (von Geld)"
               lvl="n4"
@@ -946,9 +961,12 @@
               id="hikidashi-drawer"
             >
                 <see id="hikidasu-withdraw" type="verb" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/4qvXd0Mw20k?si=3HZk0s2n6Z4HV8-B&t=161
+                -->
                 <phrase
                   ph="【机：つくえ】の【引：ひ】き【出：だ】し"
-                  rom="tsukue no hikidashi"
+                  rom="tsukue no hiki-dashi"
                   tr_en="a desk drawer"
                   tr_de="Schublade des Schreibtischs"
                   lvl="n4"
@@ -957,7 +975,7 @@
                 />
                 <sentence
                   s="その【引：ひ】き【出：だ】しには【鉛：えん】【筆：ぴつ】がたくさん【入：はい】っています。"
-                  rom="Sono hikidashi ni wa enpitsu ga takusan haitte imasu."
+                  rom="Sono hiki-dashi ni wa enpitsu ga takusan haitte imasu."
                   tr_en="There are a lot of pencil in that drawer."
                   tr_de="In jener Schublade hat es viele Bleistifte."
                   lvl="n4"
@@ -979,6 +997,11 @@
             >
                 <keep_apart_from id="tokubetsu-special" />
                 <keep_apart_from id="tokuni-especially" />
+                <keep_apart_from id="betsubetsu-separate" />
+                <keep_together id="betsubetsu-separate" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/a2aPcydAzv8?si=jVVo8pNKYVro1HeP&t=112
+                -->
                 <phrase
                   ph="【別：べつ】の【問：もん】【題：だい】"
                   rom="betsu no mondai"
@@ -1033,17 +1056,40 @@
                   rom="betsu-betsu ni"
                   tr_en="separately; individually"
                   tr_de="separat; individuell"
-                  lvl="n4"
+                  lvl="n3"
                   rem="jisho has n2 for betsu-betsu, but n4 for betsu"
                 -->
+                <sentence
+                  s="【友：とも】【達：だち】とクラスが【別：べつ】【々：べつ】になってしまった。"
+                  rom="Tomodachi to kurasu ga betsu-betsu ni natte shimatta."
+                  tr_en="My friend and I ended up in separate classes."
+                  tr_de="Mein Freund und ich landeten leider in verschiedenen Klassen."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/a2aPcydAzv8?si=ojVCFoDnuxBd_p3x&amp;t=121"
+                />
                 <sentence
                   s="【彼：かれ】らは【別：べつ】【々：べつ】の【道：みち】を【進：すす】んだ。"
                   rom="Karera wa betsu-betsu no michi o susunda."
                   tr_en="They went separate ways."
                   tr_de="Sie gingen getrennte Wege."
-                  lvl="n4"
+                  lvl="n3"
                   origin="ChatGPT"
-                />
+                >
+                    <ask w="【別：べつ】【々：べつ】" />
+                </sentence>
+            </word>
+            <word
+              w="【別：べつ】【々：べつ】"
+              rom="betsu-betsu"
+              tr_en="separate; respective"
+              lvl="n4"
+              id="betsubetsu-separate"
+              HIDDEN="true"
+              rem="jisho has n2"
+            >
+                <keep_apart_from id="betsu-exception" />
+                <keep_together id="betsu-exception" />
             </word>
             <word
               w="【別：べつ】に"
@@ -1053,15 +1099,6 @@
               id="betsuni-especially"
               HIDDEN="true"
               rem="jisho has n3; is now a phrase of betsu"
-            />
-            <word
-              w="【別：べつ】【々：べつ】"
-              rom="betsu-betsu"
-              tr_en="separate; respective"
-              lvl="n4"
-              id="betsubetsu-separate"
-              HIDDEN="true"
-              rem="jisho has n2; is now a phrase of betsu"
             />
             <word
               w="【注：ちゅう】【射：しゃ】"
@@ -1161,6 +1198,10 @@
                 <keep_apart_from id="hōhō-method" />
                 <keep_apart_from id="kata-way" />
                 <keep_apart_from id="shiki-ceremony" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/N40z9sjwk84?si=nDdMddp0mSC_v4Az&t=495
+                    followed by shikata nai: cannot be helped
+                -->
                 <!--
                     仕方なく: helplessly; as a last resort
                 -->
@@ -1362,6 +1403,9 @@
               category="general, physics"
               id="chikara-force"
             >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/4TmSn3yoWCM?si=wqYxWd2LKSFS2lsJ&t=303
+                -->
                 <phrase
                   ph="【仕：し】【事：ごと】に【力：ちから】を【入：い】れる"
                   rom="shigoto ni chikara o ireru"
@@ -1493,6 +1537,9 @@
               category="general, physics"
               id="kūki-air"
             >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/N40z9sjwk84?si=Wy_jtgY6r9Aqoq7r&t=67
+                -->
                 <see id="taiki-atmosphere" type="closely related" />
                 <keep_apart_from id="taiki-atmosphere" />
                 <keep_apart_from id="ki-mood" />

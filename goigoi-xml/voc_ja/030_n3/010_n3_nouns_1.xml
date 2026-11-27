@@ -21,7 +21,7 @@
       defaultHint_de="Nomen"
       lvl="n3"
       requiresSentences="true"
-      requiresPhrases="true"
+      requiresPhrases="false"
     >
         <section>
             <!-- unsorted -->
@@ -461,6 +461,8 @@
             >
                 <see id="susumeru-recommend" type="verb" />
                 <keep_apart_from id="suisen-recommendation" />
+                <keep_apart_from id="susume-recommend" />
+                <keep_together id="susume-recommend" />
                 <phrase
                   ph="おすすめ【料：りょう】【理：り】"
                   rom="o-susume ryōri"
@@ -480,6 +482,18 @@
                 />
             </word>
             <word
+              w="【勧：すす】め"
+              rom="susume"
+              tr_en="recommendation; advice; suggestion; encouragement"
+              lvl="n3"
+              id="susume-recommend"
+              HIDDEN="true"
+              rem="jisho has n1"
+            >
+                <keep_apart_from id="osusume-recommend" />
+                <keep_together id="osusume-recommend" />
+            </word>
+            <word
               w="【愛：あい】"
               rom="ai"
               tr_en="love; affection"
@@ -494,6 +508,9 @@
                 <keep_apart_from id="aijō-love" />
                 <keep_apart_from id="aisuru-love" />
                 <keep_together id="aisuru-love" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/4qvXd0Mw20k?si=VXJtDtpKvKYzk5b6&t=263
+                -->
                 <phrase
                   ph="【愛：あい】する"
                   rom="ai suru"
@@ -573,10 +590,12 @@
             >
                 <phrase
                   ph="【漫：まん】【画：が】【家：か】"
-                  rom="mangaka"
+                  rom="manga-ka"
                   tr_en="cartoonist"
                   tr_de="Cartoonist; Comic-Zeichner"
                   lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/CZDGufAlmfE?si=3MwzL58xf33_9k06&amp;t=94"
                   rem="jisho has nx"
                 />
                 <phrase
@@ -729,13 +748,16 @@
               lvl="n3"
               id="kage-shadow"
             >
+                <see id="kage-background" type="closely related" />
+                <keep_apart_from id="kage-background" />
+                <keep_apart_from id="hikage-shade" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/N40z9sjwk84?si=-Ll70UIo0rXAAQba&t=112
+                -->
                 <!--
                     影 is the shape of the shadow
                     陰 is the shade, the blocking of the sun
                 -->
-                <see id="kage-background" type="closely related" />
-                <keep_apart_from id="kage-background" />
-                <keep_apart_from id="hikage-shade" />
                 <phrase
                   ph="【自：じ】【分：ぶん】の【影：かげ】"
                   rom="jibun no kage"
@@ -824,6 +846,10 @@
               category="technical"
               id="jidō-automatic"
             >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/4qvXd0Mw20k?si=R05AcQNoFIfpBIql&t=544
+                    followed by jidō-teki na: automatic
+                -->
                 <phrase
                   ph="【自：じ】【動：どう】【車：しゃ】【工：こう】【場：じょう】"
                   rom="jidōsha kōjō"
@@ -1258,49 +1284,6 @@
                   rom="Keisatsu no shirabe ga susunde imasu."
                   tr_en="The police investigation is making progress."
                   tr_de="Die polizeiliche Untersuchung macht Fortschritte."
-                  lvl="n3"
-                  origin="ChatGPT"
-                />
-            </word>
-            <word
-              w="【付：つ】き【合：あ】い"
-              rom="tsukiai"
-              tr_en="association; socialising; fellowship"
-              tr_de="Gesellschaft; Geselligkeit; Gemeinschaft"
-              studyInContext="preferred"
-              lvl="n3"
-              category="relationships"
-              id="tsukiai-socialising"
-              appearsIn="Doraemon 20, p.45"
-            >
-                <see id="tsukiau-gooutwith" type="verb" />
-                <!--
-                   appears in Doraemon 20, p.45 as 長い付き合い: langjährige Beziehung
-                -->
-                <phrase
-                  ph="【近：きん】【所：じょ】【付：づ】き【合：あ】い"
-                  rom="kinjo-dzukiai"
-                  tr_en="interaction with one's neighbours"
-                  tr_de="Interagieren mit den Nachbarn"
-                  lvl="n3"
-                >
-                    <ask w="【付：づ】き【合：あ】い" />
-                </phrase>
-                <sentence
-                  s="【近：きん】【所：じょ】【付：づ】き【合：あ】いがあまりない。"
-                  rom="Kinjo-dzukiai ga amari nai."
-                  tr_en="I don't really interact with my neighbours."
-                  tr_de="Ich habe kaum etwas mit meinen Nachbarn zu tun."
-                  lvl="n3"
-                  origin="ChatGPT"
-                >
-                    <ask w="【付：づ】き【合：あ】い" />
-                </sentence>
-                <sentence
-                  s="【会：かい】【社：しゃ】の【付：つ】き【合：あ】いが【多：おお】くて【疲：つか】れる。"
-                  rom="Kaisha no tsukiai ga ōkute tsukareru."
-                  tr_en="All these business social obligations are wearing me out."
-                  tr_de="Die vielen geschäftlichen Verpflichtungen machen mich müde."
                   lvl="n3"
                   origin="ChatGPT"
                 />
@@ -1919,6 +1902,26 @@
             >
                 <keep_apart_from id="tsutsumi-parcel" />
                 <keep_together id="tsutsumi-parcel" />
+            </word>
+            <word
+              w="【大：おお】【雨：あめ】"
+              rom="ōame"
+              tr_en="heavy rain"
+              tr_de="starker Regen"
+              lvl="n3"
+              category="weather"
+              id="ōame-heavyrain"
+              rem="jisho has nx"
+            >
+                <sentence
+                  s="【今：こん】【夜：や】は【大：おお】【雨：あめ】になるそうだ。"
+                  rom="Konya wa ōame ni naru sō da."
+                  tr_en="They said that there will be heavy rain tonight."
+                  tr_de="Es wurde gesagt, dass heute Abend starker Regen (fallen) wird."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/CZDGufAlmfE?si=uBtV_vgCUOGwzuLE&amp;t=206"
+                />
             </word>
         </section>
     </unit>

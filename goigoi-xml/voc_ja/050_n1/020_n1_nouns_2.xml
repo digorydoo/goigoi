@@ -19,6 +19,36 @@
         <section>
             <!-- unsorted -->
             <word
+              w="【中：ちゅう】【毒：どく】"
+              rom="chūdoku"
+              tr_en="poisoning; addiction"
+              tr_de="Vergiftung; Sucht"
+              hint_en="noun; suru verb"
+              hint_de="Nomen; Suru-Verb"
+              lvl="n1"
+              id="chūdoku-poisoning"
+            >
+                <phrase
+                  ph="【食：しょく】【中：ちゅう】【毒：どく】"
+                  rom="shoku-chūdoku"
+                  tr_en="food poisoning"
+                  tr_de="Lebensmittelvergiftung"
+                  lvl="n1"
+                  origin="lib0"
+                />
+                <sentence
+                  s="【食：しょく】【中：ちゅう】【毒：どく】に【罹：かか】ったことはありますか。"
+                  rom="Shoku-chūdoku ni kakatta koto wa arimasu ka?"
+                  tr_en="Did you ever had food poisoning?"
+                  tr_de="Hatten Sie je eine Lebensmittelvergiftung?"
+                  lvl="n1"
+                  origin="lib0"
+                  rem="verified with ChatGPT;
+                    は works, because this is a general statement; が would work, too;
+                    ChatGPT agrees with jisho that 罹る is usually in kana; let's keep this kanji, since this is n1"
+                />
+            </word>
+            <word
               w="【入：にゅう】【浴：よく】"
               rom="nyūyoku"
               tr_en="taking a bath; bathing"
@@ -80,11 +110,16 @@
               rom="seikai"
               tr_en="correct (answer, solution)"
               tr_de="korrekt (Antwort, Lösung)"
+              hint_en="noun; suru verb"
+              hint_de="Nomen; Suru-Verb"
               lvl="n1"
               category="education"
               id="seikai-correct"
             >
                 <keep_apart_from id="tadashii-right" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/CZDGufAlmfE?si=yXty8Ee7stIEEV-H&t=199
+                -->
             </word>
             <word
               w="【貝：かい】【殻：がら】"
@@ -148,19 +183,6 @@
                 <keep_apart_from id="keiji-detective" />
                 <keep_apart_from id="keikan-constable" />
                 <keep_apart_from id="hori-constable" />
-            </word>
-            <word
-              w="【自：じ】【信：しん】"
-              rom="jishin"
-              tr_en="confidence in oneself"
-              tr_de="Selbstvertrauen; an sich selbst glauben"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
-              lvl="n1"
-              category="mood"
-              id="jishin-confidence"
-            >
-                <keep_apart_from id="jikaku-selfaware" />
             </word>
             <word
               w="【蜂：はち】【蜜：みつ】"

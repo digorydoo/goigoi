@@ -89,6 +89,81 @@
                 />
             </word>
             <word
+              w="【応：おう】【募：ぼ】"
+              rom="ōbo"
+              tr_en="application; subscription; entry (competition, raffle, etc.); enlistment"
+              hint_en="noun; suru verb"
+              lvl="n1"
+              id="ōbo-entry"
+            >
+                <!--
+                    appears in Nihongo no Mori N3 as 'ōbo-yōshi': application form
+                    https://youtu.be/a2aPcydAzv8?si=car4aGgyhkoVgLGL&t=180
+                    again as 'apply': https://youtu.be/XdPMnJfUJ_Y?si=e4_3v-mlPRK2PdoB&t=156
+                -->
+            </word>
+            <word
+              w="【身：み】【近：ぢか】"
+              rom="midzika"
+              tr_en="near oneself; close to one; familiar"
+              hint_en="na-adjective; noun"
+              lvl="n1"
+            >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/4TmSn3yoWCM?si=Ae2D_wx6VrORCDF-&t=475
+                -->
+            </word>
+            <word
+              w="【予：よ】【想：そう】"
+              rom="yosō"
+              tr_en="expectation; anticipation; prediction; forecast; conjecture"
+              hint_en="noun; suru verb"
+              lvl="n1"
+              id="yosō-prediction"
+            >
+                <keep_apart_from id="yohō-forecast" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/XdPMnJfUJ_Y?si=uLkdQa1zll32ojqK&t=140
+                -->
+            </word>
+            <word
+              w="【進：しん】【行：こう】"
+              rom="shinkō"
+              tr_en="moving forward (e.g. vehicle); onward movement / advance (work, procedure, etc.); advancement; progress / progress (of a disease); disease progression / progression (harmonic, melodic)"
+              hint_en="noun; suru verb"
+              lvl="n1"
+              category="motion"
+              id="shinkō-onward"
+              HIDDEN="true"
+            >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/CZDGufAlmfE?si=74ChzvaCL1-59hMD&t=309
+                -->
+                <keep_apart_from id="shinpo-progress" />
+            </word>
+            <word
+              w="【回：かい】【収：しゅう】"
+              rom="kaishū"
+              tr_en="collection; recovery; withdrawal; retrieval"
+              hint_en="noun; suru verb"
+              lvl="n1"
+            >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/XdPMnJfUJ_Y?si=PsVJHqvygo14BsHM&t=173
+                -->
+            </word>
+            <word
+              w="【連：れん】【休：きゅう】"
+              rom="renkyū"
+              tr_en="consecutive holidays"
+              hint_en="noun"
+              lvl="n1"
+            >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/XdPMnJfUJ_Y?si=RyitxgZ9eaSdcFq1&t=512
+                -->
+            </word>
+            <word
               w="【浜：はま】【辺：べ】"
               rom="hamabe"
               tr_en="beach; foreshore"
@@ -1421,16 +1496,6 @@
               lvl="n1"
               id="chichi-milk"
             />
-            <word
-              w="【予：よ】【想：そう】"
-              rom="yosō"
-              tr_en="expectation; anticipation; prediction; forecast; conjecture"
-              hint_en="noun; suru verb"
-              lvl="n1"
-              id="yosō-prediction"
-            >
-                <keep_apart_from id="yohō-forecast" />
-            </word>
             <word
               w="【争：あらそ】い"
               rom="arasoi"
@@ -2830,7 +2895,13 @@
               lvl="n1"
               category="technical, maths"
               id="genshō-decline"
-            />
+            >
+                <keep_apart_from id="herasu-decrease" />
+                <keep_apart_from id="heru-decrease" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/2v8AWbCtZbA?si=8GRf_KMe4luCgfmv&t=97
+                -->
+            </word>
             <word
               w="【滴：しずく】"
               rom="shizuku"
@@ -3502,16 +3573,6 @@
               tr_en="distance; range; interval / difference (e.g. in opinion); gap; distance"
               hint_en="noun"
               lvl="n1"
-            />
-            <word
-              w="【進：しん】【行：こう】"
-              rom="shinkō"
-              tr_en="moving forward (e.g. vehicle); onward movement / advance (work, procedure, etc.); advancement; progress / progress (of a disease); disease progression / progression (harmonic, melodic)"
-              hint_en="noun; suru verb"
-              lvl="n1"
-              category="motion"
-              id="shinkō-onward"
-              HIDDEN="true"
             />
             <word
               w="【適：てき】【応：おう】"
@@ -4482,6 +4543,7 @@
               tr_en="favorable reception; good reputation; popularity"
               hint_en="noun; na-adjective (keiyodoshi); noun which may take the genitive case particle 'no'"
               lvl="n1"
+              id="kōhyō-popularity"
             >
                 <!-- 好評を得る: to earn a good reputation (lib0) -->
             </word>
@@ -4670,14 +4732,6 @@
               hint_en="noun; suru verb; transitive verb"
               lvl="n1"
               id="shikō-aim"
-            />
-            <word
-              w="【応：おう】【募：ぼ】"
-              rom="ōbo"
-              tr_en="application; subscription; entry (competition, raffle, etc.); enlistment"
-              hint_en="noun; suru verb; transitive verb; intransitive verb"
-              lvl="n1"
-              id="ōbo-entry"
             />
             <word
               w="【応：おう】【急：きゅう】"
@@ -4991,13 +5045,6 @@
               w="【持：じ】【続：ぞく】"
               rom="jizoku"
               tr_en="continuation; persisting; lasting; sustaining; enduring"
-              hint_en="noun; suru verb"
-              lvl="n1"
-            />
-            <word
-              w="【回：かい】【収：しゅう】"
-              rom="kaishū"
-              tr_en="collection; recovery; withdrawal; retrieval"
               hint_en="noun; suru verb"
               lvl="n1"
             />
@@ -6302,6 +6349,7 @@
               id="reizō-fridge"
             >
                 <keep_apart_from id="reizōko-fridge" />
+                <keep_apart_from id="reitō-freezing" />
             </word>
             <word
               w="【到：とう】【底：てい】"
@@ -6505,6 +6553,302 @@
               tr_en="skill; ability; dexterity; performance; workmanship; craftsmanship"
               hint_en="noun"
               lvl="n1"
+            />
+            <word
+              w="【朽：く】ちる"
+              rom="kuchiru"
+              tr_en="to rot; to decay; to die in obscurity; to be forgotten with time"
+              hint_en="v.i."
+              lvl="n1"
+            />
+            <word
+              w="【拘：こう】【束：そく】"
+              rom="kōsoku"
+              tr_en="restriction; restraint; binding; constraint"
+              hint_en="noun; suru verb; v.t."
+              lvl="n1"
+              id="kōsoku-restriction"
+            />
+            <word
+              w="【添：そ】える"
+              rom="soeru"
+              tr_en="to garnish; to accompany (as a card does a gift); to add to as support; to prop up; to accompany (as an aid, guide, translator, etc.); to mimic; to imitate; to draw something near to oneself; to approa>"
+              hint_en="v.t."
+              lvl="n1"
+            />
+            <word
+              w="【分：ぶん】【散：さん】"
+              rom="bunsan"
+              tr_en="dispersion; breakup; scattering; decentralization; decentralisation; distribution; variance"
+              hint_en="noun; suru verb; v.t. &amp; i."
+              lvl="n1"
+            />
+            <word
+              w="【慣：かん】【行：こう】"
+              rom="kankō"
+              tr_en="customary practice; habit; traditional event"
+              hint_en="noun"
+              lvl="n1"
+              id="kankō-custom"
+            />
+            <word
+              w="【模：も】【索：さく】"
+              rom="mosaku"
+              tr_en="groping (for); fumbling around (for); searching (for an answer, solution, etc.); trying to find"
+              hint_en="noun; suru verb; v.t."
+              lvl="n1"
+            />
+            <word
+              w="【考：こう】【古：こ】【学：がく】"
+              rom="kōkogaku"
+              tr_en="archaeology; archeology"
+              hint_en="noun"
+              lvl="n1"
+            />
+            <word
+              w="【垂：た】れる"
+              rom="tareru"
+              tr_en="to hang; to droop; to dangle; to sag; to lower; to pull down; to give (e.g. lesson, instruction, scolding) (to someone of lower status); to confer; to grant; to bestow; to drip; to ooze; >"
+              hint_en="v.t. &amp; i."
+              lvl="n1"
+            />
+            <word
+              w="【痛：つう】【切：せつ】"
+              rom="tsūsetsu"
+              tr_en="keen; acute; heartfelt"
+              hint_en="na-adjective; noun"
+              lvl="n1"
+            />
+            <word
+              w="【控：ひか】え【室：しつ】"
+              rom="hikaeshitsu"
+              tr_en="waiting room; anteroom; antechamber"
+              hint_en="noun"
+              lvl="n1"
+            />
+            <word
+              w="【義：ぎ】【理：り】"
+              rom="giri"
+              tr_en="duty; sense of duty; honor; honour; decency; courtesy; debt of gratitude; social obligation; in-law; relation by marriage"
+              hint_en="noun"
+              lvl="n1"
+            />
+            <word
+              w="【増：ま】し"
+              rom="mashi"
+              tr_en="better; preferable; less objectionable"
+              hint_en="na-adjective"
+              usuallyInKana="true"
+              lvl="n1"
+            />
+            <word
+              w="【飼：し】【育：いく】"
+              rom="shiiku"
+              tr_en="breeding; raising; rearing; keeping"
+              hint_en="noun; suru verb"
+              lvl="n1"
+            />
+            <word
+              w="【大：おお】【方：かた】"
+              rom="ōkata"
+              tr_en="large part; greater part; majority; people in general; general public; public at large; mostly; for the most part; almost; nearly; probably; maybe; perhaps"
+              hint_en="noun; adverb"
+              lvl="n1"
+            />
+            <word
+              w="【呆：あっ】【気：け】ない"
+              rom="akkenai"
+              tr_en="unsatisfying; disappointing; abrupt; not enough; too quick; too short; over too soon"
+              hint_en="i-adjective"
+              usuallyInKana="true"
+              lvl="n1"
+            />
+            <word
+              w="【異：い】【動：どう】"
+              rom="idō"
+              tr_en="(personnel) change; transfer; relocation; reassignment; reshuffle"
+              hint_en="noun; suru verb; v.t. &amp; i."
+              lvl="n1"
+              id="idō-transfer"
+            />
+            <word
+              w="【憧：あこが】れ"
+              rom="akogare"
+              tr_en="yearning; longing; aspiration; adoration; admiration"
+              hint_en="noun"
+              lvl="n1"
+            />
+            <word
+              w="【一：いっ】【帯：たい】"
+              rom="ittai"
+              tr_en="whole area; whole region; stretch (of land); tract; belt; zone"
+              hint_en="noun"
+              lvl="n1"
+              id="ittai-wholearea"
+            />
+            <word
+              w="【汚：けが】れ"
+              rom="kegare"
+              tr_en="uncleanness; impurity; defilement; disgrace; shame; stain; blot; corruption; depravity; uncleanliness from contact with death, pregnancy, menstruation, etc.; Kegare"
+              hint_en="noun"
+              lvl="n1"
+            />
+            <word
+              w="【繁：はん】【栄：えい】"
+              rom="han'ei"
+              tr_en="prosperity; thriving; flourishing"
+              hint_en="noun; suru verb"
+              lvl="n1"
+              id="hanei-thriving"
+            />
+            <word
+              w="【尽：つ】きる"
+              rom="tsukiru"
+              tr_en="to be used up; to be run out; to be exhausted; to be consumed; to come to an end"
+              hint_en="v.i."
+              lvl="n1"
+            />
+            <word
+              w="【布：ふ】【巾：きん】"
+              rom="fukin"
+              tr_en="dish towel; tea towel; dishcloth"
+              hint_en="noun"
+              lvl="n1"
+              id="fukin-towel"
+            />
+            <word
+              w="【領：りょう】【土：ど】"
+              rom="ryōdo"
+              tr_en="territory; domain; dominion; possession"
+              hint_en="noun"
+              lvl="n1"
+            />
+            <word
+              w="【嗜：し】【好：こう】"
+              rom="shikō"
+              tr_en="taste; liking; preference"
+              hint_en="noun; suru verb; v.t."
+              lvl="n1"
+              id="shikō-taste"
+            />
+            <word
+              w="【没：ぼつ】【落：らく】"
+              rom="botsuraku"
+              tr_en="ruin; fall; collapse; downfall; bankruptcy"
+              hint_en="noun; suru verb; v.i."
+              lvl="n1"
+            />
+            <word
+              w="【日：ひ】【頃：ごろ】"
+              rom="higoro"
+              tr_en="usually; habitually; always; for a long time"
+              hint_en="adverb; noun"
+              lvl="n1"
+            />
+            <word
+              w="ずれる"
+              rom="zureru"
+              tr_en="to slide; to slip off; to get dislocated; to be out of alignment"
+              hint_en="v.i."
+              lvl="n1"
+            />
+            <word
+              w="【入：にゅう】【賞：しょう】"
+              rom="nyūshō"
+              tr_en="winning a prize; placing (high; in a contest)"
+              hint_en="noun; suru verb; v.i."
+              lvl="n1"
+            />
+            <word
+              w="【大：たい】【概：がい】"
+              rom="taigai"
+              tr_en="generally; mainly; usually; normally; mostly; for the most part; nearly all; almost all; most; gist; summary; outline; main idea; staying within bounds; not overdoing (something); not getting carried away; >"
+              hint_en="adverb; noun"
+              lvl="n1"
+            />
+            <word
+              w="【遮：さえぎ】る"
+              rom="saegiru"
+              tr_en="to interrupt; to obstruct (a view, someone's way, etc.); to block (light, wind, etc.); to intercept; to cut off"
+              hint_en="v.t."
+              lvl="n1"
+            />
+            <word
+              w="【嵩：かさ】む"
+              rom="kasamu"
+              tr_en="to mount up; to pile up; to accumulate; to increase"
+              hint_en="v.i."
+              usuallyInKana="true"
+              lvl="n1"
+            />
+            <word
+              w="【事：こと】【柄：がら】"
+              rom="kotogara"
+              tr_en="matter; thing; affair; circumstance"
+              hint_en="noun"
+              lvl="n1"
+            />
+            <word
+              w="【職：しょく】【務：む】"
+              rom="shokumu"
+              tr_en="professional duties"
+              hint_en="noun"
+              lvl="n1"
+            />
+            <word
+              w="【施：し】【設：せつ】"
+              rom="shisetsu"
+              tr_en="facility; facilities; institution; establishment; home (for the elderly, orphans, etc.)"
+              hint_en="noun; suru verb; v.t."
+              lvl="n1"
+            >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/2v8AWbCtZbA?si=rfRL7vNhPbgHMXG9&t=152
+                -->
+            </word>
+            <word
+              w="【繁：はん】【殖：しょく】"
+              rom="hanshoku"
+              tr_en="breeding; propagation; reproduction; multiplication; increase"
+              hint_en="noun; suru verb; v.i."
+              lvl="n1"
+            />
+            <word
+              w="【大：おお】【空：ぞら】"
+              rom="ōzora"
+              tr_en="wide open sky; the blue; heavens; firmament"
+              hint_en="noun"
+              lvl="n1"
+            />
+            <word
+              w="【籠：こ】もる"
+              rom="komoru"
+              tr_en="to shut oneself in (e.g. one's room); to be confined in; to seclude oneself; to hide away; to stay inside (one's shell); to fill with (emotion, enthusiasm, power, etc.); to im>"
+              hint_en="v.i."
+              usuallyInKana="true"
+              lvl="n1"
+            />
+            <word
+              w="【着：ちゃっ】【工：こう】"
+              rom="chakkō"
+              tr_en="starting (construction) work"
+              hint_en="noun; suru verb; v.i."
+              lvl="n1"
+            />
+            <word
+              w="【称：しょう】する"
+              rom="shō suru"
+              tr_en="to call; to name; to call oneself ...; to go by the name of ...; to purport (to be); to profess; to claim; to pretend; to feign; to praise; to applaud"
+              hint_en="suru verb"
+              lvl="n1"
+            />
+            <word
+              w="【有：ゆう】【機：き】"
+              rom="yūki"
+              tr_en="organic"
+              hint_en="noun"
+              lvl="n1"
+              id="yūki-organic"
             />
         </section>
     </unit>

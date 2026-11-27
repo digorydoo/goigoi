@@ -17,6 +17,21 @@
         <section>
             <!-- unsorted -->
             <word
+              w="【空：から】【手：て】"
+              rom="karate"
+              tr_en="Japanese martial art"
+              tr_de="japanische Kampfkunst"
+              hint_en="lit. 'empty hand'"
+              hint_de="wörtl. 'leere Hand'"
+              lvl="-"
+              category="sports, hands"
+              id="karate-martialart"
+              rem="must not be together with jūdō and jūjutsu"
+            >
+                <keep_apart_from id="jūdō-martialart" />
+                <keep_apart_from id="jūjutsu-martialart" />
+            </word>
+            <word
               w="【針：ハリ】【鼠：ネズミ】"
               rom="harinezumi"
               tr_en="hedgehog"
@@ -167,15 +182,6 @@
               lvl="-"
               category="weather"
               id="amefuri-rainfall"
-            />
-            <word
-              w="【大：おお】【雨：あめ】"
-              rom="ōame"
-              tr_en="heavy rain"
-              tr_de="starker Regen"
-              lvl="-"
-              category="weather"
-              id="ōame-heavyrain"
             />
             <word
               w="【霧：きり】【雨：さめ】"

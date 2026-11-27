@@ -19,6 +19,146 @@
         <section>
             <!-- unsorted -->
             <word
+              w="【鍋：なべ】"
+              rom="nabe"
+              tr_en="hot pot; stew"
+              tr_de="japanischer Eintopf"
+              hint_en="also used for the pot itself"
+              hint_de="kann auch den Topf selber bedeuten"
+              lvl="n3"
+              category="cooking"
+              id="nabe-pot"
+            >
+                <phrase
+                  ph="【小：こ】【鍋：なべ】"
+                  rom="konabe"
+                  tr_en="saucepan; small pot"
+                  tr_de="kleiner Kochtopf"
+                  lvl="n3"
+                  origin="lib0"
+                  rem="jisho has nx"
+                />
+                <sentence
+                  s="【小：こ】【鍋：なべ】はすぐ【熱：あつ】くなる。"
+                  rom="Konabe wa sugu atsuku naru."
+                  tr_en="A small pot is soon hot."
+                  tr_de="Ein kleiner Kochtopf wird schnell heiss."
+                  lvl="n3"
+                  origin="lib0"
+                  rem="jisho has nx for konabe"
+                />
+            </word>
+            <word
+              w="【鋏：はさみ】"
+              rom="hasami"
+              tr_en="scissors"
+              tr_de="Schere"
+              usuallyInKana="true"
+              lvl="n3"
+              category="diy"
+              id="hasami-scissors"
+            >
+                <!-- 鋭利なはさみ sharp scissors (jpod101 audio) nx; but 鋭利 is more technical than kiri-yasui -->
+                <phrase
+                  ph="【切：き】りやすいはさみ"
+                  rom="kiri-yasui hasami"
+                  tr_en="scissors that cut well"
+                  tr_de="eine Schere, die gut schneidet"
+                  lvl="n3"
+                  origin="self"
+                  rem="verified with ChatGPT"
+                />
+                <sentence
+                  s="そのハサミは【切：き】れない。"
+                  rom="Sono hasami wa kirenai."
+                  tr_en="Those scissors aren't sharp (don't cut well)."
+                  tr_de="Diese Schere schneidet nicht gut (ist nicht scharf)."
+                  lvl="n3"
+                  origin="lib0 modified"
+                >
+                    <ask w="ハサミ" />
+                </sentence>
+            </word>
+            <word
+              w="【城：しろ】"
+              rom="shiro"
+              tr_en="castle"
+              tr_de="Schloss; Burg"
+              lvl="n3"
+              category="city, travelling"
+              id="shiro-castle"
+            >
+                <see id="jōka-castletown" type="closely related" />
+                <keep_apart_from id="oshiro-castle" />
+                <keep_together id="oshiro-castle" />
+                <phrase
+                  ph="【古：ふる】いお【城：しろ】"
+                  rom="furui o-shiro"
+                  tr_en="an old castle"
+                  tr_de="eine alte Burg"
+                  lvl="n3"
+                  origin="lib0"
+                />
+                <sentence
+                  s="【城：しろ】は【川：かわ】の【向：む】こうにある。"
+                  rom="Shiro wa kawa no mukō ni aru."
+                  tr_en="The castle is across the river."
+                  tr_de="Das Schloss ist auf der anderen Seite des Flusses."
+                  lvl="n3"
+                  origin="lib0"
+                />
+            </word>
+            <word
+              w="お【城：しろ】"
+              rom="o-shiro"
+              tr_en="castle"
+              lvl="n3"
+              HIDDEN="true"
+              id="oshiro-castle"
+            >
+                <keep_apart_from id="shiro-castle" />
+                <keep_together id="shiro-castle" />
+            </word>
+            <word
+              w="【暗：あん】【記：き】"
+              rom="anki"
+              tr_en="memorisation; learning by heart"
+              tr_de="Auswendiglernen"
+              hint_en="noun; suru verb"
+              hint_de="Nomen; Suru-Verb"
+              lvl="n3"
+              category="education, thinking"
+              id="anki-memorisation"
+            >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/4qvXd0Mw20k?si=w2wLm2kfKutPaZgc&t=37
+                -->
+                <phrase
+                  ph="【単：たん】【語：ご】を【暗：あん】【記：き】する"
+                  rom="tango o anki suru"
+                  tr_en="to memorize words"
+                  tr_de="Vokabeln auswendig lernen"
+                  lvl="n3"
+                  origin="lib0"
+                />
+                <sentence
+                  s="この【文：ぶん】を【暗：あん】【記：き】しましょう。"
+                  rom="Kono bun o anki shimashō."
+                  tr_en="Let's learn this sentence by heart."
+                  tr_de="Lasst uns diesen Satz auswendig lernen."
+                  lvl="n3"
+                  origin="lib0"
+                />
+                <sentence
+                  s="その【会：かい】【話：わ】を【暗：あん】【記：き】しようとした。"
+                  rom="Sono kaiwa o anki shiyō to shita."
+                  tr_en="I tried to memorize that conversation."
+                  tr_de="Ich habe versucht, mir dieses Gespräch (Wort für Wort) zu merken."
+                  lvl="n3"
+                  origin="lib0 modified"
+                />
+            </word>
+            <word
               w="【気：き】"
               rom="ki"
               tr_en="spirit; motivation; feeling"
@@ -197,6 +337,9 @@
                 <keep_apart_from id="kari-loan" />
                 <keep_apart_from id="kashi-loan" />
                 <keep_apart_from id="jugyōryō-tuition" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/XdPMnJfUJ_Y?si=PdmxcF-BKeBbR3u8&t=675
+                -->
                 <phrase
                   ph="【奨：しょう】【学：がく】【金：きん】を【受：う】ける"
                   rom="shōgakukin o ukeru"
@@ -228,6 +371,10 @@
               id="shizen-nature"
               appearsIn="GENKI2 p.288"
             >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/a2aPcydAzv8?si=ltt8LXQcNyzzyMRd&t=661
+                    followed by shizen ni: naturally
+                -->
                 <phrase
                   ph="【自：し】【然：ぜん】の【原：げん】【因：いん】"
                   rom="shizen no gen'in"
@@ -269,6 +416,10 @@
               appearsIn="GENKI2 p.77"
             >
                 <keep_apart_from id="kanshin-admiration" />
+                <keep_apart_from id="kangeki-deepemotion" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/4TmSn3yoWCM?si=UFTPEX9aiMQ002ja&t=179
+                -->
                 <phrase
                   ph="【感：かん】【動：どう】する"
                   rom="kandō suru"
@@ -560,6 +711,10 @@
                     学問・がくもん：scholarship, academic discipline, scholarly learning
                     勉強・べんきょう：study; doing schoolwork; studying for exams
                 -->
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/4qvXd0Mw20k?si=u2-FRaJB5D-e-Kra&t=716
+                    followed by gakushū-sha: learner
+                -->
                 <keep_apart_from id="gakumon-learning" />
                 <keep_apart_from id="benkyō-study" />
                 <keep_apart_from id="kyōiku-education" />
@@ -705,6 +860,9 @@
               id="tōchaku-arrival"
             >
                 <keep_together id="shuppatsu-departure" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/4qvXd0Mw20k?si=Qkuw9AItL3RpchGI&t=356
+                -->
                 <phrase
                   ph="【到：とう】【着：ちゃく】【時：じ】【刻：こく】"
                   rom="tōchaku jikoku"
@@ -959,6 +1117,9 @@
               appearsIn="GENKI2 p.94"
             >
                 <keep_apart_from id="nikushin-bloodrelative" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/a2aPcydAzv8?si=L7VXqsTZE7L08j4Q&t=302
+                -->
                 <phrase
                   ph="【結：けっ】【婚：こん】して【親：しん】【戚：せき】になる"
                   rom="kekkon shite shinseki ni naru"
@@ -1152,7 +1313,8 @@
                   tr_en="everyday life"
                   tr_de="Alltagsleben; das tägliche Leben"
                   lvl="n3"
-                  origin="ChatGPT"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/2v8AWbCtZbA?si=JHpdDNz6Z9tD4KQv&amp;t=64"
                 />
                 <sentence
                   s="【日：にち】【常：じょう】【生：せい】【活：かつ】での【小：ちい】さな【幸：しあわ】せを【大：たい】【切：せつ】にします。"
@@ -1322,6 +1484,10 @@
             >
                 <see id="kesseki-absence" type="antonym" />
                 <keep_apart_from id="sanka-participation" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/4TmSn3yoWCM?si=QHPySnLZ8mHxp4ZM&t=348
+                    followed by shusseki-sha: attendee
+                -->
                 <phrase
                   ph="【会：かい】【議：ぎ】に【出：しゅっ】【席：せき】する"
                   rom="kaigi ni shusseki suru"
@@ -1454,7 +1620,15 @@
                     歓迎会・かんげいかい・nx・welcome party
                     送別会・そうべつかい・nx・farewell party
                     etc.
+
+                    appears in Nihongo no Mori N3 as ongakukai: concert
+                        https://youtu.be/gv6Vp1c_vu8?si=4AQUqeNb1Ow83YVS&t=784
+                    as shokujikai: meal gathering
+                        https://youtu.be/gv6Vp1c_vu8?si=Q2dDWXIF7nSOu4E6&t=793
+                    as tenrankai: exhibition
+                        https://youtu.be/gv6Vp1c_vu8?si=mOTsz1BFEWxodngN&t=802
                 -->
+                <keep_apart_from id="tenrankai-exhibition" />
                 <keep_apart_from id="kaigi-meeting" />
                 <keep_apart_from id="atsumari-meeting" />
                 <keep_apart_from id="kaigō-meeting" />
@@ -1708,6 +1882,9 @@
               rem="jisho has nx"
             >
                 <keep_apart_from id="osoroshii-terrible" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/4TmSn3yoWCM?si=ByC2b4RTVvCX4gXv&t=240
+                -->
                 <phrase
                   ph="【最：さい】【悪：あく】の【事：じ】【態：たい】に【備：そな】える"
                   rom="saiaku no jitai ni sonaeru"
@@ -1858,94 +2035,6 @@
                 />
             </word>
             <word
-              w="【物：ぶつ】【理：り】"
-              rom="butsuri"
-              tr_en="physics; law of nature"
-              tr_de="Physik; Gesetz der Natur"
-              studyInContext="preferred"
-              lvl="n3"
-              category="physics, science"
-              id="butsuri-physics"
-            >
-                <phrase
-                  ph="【物：ぶつ】【理：り】【学：がく】"
-                  rom="butsurigaku"
-                  tr_en="science of physics"
-                  tr_de="Physik (Wissenschaft)"
-                  lvl="n3"
-                  origin="jpod101 audio"
-                  rem="jisho has nx"
-                />
-                <phrase
-                  ph="【物：ぶつ】【理：り】【学：がく】【者：しゃ】"
-                  rom="butsuri gakusha"
-                  tr_en="a physicist"
-                  tr_de="ein Physiker"
-                  lvl="n3"
-                  origin="lib0"
-                />
-                <sentence
-                  s="【物：ぶつ】【理：り】は【私：わたし】の【好：す】きな【科：か】【目：もく】だ。"
-                  rom="Butsuri wa watashi no suki na kamoku da."
-                  tr_en="Physics is my favourite subject."
-                  tr_de="Physik ist mein Lieblingsfach."
-                  lvl="n3"
-                  origin="lib0"
-                />
-                <sentence
-                  s="【私：わたし】は【物：ぶつ】【理：り】に【少：すこ】しも【興：きょう】【味：み】がない。"
-                  rom="Watashi wa butsuri ni sukoshi mo kyōmi ga nai."
-                  tr_en="I'm not in the least interested in physics."
-                  tr_de="Ich bin kein bisschen an Physik interessiert."
-                  lvl="n3"
-                  origin="lib0"
-                />
-            </word>
-            <word
-              w="【本：ほん】【人：にん】"
-              rom="honnin"
-              tr_en="real person; in person"
-              tr_de="echte Person; persönlich"
-              studyInContext="preferred"
-              lvl="n3"
-              category="people"
-              id="honnin-saidperson"
-              appearsIn="Doraemon 14, p.113"
-            >
-                <phrase
-                  ph="【本：ほん】【人：にん】【確：かく】【認：にん】"
-                  rom="honnin kakunin"
-                  tr_en="identity verification (of a person)"
-                  tr_de="Identitätsprüfung (einer Person)"
-                  lvl="n3"
-                  origin="ChatGPT"
-                />
-                <sentence
-                  s="【彼：かれ】【本：ほん】【人：にん】がやってきた。"
-                  rom="Kare honnin ga yatte kita."
-                  tr_en="He came in person."
-                  tr_de="Er selbst kam persönlich."
-                  lvl="n3"
-                  origin="lib0"
-                />
-                <sentence
-                  s="【私：わたし】はその【女：じょ】【優：ゆう】【本：ほん】【人：にん】に【話：はな】しかけた。"
-                  rom="Watashi wa sono joyū honnin ni hanashi-kaketa."
-                  tr_en="I spoke to that actress herself."
-                  tr_de="Ich habe mit dieser Schauspielerin persönlich geredet."
-                  lvl="n3"
-                  origin="lib0"
-                />
-                <sentence
-                  s="【君：きみ】【本：ほん】【人：にん】が【行：い】かなければならないだろう。"
-                  rom="Kimi honnin ga ikanakereba naranai darō."
-                  tr_en="I suppose you'll have to go in person."
-                  tr_de="Du wirst wohl persönlich hingehen müssen, würde ich sagen."
-                  lvl="n3"
-                  origin="lib0"
-                />
-            </word>
-            <word
               w="【油：あぶら】"
               rom="abura"
               tr_en="oil"
@@ -2005,99 +2094,6 @@
             >
                 <keep_apart_from id="abura-oil" />
                 <keep_together id="abura-oil" />
-            </word>
-            <word
-              w="【粉：こな】"
-              rom="kona"
-              tr_en="flour; powder"
-              tr_de="Mehl; Pulver"
-              lvl="n3"
-              category="cooking"
-              id="kona-flour"
-            >
-                <keep_apart_from id="konagona-smallpieces" />
-                <keep_together id="konagona-smallpieces" />
-                <keep_apart_from id="funmatsu-powder" />
-                <phrase
-                  ph="【粉：こな】【雪：ゆき】"
-                  rom="kona-yuki"
-                  tr_en="powder snow"
-                  tr_de="Pulverschnee"
-                  lvl="n3"
-                  rem="jisho has nx"
-                />
-                <phrase
-                  ph="【粉：こな】【々：ごな】"
-                  rom="kona-gona"
-                  tr_en="in very small pieces"
-                  tr_de="in kleinen Stückchen"
-                  lvl="n3"
-                  origin="lib0"
-                  rem="jisho has n1"
-                />
-                <sentence
-                  s="【粉：こな】と【卵：たまご】【２：に】【個：こ】を【混：ま】ぜなさい。"
-                  rom="Kona to tamago ni-ko o mazenasai."
-                  tr_en="Mix the flour and the two eggs together."
-                  tr_de="Mische das Mehl und die zwei Eier zusammen."
-                  lvl="n3"
-                  origin="lib0"
-                  rem="verified with ChatGPT; also possible: 卵を２個、粉と混ぜなさい"
-                />
-                <sentence
-                  s="【瓶：びん】は【粉：こな】【々：ごな】に【割：わ】れた。"
-                  rom="Bin wa kona-gona ni wareta."
-                  tr_en="The bottle broke to pieces."
-                  tr_de="Die Flasche zerbrach in Stücke."
-                  lvl="n3"
-                  origin="lib0"
-                />
-            </word>
-            <word
-              w="【粉：こな】【々：ごな】"
-              rom="kona-gona"
-              tr_en="in very small pieces"
-              lvl="n3"
-              id="konagona-smallpieces"
-              rem="jisho has n1; is now a phrase of kona"
-              HIDDEN="true"
-            >
-                <keep_apart_from id="kona-flour" />
-                <keep_together id="kona-flour" />
-            </word>
-            <word
-              w="【勇：ゆう】【気：き】"
-              rom="yūki"
-              tr_en="courage"
-              tr_de="Mut"
-              lvl="n3"
-              category="mood"
-              id="yūki-courage"
-            >
-                <phrase
-                  ph="【川：かわ】を【泳：およ】いで【渡：わた】る【勇：ゆう】【気：き】"
-                  rom="kawa o oyoide wataru yūki"
-                  tr_en="the courage to swim across the river"
-                  tr_de="der Mut, den Fluss schwimmend zu überqueren"
-                  lvl="n3"
-                  origin="lib0"
-                />
-                <phrase
-                  ph="【電：でん】【話：わ】する【勇：ゆう】【気：き】"
-                  rom="denwa suru yūki"
-                  tr_en="the courage to make a phone call"
-                  tr_de="der Mut per Telefon anzurufen"
-                  lvl="n3"
-                  origin="lib0"
-                />
-                <sentence
-                  s="【君：きみ】は【勇：ゆう】【気：き】があるね。"
-                  rom="Kimi wa yūki ga aru ne."
-                  tr_en="You're very brave, aren't you?"
-                  tr_de="Du bist aber mutig!"
-                  lvl="n3"
-                  origin="lib0"
-                />
             </word>
         </section>
     </unit>

@@ -14,17 +14,6 @@
         <section>
             <!-- unsorted -->
             <word
-              w="【目：もく】【次：じ】"
-              rom="mokuji"
-              tr_en="table of contents; contents"
-              tr_de="Inhaltsverzeichnis; Inhalt"
-              hint_en="noun"
-              hint_de="Nomen"
-              lvl="n2"
-              appearsIn="Dragon Ball 3, p.6"
-              id="mokuji-toc"
-            />
-            <word
               w="【但：ただ】し"
               rom="tadashi"
               tr_en="but; however; provided that"
@@ -35,6 +24,28 @@
               id="tadashi-but"
               appearsIn="Dragon Ball 3, p.113"
             />
+            <word
+              w="お【待：ま】ちどおさま"
+              rom="o-machidō-sama"
+              tr_en="I'm sorry to have kept you waiting"
+              hint_en="expressions (phrases, clauses, etc.)"
+              lvl="n2"
+            >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/a2aPcydAzv8?si=twz7JakCDt5oUbh7&t=413
+                -->
+            </word>
+            <word
+              w="【当：とう】【日：じつ】"
+              rom="tōjitsu"
+              tr_en="day in question; appointed day; that very day; the day (of issue, publication, etc.)"
+              hint_en="adverbial noun; temporal noun"
+              lvl="n2"
+            >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/4TmSn3yoWCM?si=PRDc8FeAXqhk0drb&t=676
+                -->
+            </word>
             <word
               w="【役：やく】【目：め】"
               rom="yakume"
@@ -186,18 +197,6 @@
                 <keep_apart_from id="shūhen-circumference" />
             </word>
             <word
-              w="【売：う】り【切：き】れる"
-              rom="uri-kireru"
-              tr_en="to be sold out"
-              hint_en="v.i."
-              lvl="n2"
-              id="urikireru-soldout"
-              rem="also a phrase of kireru"
-            >
-                <keep_apart_from id="kireru-snap" />
-                <see id="urikire-soldout" type="noun" />
-            </word>
-            <word
               w="【個：こ】【体：たい】"
               rom="kotai"
               tr_en="individual; specimen"
@@ -321,17 +320,6 @@
               id="ontai-temperatezone"
             />
             <word
-              w="【停：てい】【車：しゃ】"
-              rom="teisha"
-              tr_en="stopping (of a train, car, etc.)"
-              tr_de="Anhalten (eines Zuges, Autos, usw.)"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
-              lvl="n2"
-              category="transportation"
-              id="teisha-stopping"
-            />
-            <word
               w="【水：すい】【素：そ】"
               rom="suiso"
               tr_en="hydrogen (H)"
@@ -339,15 +327,6 @@
               lvl="n2"
               category="science"
               id="suiso-hydrogen"
-            />
-            <word
-              w="【刺：さし】【身：み】"
-              rom="sashimi"
-              tr_en="raw sliced fish, shellfish or crustaceans"
-              tr_de="geschnittener roher Fisch, Schaltier oder Krebs"
-              lvl="n2"
-              category="food"
-              id="sashimi-rawfish"
             />
             <word
               w="【名：めい】【詞：し】"
@@ -485,19 +464,16 @@
               hint_en="noun"
               lvl="n2"
               rem="appears somewhere in Doraemon (where?)"
-            />
+            >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/2v8AWbCtZbA?si=mkCFrxRjKVR9vWnD&t=277
+                -->
+            </word>
             <word
               w="【屋：おく】【外：がい】"
               rom="okugai"
               tr_en="outdoors; outside"
               hint_en="noun"
-              lvl="n2"
-            />
-            <word
-              w="【感：かん】【激：げき】"
-              rom="kangeki"
-              tr_en="deep emotion; impression; inspiration"
-              hint_en="noun; suru verb"
               lvl="n2"
             />
             <word
@@ -698,21 +674,6 @@
               tr_en="middle-age; middle age; midlife; one's middle years"
               hint_en="noun; no-adjective"
               lvl="n2"
-            />
-            <word
-              w="【中：ちゅう】【間：かん】"
-              rom="chūkan"
-              tr_en="middle; midway; halfway; centre; center; middle position; moderate position; neutral position; middle-of-the-road position; interim; intermediary; intermediate; midterm"
-              hint_en="noun; no-adjective"
-              lvl="n2"
-            />
-            <word
-              w="【感：かん】【想：そう】"
-              rom="kansō"
-              tr_en="impressions; thoughts; feelings; reactions"
-              hint_en="noun"
-              lvl="n2"
-              id="kansō-impressions"
             />
             <word
               w="【代：だい】【名：めい】【詞：し】"
@@ -999,13 +960,6 @@
               lvl="n2"
             />
             <word
-              w="お【待：ま】ちどおさま"
-              rom="o-machidō-sama"
-              tr_en="I'm sorry to have kept you waiting"
-              hint_en="expressions (phrases, clauses, etc.)"
-              lvl="n2"
-            />
-            <word
               w="その【頃：ころ】"
               rom="sono koro"
               tr_en="at that time; in those days; at that moment; then"
@@ -1050,13 +1004,6 @@
               lvl="n2"
             />
             <word
-              w="【通：つう】【知：ち】"
-              rom="tsūchi"
-              tr_en="notice; notification; report; posting"
-              hint_en="noun; suru verb"
-              lvl="n2"
-            />
-            <word
               w="【通：つう】【用：よう】"
               rom="tsūyō"
               tr_en="popular use; circulation / to pass as; to pass for"
@@ -1067,13 +1014,6 @@
               w="【出：で】【入：い】り【口：ぐち】"
               rom="deiriguchi"
               tr_en="exit and entrance"
-              hint_en="noun"
-              lvl="n2"
-            />
-            <word
-              w="【学：がく】【年：ねん】"
-              rom="gakunen"
-              tr_en="academic year; school year / year in school; grade in school"
               hint_en="noun"
               lvl="n2"
             />
@@ -1089,13 +1029,6 @@
               rom="furigana"
               tr_en="kana over or beside kanji to indicate pronunciation"
               hint_en="noun"
-              lvl="n2"
-            />
-            <word
-              w="【動：どう】【作：さ】"
-              rom="dōsa"
-              tr_en="movement (of the body); action; motion; gesture / bearing; carriage; behaviour; behavior; demeanour; demeanor / operation (of a machine, software, etc.); running; working; functioning"
-              hint_en="noun / noun; suru verb; intransitive verb"
               lvl="n2"
             />
             <word
@@ -1158,14 +1091,6 @@
               lvl="n2"
               category="news"
               id="yūkan-eveningpaper"
-            />
-            <word
-              w="【敬：けい】【語：ご】"
-              rom="keigo"
-              tr_en="honorific; term of respect; polite expression; honorific language"
-              hint_en="noun"
-              lvl="n2"
-              id="keigo-honorific"
             />
             <word
               w="【観：かん】【測：そく】"
@@ -1302,14 +1227,6 @@
               lvl="n2"
             />
             <word
-              w="【申：しん】【請：せい】"
-              rom="shinsei"
-              tr_en="application; request; petition"
-              hint_en="noun; suru verb"
-              lvl="n2"
-              id="shinsei-petition"
-            />
-            <word
               w="【番：ばん】【地：ち】"
               rom="banchi"
               tr_en="house number; address"
@@ -1377,13 +1294,6 @@
               lvl="n2"
             />
             <word
-              w="【当：とう】【日：じつ】"
-              rom="tōjitsu"
-              tr_en="day in question; appointed day; that very day; the day (of issue, publication, etc.)"
-              hint_en="adverbial noun; temporal noun"
-              lvl="n2"
-            />
-            <word
               w="【形：けい】【式：しき】"
               rom="keishiki"
               tr_en="form (as opposed to substance); formality; method; system; style; format; mode; appearance; form (something takes); math expression"
@@ -1423,13 +1333,6 @@
               lvl="n2"
               category="motion"
               id="tenkai-development"
-            />
-            <word
-              w="【工：く】【夫：ふう】"
-              rom="kufū"
-              tr_en="devising (a way); contriving; figuring out; coming up with; working out; inventing; device; design; idea; plan; invention; dedication to spiritual improvement (esp. through Zen meditation); Kung fu (term)"
-              hint_en="noun; suru verb"
-              lvl="n2"
             />
             <word
               w="【床：とこ】の【間：ま】"
@@ -1484,13 +1387,6 @@
               w="【括：かっ】【弧：こ】"
               rom="kakko"
               tr_en="brackets; parentheses"
-              hint_en="noun; suru verb"
-              lvl="n2"
-            />
-            <word
-              w="【指：し】【定：てい】"
-              rom="shitei"
-              tr_en="designation; specification; assignment; appointment; pointing at"
               hint_en="noun; suru verb"
               lvl="n2"
             />
@@ -1662,15 +1558,6 @@
               lvl="n2"
             />
             <word
-              w="【停：てい】【電：でん】"
-              rom="teiden"
-              tr_en="power outage; electricity outage; blackout; failure of electricity supply"
-              hint_en="noun; suru verb"
-              lvl="n2"
-              category="technical"
-              id="teiden-outage"
-            />
-            <word
               w="【催：さい】【促：そく】"
               rom="saisoku"
               tr_en="pressing; urging; demanding; demand"
@@ -1750,13 +1637,6 @@
               lvl="n2"
             />
             <word
-              w="【各：かく】【地：ち】"
-              rom="kakuchi"
-              tr_en="every place; various places"
-              hint_en="noun; no-adjective"
-              lvl="n2"
-            />
-            <word
               w="【図：ず】【鑑：かん】"
               rom="zukan"
               tr_en="pictorial book; picture book; illustrated reference book; identification manual; field guide"
@@ -1822,24 +1702,10 @@
               lvl="n2"
             />
             <word
-              w="【定：てい】【員：いん】"
-              rom="teiin"
-              tr_en="fixed number (of people); prescribed number (of regular personnel, students, etc.); quota; numerical limit; complement; capacity (of a bus, boat, theatre, etc.); seating capacity"
-              hint_en="noun"
-              lvl="n2"
-            />
-            <word
               w="【定：てい】【期：き】【券：けん】"
               rom="teikiken"
               tr_en="commuter pass; season ticket"
               hint_en="noun"
-              lvl="n2"
-            />
-            <word
-              w="【実：じつ】【物：ぶつ】"
-              rom="jitsubutsu"
-              tr_en="real thing; original; actual"
-              hint_en="noun; no-adjective"
               lvl="n2"
             />
             <word
@@ -1881,13 +1747,6 @@
               w="【欧：おう】【米：べい】"
               rom="ōbei"
               tr_en="Europe and America; the West"
-              hint_en="noun"
-              lvl="n2"
-            />
-            <word
-              w="【氏：し】【名：めい】"
-              rom="shimei"
-              tr_en="(full) name; identity"
               hint_en="noun"
               lvl="n2"
             />
@@ -2069,21 +1928,6 @@
               lvl="n2"
             />
             <word
-              w="【持：じ】【参：さん】"
-              rom="jisan"
-              tr_en="bringing; taking; carrying"
-              hint_en="noun; suru verb; transitive verb"
-              lvl="n2"
-              id="jisan-bringing"
-            />
-            <word
-              w="【改：かい】【札：さつ】"
-              rom="kaisatsu"
-              tr_en="examination of tickets / ticket gate; ticket barrier"
-              hint_en="noun; suru verb"
-              lvl="n2"
-            />
-            <word
               w="【改：かい】【正：せい】"
               rom="kaisei"
               tr_en="revision; amendment; alteration"
@@ -2227,7 +2071,11 @@
               tr_en="posture; pose; position; stance; carriage (of the body) / attitude; approach; stance / Human positions"
               hint_en="noun"
               lvl="n2"
-            />
+            >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/2v8AWbCtZbA?si=Brm54beDiwh73Ye6&t=186
+                -->
+            </word>
             <word
               w="【矢：や】【印：じるし】"
               rom="yajirushi"
@@ -2328,13 +2176,6 @@
               lvl="n2"
             />
             <word
-              w="【一：いち】【流：りゅう】"
-              rom="ichiryū"
-              tr_en="first-class; first-rate; top-flight; top-ranking; leading; eminent; top / characteristic (of); peculiar (to); unique (to) / school (e.g. of flower arrangement) / one flag; one banner; one streamer"
-              hint_en="noun which may take the genitive case particle 'no'; noun"
-              lvl="n2"
-            />
-            <word
               w="【牧：ぼく】【畜：ちく】"
               rom="bokuchiku"
               tr_en="livestock farming; cattle breeding"
@@ -2364,13 +2205,6 @@
               id="bunkai-disassembly"
             />
             <word
-              w="【募：ぼ】【集：しゅう】"
-              rom="boshū"
-              tr_en="recruitment; invitation; advertisement; raising funds; subscription; flotation of shares"
-              hint_en="noun; suru verb"
-              lvl="n2"
-            />
-            <word
               w="【応：おう】【対：たい】"
               rom="ōtai"
               tr_en="dealing with (customers, complaints); receiving (callers, visitors); handling"
@@ -2387,14 +2221,6 @@
               lvl="n2"
               category="gastronomy"
               id="okazu-sidedish"
-            />
-            <word
-              w="【延：えん】【長：ちょう】"
-              rom="enchō"
-              tr_en="prolongation; lengthening; (total) length; extension; continuation"
-              hint_en="noun; suru verb"
-              lvl="n2"
-              id="enchō-extension"
             />
             <word
               w="【推：すい】【定：てい】"
@@ -2449,13 +2275,6 @@
               lvl="n2"
             />
             <word
-              w="【出：しゅっ】【勤：きん】"
-              rom="shukkin"
-              tr_en="going to work; leaving for work; attendance (at work); being at work"
-              hint_en="noun; suru verb"
-              lvl="n2"
-            />
-            <word
               w="【売：う】れ【行：ゆ】き"
               rom="ureyuki"
               tr_en="sales; demand"
@@ -2492,14 +2311,6 @@
               id="kōtai-change"
             />
             <word
-              w="【交：こう】【流：りゅう】"
-              rom="kōryū"
-              tr_en="exchange (e.g. cultural); interchange; interaction; mingling; mixing"
-              hint_en="noun; suru verb"
-              lvl="n2"
-              id="kōryū-exchange"
-            />
-            <word
               w="【仕：し】【上：あ】がる"
               rom="shiagaru"
               tr_en="to be finished; to be completed; to be done"
@@ -2514,14 +2325,6 @@
               hint_en="noun; adverb (fukushi)"
               lvl="n2"
               id="igo-after"
-            />
-            <word
-              w="【以：い】【降：こう】"
-              rom="ikō"
-              tr_en="on and after; from ... onward; since"
-              hint_en="noun; adverb (fukushi)"
-              lvl="n2"
-              id="ikō-onward"
             />
             <word
               w="【仮：か】【名：な】【遣：づか】い"
@@ -2742,13 +2545,6 @@
               lvl="n2"
             />
             <word
-              w="【性：せい】【別：べつ】"
-              rom="seibetsu"
-              tr_en="(distinction of) sex; gender"
-              hint_en="noun"
-              lvl="n2"
-            />
-            <word
               w="【見：み】【下：お】ろす"
               rom="mi-orosu"
               tr_en="to overlook; to command a view of; to look down on / to despise; to look down on"
@@ -2767,13 +2563,6 @@
               rom="mi-nareru"
               tr_en="to get used to seeing; to become accustomed to seeing; to be familiar with"
               hint_en="ichidan verb; intransitive verb"
-              lvl="n2"
-            />
-            <word
-              w="【見：み】【本：ほん】"
-              rom="mihon"
-              tr_en="sample; specimen; pattern / model; example"
-              hint_en="noun; noun which may take the genitive case particle 'no'"
               lvl="n2"
             />
             <word
@@ -2911,19 +2700,16 @@
               tr_en="direction; way / point of the compass; cardinal direction; bearing / method; means; approach"
               hint_en="noun"
               lvl="n2"
-            />
+            >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/2v8AWbCtZbA?si=Dh0dDdQTcBrePjjA&t=344
+                -->
+            </word>
             <word
               w="【方：ほう】【面：めん】"
               rom="hōmen"
               tr_en="direction; district; area / field (e.g. of study); sphere; quarter; aspect; angle"
               hint_en="noun; noun, used as a suffix"
-              lvl="n2"
-            />
-            <word
-              w="【文：ぶん】【房：ぼう】【具：ぐ】"
-              rom="bunbōgu"
-              tr_en="stationery"
-              hint_en="noun"
               lvl="n2"
             />
             <word
@@ -3346,13 +3132,6 @@
               id="shōsū-fraction"
             />
             <word
-              w="【日：ひ】【帰：がえ】り"
-              rom="higaeri"
-              tr_en="day trip"
-              hint_en="noun; suru verb; v.i."
-              lvl="n2"
-            />
-            <word
               w="【目：め】【安：やす】"
               rom="meyasu"
               tr_en="criterion; standard; yardstick; reference; aim; rough estimate; approximation"
@@ -3526,20 +3305,6 @@
               lvl="n2"
             />
             <word
-              w="【受：じゅ】【験：けん】"
-              rom="juken"
-              tr_en="taking an examination (esp. for entrance to a school or university)"
-              hint_en="noun; suru verb; v.t."
-              lvl="n2"
-            />
-            <word
-              w="【宣：せん】【伝：でん】"
-              rom="senden"
-              tr_en="publicity; advertisement; advertising; propaganda"
-              hint_en="noun; suru verb; v.t."
-              lvl="n2"
-            />
-            <word
               w="【算：そろ】【盤：ばん】"
               rom="soroban"
               tr_en="abacus; soroban; calculation (esp. of profit and loss); reckoning"
@@ -3552,13 +3317,6 @@
               rom="shibaru"
               tr_en="to tie; to bind; to fasten; to restrict (freedom); to tie down (with rules, regulations, etc.); to fetter"
               hint_en="v.t."
-              lvl="n2"
-            />
-            <word
-              w="【日：にち】【時：じ】"
-              rom="nichi-ji"
-              tr_en="date and time; days and hours"
-              hint_en="noun"
               lvl="n2"
             />
             <word
@@ -3582,17 +3340,6 @@
               hint_en="adverb"
               usuallyInKana="true"
               lvl="n2"
-            />
-            <word
-              w="【集：しゅう】【合：ごう】"
-              rom="shūgō"
-              tr_en="meeting up; gathering; (math.) set"
-              tr_de="Versammlung; (math.) Menge"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
-              lvl="n2"
-              id="shūgō-set"
-              appearsIn="Dragon Ball 3, p.154"
             />
             <word
               w="【突：つ】き【当：あ】たる"
@@ -3874,14 +3621,6 @@
               lvl="n2"
             />
             <word
-              w="【貸：かし】【出：だし】"
-              rom="kashidashi"
-              tr_en="lending; loaning"
-              hint_en="noun; suru verb"
-              lvl="n2"
-              rem="there is also the spelling 貸し出し"
-            />
-            <word
               w="そそっかしい"
               rom="sosokkashii"
               tr_en="careless; thoughtless; hasty; rash"
@@ -3917,13 +3656,6 @@
               lvl="n2"
             />
             <word
-              w="【直：ちょく】【前：ぜん】"
-              rom="chokuzen"
-              tr_en="just before; just prior to; right in front of; just in front of"
-              hint_en="adverb; noun"
-              lvl="n2"
-            />
-            <word
               w="【近：ちか】【寄：よ】る"
               rom="chikayoru"
               tr_en="to approach; to draw near"
@@ -3944,13 +3676,6 @@
               hint_en="noun"
               lvl="n2"
               id="kōgai-pollution"
-            />
-            <word
-              w="【録：ろく】【音：おん】"
-              rom="rokuon"
-              tr_en="(audio) recording"
-              hint_en="noun; suru verb; v.t."
-              lvl="n2"
             />
             <word
               w="【洋：よう】【品：ひん】【店：てん】"
@@ -3979,6 +3704,622 @@
               tr_en="to tear to pieces; to tear to shreds; to tear up; to pick (e.g. fruit); to pluck; to tear off; to do ... heavily; to do ... heartily; to do ... vigorously"
               hint_en="v.t.; suffix"
               usuallyInKana="true"
+              lvl="n2"
+            />
+            <word
+              w="【長：ちょう】【所：しょ】"
+              rom="chōsho"
+              tr_en="strong point; merit; virtue; advantage"
+              hint_en="noun"
+              lvl="n2"
+            />
+            <word
+              w="【焦：こ】げる"
+              rom="kogeru"
+              tr_en="to burn; to scorch; to char; to singe"
+              hint_en="v.i."
+              lvl="n2"
+            />
+            <word
+              w="【生：せい】【年：ねん】【月：がっ】【日：ぴ】"
+              rom="seinen gappi"
+              tr_en="birth date; date of birth"
+              hint_en="noun"
+              lvl="n2"
+            />
+            <word
+              w="【団：だん】【地：ち】"
+              rom="danchi"
+              tr_en="multi-unit apartments; apartment complex"
+              hint_en="noun"
+              lvl="n2"
+            />
+            <word
+              w="【地：ち】【名：めい】"
+              rom="chimei"
+              tr_en="place name; toponym"
+              hint_en="noun"
+              lvl="n2"
+            />
+            <word
+              w="【原：げん】【始：し】"
+              rom="genshi"
+              tr_en="origin; beginning; genesis; primeval; primordial; primitive"
+              hint_en="noun"
+              lvl="n2"
+            />
+            <word
+              w="【ｘ：ばつ】"
+              rom="batsu"
+              tr_en="x (mark); cross; MDMA; ecstasy; molly"
+              hint_en="noun"
+              usuallyInKana="true"
+              lvl="n2"
+            />
+            <word
+              w="【通：つう】ずる"
+              rom="tsūzuru"
+              tr_en="to be open (to traffic); to lead to; to communicate (with); to flow (liquid, current); to pass; to get through to; to be understood; to be comprehended; to be honored; to be good; to be well >"
+              hint_en="v.i.; zuru verb"
+              lvl="n2"
+            />
+            <word
+              w="【長：なが】【引：び】く"
+              rom="nagabiku"
+              tr_en="to be prolonged; to drag on; to take a long time; to persist; to linger"
+              hint_en="v.i."
+              lvl="n2"
+            />
+            <word
+              w="【平：へい】【凡：ぼん】"
+              rom="heibon"
+              tr_en="ordinary; common; commonplace; mediocre; unremarkable; undistinguished; uneventful"
+              hint_en="na-adjective; noun"
+              lvl="n2"
+            />
+            <word
+              w="【要：よう】【領：りょう】"
+              rom="yōryō"
+              tr_en="point; gist; essentials; tenets; outline; knack; trick; the ropes"
+              hint_en="noun"
+              lvl="n2"
+            />
+            <word
+              w="【錆：さ】びる"
+              rom="sabiru"
+              tr_en="to rust; to become rusty"
+              hint_en="v.i."
+              lvl="n2"
+            />
+            <word
+              w="【灯：とう】【台：だい】"
+              rom="tōdai"
+              tr_en="lighthouse; old-fashioned interior light fixture comprising a wooden pole with an oil-filled dish and a wick atop it"
+              hint_en="noun"
+              lvl="n2"
+            />
+            <word
+              w="【消：しょう】【耗：もう】"
+              rom="shōmō"
+              tr_en="exhaustion; consumption; using up; dissipation; waste"
+              hint_en="noun; suru verb; v.t. &amp; i."
+              lvl="n2"
+            />
+            <word
+              w="【公：こう】【表：ひょう】"
+              rom="kōhyō"
+              tr_en="official announcement; proclamation"
+              hint_en="noun; suru verb; v.t."
+              lvl="n2"
+              id="kōhyō-proclamation"
+            />
+            <word
+              w="【述：じゅつ】【語：ご】"
+              rom="jutsugo"
+              tr_en="predicate (grammar)"
+              hint_en="noun"
+              lvl="n2"
+            />
+            <word
+              w="【地：ち】【帯：たい】"
+              rom="chitai"
+              tr_en="zone; area; belt; region"
+              hint_en="noun"
+              lvl="n2"
+            />
+            <word
+              w="【直：ちょく】【通：つう】"
+              rom="chokutsū"
+              tr_en="direct line; direct communication; connecting directly; through service; nonstop service"
+              hint_en="noun; suru verb; v.i."
+              lvl="n2"
+            />
+            <word
+              w="【溶：と】け【込：こ】む"
+              rom="tokekomu"
+              tr_en="to melt into; to dissolve into; to merge into; to blend into (surroundings); to fit in; to adapt to; to integrate"
+              hint_en="v.i."
+              lvl="n2"
+            />
+            <word
+              w="【測：そく】【定：てい】"
+              rom="sokutei"
+              tr_en="measurement"
+              hint_en="noun; suru verb; v.t."
+              lvl="n2"
+            />
+            <word
+              w="【発：はつ】【電：でん】"
+              rom="hatsuden"
+              tr_en="generation of electricity; power generation; sending a telegram (now usu. for congratulations, condolences, etc.); telegraphing; Electricity generation"
+              hint_en="noun; suru verb; v.t. &amp; i."
+              lvl="n2"
+            />
+            <word
+              w="【睨：にら】む"
+              rom="niramu"
+              tr_en="to glare at; to scowl at; to glower at; to stare intensely at; to examine carefully; to estimate; to guess; to suspect; to judge; to keep an eye on someone (e.g. a suspicious or untrustworth>"
+              hint_en="v.t."
+              usuallyInKana="true"
+              lvl="n2"
+            />
+            <word
+              w="【書：しょ】【籍：せき】"
+              rom="shoseki"
+              tr_en="book; publication"
+              hint_en="noun"
+              lvl="n2"
+            />
+            <word
+              w="【踏：ふみ】【切：きり】"
+              rom="fumikiri"
+              tr_en="railway crossing; railroad crossing; train crossing; level crossing; starting line; scratch; determination; stepping over the edge of the ring; Level crossing"
+              hint_en="noun"
+              lvl="n2"
+              rem="alt spelling 踏み切り"
+            />
+            <word
+              w="【和：わ】【服：ふく】"
+              rom="wafuku"
+              tr_en="Japanese clothes"
+              hint_en="noun"
+              lvl="n2"
+            />
+            <word
+              w="【問：もん】【答：どう】"
+              rom="mondō"
+              tr_en="questions and answers; dialogue"
+              hint_en="noun; suru verb; v.t. &amp; i."
+              lvl="n2"
+            />
+            <word
+              w="【冷：れい】【凍：とう】"
+              rom="reitō"
+              tr_en="freezing; cold storage; refrigeration"
+              hint_en="noun; suru verb"
+              lvl="n2"
+              id="reitō-freezing"
+            >
+                <keep_apart_from id="reizōko-fridge" />
+                <keep_apart_from id="reizō-fridge" />
+            </word>
+            <word
+              w="【呼：よ】びかける"
+              rom="yobi-kakeru"
+              tr_en="to call out to; to hail; to address; to appeal (e.g. to the public); to urge; to exhort; to advise"
+              hint_en="v.t."
+              lvl="n2"
+            />
+            <word
+              w="【普：ふ】【及：きゅう】"
+              rom="fukyū"
+              tr_en="diffusion; spread; popularization; promulgation; familiarization"
+              hint_en="noun; suru verb; v.t. &amp; i."
+              lvl="n2"
+            />
+            <word
+              w="【祖：そ】【先：せん】"
+              rom="sosen"
+              tr_en="ancestor"
+              hint_en="noun"
+              lvl="n2"
+            />
+            <word
+              w="【学：がく】【力：りょく】"
+              rom="gakuryoku"
+              tr_en="scholarly ability; scholarship; knowledge; literary ability"
+              hint_en="noun"
+              lvl="n2"
+            />
+            <word
+              w="【日：ひ】【当：あ】たり"
+              rom="hi-atari"
+              tr_en="exposure to the sun; sunny place; per day"
+              hint_en="noun; only applies to 日当たり; only applies to 日当り; only applies to 日当"
+              lvl="n2"
+            />
+            <word
+              w="【退：の】ける"
+              rom="nokeru"
+              tr_en="to put something out of the way; to move (something, someone) aside; to set aside; to keep apart; to remove (someone) from the group; to shun"
+              hint_en="v.t."
+              lvl="n2"
+              id="nokeru-moveaside"
+            />
+            <word
+              w="のける"
+              rom="nokeru"
+              tr_en="to do well despite difficulties; to accomplish despite adversity; to do boldly"
+              hint_en="after the て-form of a verb"
+              lvl="n2"
+              id="nokeru-dowell"
+            />
+            <word
+              w="【銘：めい】【々：めい】"
+              rom="mei-mei"
+              tr_en="each; individual"
+              hint_en="adverb; noun"
+              usuallyInKana="true"
+              lvl="n2"
+            />
+            <word
+              w="【破：は】【片：へん】"
+              rom="hahen"
+              tr_en="fragment; broken piece; splinter; chip; shard"
+              hint_en="noun"
+              lvl="n2"
+            />
+            <word
+              w="【栓：せん】"
+              rom="sen"
+              tr_en="stopper; cork; plug; bung; tap; faucet; stopcock"
+              hint_en="noun"
+              lvl="n2"
+              id="sen-tap"
+            />
+            <word
+              w="【占：うらな】う"
+              rom="uranau"
+              tr_en="to tell someone's fortune; to divine (the future); to predict; to forecast"
+              hint_en="v.t."
+              lvl="n2"
+            />
+            <word
+              w="【払：はら】い【込：こ】む"
+              rom="harai-komu"
+              tr_en="to deposit; to pay in"
+              hint_en="v.t."
+              lvl="n2"
+            />
+            <word
+              w="【痺：しび】れる"
+              rom="shibireru"
+              tr_en="to become numb; to go to sleep (e.g. a limb); to get an electric shock; to tingle (from an electric shock); to be excited; to be titillated; to be mesmerized; to be enthralled"
+              hint_en="v.i."
+              usuallyInKana="true"
+              lvl="n2"
+            />
+            <word
+              w="【先：せん】【頭：とう】"
+              rom="sentō"
+              tr_en="head (of a line, group, etc.); front; lead; forefront; vanguard"
+              hint_en="noun"
+              lvl="n2"
+            />
+            <word
+              w="【県：けん】【庁：ちょう】"
+              rom="kenchō"
+              tr_en="prefectural office"
+              hint_en="noun; place"
+              lvl="n2"
+            />
+            <word
+              w="くっ【付：つ】ける"
+              rom="kuttsukeru"
+              tr_en="to attach; to stick together; to paste; to glue; to place together; to put side by side; to make (someone) get married; to get (someone) hitched"
+              hint_en="v.t."
+              usuallyInKana="true"
+              lvl="n2"
+            />
+            <word
+              w="【有：ゆう】【料：りょう】"
+              rom="yūryō"
+              tr_en="fee-charging; paid; not free; toll road"
+              hint_en="noun"
+              lvl="n2"
+            />
+            <word
+              w="【部：ぶ】【首：しゅ】"
+              rom="bushu"
+              tr_en="radical (of a kanji character)"
+              hint_en="noun"
+              lvl="n2"
+            />
+            <word
+              w="【実：じっ】【習：しゅう】"
+              rom="jisshū"
+              tr_en="practice (in the field); training (esp. practical and hands-on); practical exercise; drill"
+              hint_en="noun; suru verb; v.t."
+              lvl="n2"
+            />
+            <word
+              w="【省：しょう】【略：りゃく】"
+              rom="shōryaku"
+              tr_en="omission; leaving out; abbreviation"
+              hint_en="noun; suru verb"
+              lvl="n2"
+            />
+            <word
+              w="【特：とく】【長：ちょう】"
+              rom="tokuchō"
+              tr_en="strong point; forte; merit; strength"
+              hint_en="noun"
+              lvl="n2"
+              id="tokuchō-merit"
+            />
+            <word
+              w="【尖：とが】る"
+              rom="togaru"
+              tr_en="to taper to a point; to become pointed; to become sharp; to be on edge; to be nervous; to be irritable; to be touchy; to be sharp (of a voice, words, etc.); to be harsh; to be angry; to look displeased>"
+              hint_en="v.i."
+              lvl="n2"
+            />
+            <word
+              w="【活：かつ】【字：じ】"
+              rom="katsuji"
+              tr_en="(piece of) type; movable type; moveable type; printing type; printed word; printed matter; print"
+              hint_en="noun"
+              lvl="n2"
+            />
+            <word
+              w="【地：ち】【質：しつ】"
+              rom="chishitsu"
+              tr_en="geological features"
+              hint_en="noun"
+              lvl="n2"
+            />
+            <word
+              w="【現：げん】に"
+              rom="gen ni"
+              tr_en="actually; really"
+              hint_en="adverb"
+              lvl="n2"
+            />
+            <word
+              w="【釜：かま】"
+              rom="kama"
+              tr_en="iron pot; kettle; cauldron"
+              hint_en="noun"
+              lvl="n2"
+            />
+            <word
+              w="【断：だん】【水：すい】"
+              rom="dansui"
+              tr_en="suspension of water supply; water outage"
+              hint_en="noun; suru verb"
+              lvl="n2"
+            />
+            <word
+              w="【断：だん】【定：てい】"
+              rom="dantei"
+              tr_en="conclusion; decision; judgement; declaration; affirmative"
+              hint_en="noun; suru verb"
+              lvl="n2"
+            />
+            <word
+              w="【残：のこ】らず"
+              rom="nokorazu"
+              tr_en="all; entirely; completely; without exception"
+              hint_en="adverb"
+              lvl="n2"
+            />
+            <word
+              w="ずらり"
+              rom="zurari"
+              tr_en="in a row; in a line"
+              hint_en="adverb"
+              lvl="n2"
+            />
+            <word
+              w="【調：ちょう】【節：せつ】"
+              rom="chōsetsu"
+              tr_en="regulation; adjustment; control"
+              hint_en="noun; suru verb"
+              lvl="n2"
+            />
+            <word
+              w="【直：ちょっ】【径：けい】"
+              rom="chokkei"
+              tr_en="diameter"
+              hint_en="noun"
+              lvl="n2"
+            />
+            <word
+              w="【流行：はや】る"
+              hasCombinedReading="true"
+              rom="hayaru"
+              tr_en="to be popular; to come into fashion; to be prevalent; to spread widely (e.g. disease); to be endemic; to flourish; to thrive"
+              hint_en="v.i."
+              lvl="n2"
+            />
+            <word
+              w="【存：ぞん】ずる"
+              rom="zonzuru"
+              tr_en="to know; to be aware (of); to be acquainted (with); to think; to consider; to believe; to feel"
+              hint_en="v.t.; zuru verb"
+              lvl="n2"
+            />
+            <word
+              w="【実：じっ】【感：かん】"
+              rom="jikkan"
+              tr_en="real feeling; actual feeling; to actually feel; to have a real feeling (that ...); to experience personally"
+              hint_en="noun; suru verb"
+              lvl="n2"
+            />
+            <word
+              w="【攻：せ】め【手：て】"
+              rom="seme-te"
+              tr_en="offense; offence; method of attack"
+              hint_en="noun"
+              lvl="n2"
+            />
+            <word
+              w="【成：せい】【立：りつ】"
+              rom="seiritsu"
+              tr_en="formation; establishment; materialization; coming into existence; conclusion (e.g. of a deal); reaching (e.g. an agreement); approval; completion; closing; enacting; arrangement; being valid (of a the>"
+              hint_en="noun; suru verb"
+              lvl="n2"
+            />
+            <word
+              w="【漢：かん】【和：わ】"
+              rom="kanwa"
+              tr_en="China and Japan; kanji dictionary"
+              hint_en="noun"
+              lvl="n2"
+            />
+            <word
+              w="【直：ちょく】【流：りゅう】"
+              rom="chokuryū"
+              tr_en="direct current; DC"
+              hint_en="noun"
+              lvl="n2"
+            />
+            <word
+              w="【差：さ】し【引：ひ】き"
+              rom="sashi-hiki"
+              tr_en="deduction; subtraction; balance; ebb and flow; rise and fall"
+              hint_en="noun; suru verb; v.t. &amp; i."
+              lvl="n2"
+            />
+            <word
+              w="【照：て】らす"
+              rom="terasu"
+              tr_en="to shine on; to illuminate; to compare (with); to refer to"
+              hint_en="v.t."
+              lvl="n2"
+            />
+            <word
+              w="【工：こう】【芸：げい】"
+              rom="kōgei"
+              tr_en="industrial arts; craft; handicraft"
+              hint_en="noun"
+              lvl="n2"
+            />
+            <word
+              w="【学：がっ】【級：きゅう】"
+              rom="gakkyū"
+              tr_en="(school) class"
+              hint_en="noun"
+              lvl="n2"
+            />
+            <word
+              w="【謎：なぞ】【々：なぞ】"
+              rom="nazo-nazo"
+              tr_en="riddle; puzzle; enigma"
+              hint_en="noun"
+              usuallyInKana="true"
+              lvl="n2"
+            />
+            <word
+              w="【盗：とう】【難：なん】"
+              rom="tōnan"
+              tr_en="theft; robbery"
+              hint_en="noun"
+              lvl="n2"
+            />
+            <word
+              w="ぶら【下：さ】げる"
+              rom="burasageru"
+              tr_en="to hang; to suspend; to dangle; to swing; to carry"
+              hint_en="v.t."
+              lvl="n2"
+            />
+            <word
+              w="【年：ねん】【度：ど】"
+              rom="nendo"
+              tr_en="fiscal year (usu. April 1 to March 31 in Japan); financial year; academic year; school year>"
+              hint_en="noun; suffix"
+              lvl="n2"
+            />
+            <word
+              w="【限：げん】【度：ど】"
+              rom="gendo"
+              tr_en="limit; bounds"
+              hint_en="noun"
+              lvl="n2"
+            />
+            <word
+              w="【無：む】【地：じ】"
+              rom="muji"
+              tr_en="plain; unfigured; patternless; solid (color)"
+              hint_en="noun"
+              lvl="n2"
+            />
+            <word
+              w="【発条：ばね】"
+              hasCombinedReading="true"
+              rom="bane"
+              tr_en="spring (device); spring (in one's legs); bounce; springboard; impetus"
+              hint_en="noun; only applies to ばね; only applies to バネ"
+              usuallyInKana="true"
+              lvl="n2"
+            />
+            <word
+              w="【容：よう】【積：せき】"
+              rom="yōseki"
+              tr_en="capacity; volume"
+              hint_en="noun"
+              lvl="n2"
+            />
+            <word
+              w="【着：き】【替：が】え"
+              rom="kigae"
+              tr_en="changing clothes; change of clothes"
+              hint_en="noun; suru verb"
+              lvl="n2"
+              id="kigae-clotheschanging"
+            >
+                <see id="kigaeru-changeclothes" type="verb" />
+            </word>
+            <word
+              w="【輸：ゆ】【送：そう】"
+              rom="yusō"
+              tr_en="transport; transportation; transit; conveyance"
+              hint_en="noun; suru verb; v.t."
+              lvl="n2"
+            />
+            <word
+              w="【瀬：せ】【戸：と】【物：もの】"
+              rom="setomono"
+              tr_en="earthenware; porcelain; china; pottery; crockery"
+              hint_en="noun"
+              lvl="n2"
+            />
+            <word
+              w="【合：ごう】【同：どう】"
+              rom="gōdō"
+              tr_en="combination; union; joining; incorporation; amalgamation; merger; fusion; combined; joint; united; shared; congruence; Congruence (geom>"
+              hint_en="noun; suru verb; v.t. &amp; i."
+              lvl="n2"
+              id="gōdō-union"
+            />
+            <word
+              w="【容：よう】【器：き】"
+              rom="yōki"
+              tr_en="container; vessel; packaging"
+              hint_en="noun"
+              lvl="n2"
+              id="yōki-container"
+            >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/2v8AWbCtZbA?si=NZhu_n46m3yC2e2E&t=122
+                -->
+            </word>
+            <word
+              w="【公：こう】【式：しき】"
+              rom="kōshiki"
+              tr_en="official; formal; formula (e.g. mathematical); official (social media) account (of a company, organization, etc.); Formula"
+              hint_en="noun; suffix"
               lvl="n2"
             />
         </section>

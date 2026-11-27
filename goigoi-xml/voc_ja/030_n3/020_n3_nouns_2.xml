@@ -13,11 +13,74 @@
       defaultHint_en="noun"
       defaultHint_de="Nomen"
       lvl="n3"
-      requiresSentences="true"
-      requiresPhrases="true"
+      requiresSentences="false"
+      requiresPhrases="false"
     >
         <section>
             <!-- unsorted -->
+            <word
+              w="【窓：まど】【口：ぐち】"
+              rom="madoguchi"
+              tr_en="teller window; ticket window"
+              tr_de="Kassierfenster; Ticketfenster; Schalter"
+              lvl="n3"
+              category="business, entertainment"
+              id="madoguchi-tellerwindow"
+              rem="jisho has n2"
+            >
+                <sentence
+                  s="チケットは【窓：まど】【口：ぐち】で【買：か】うことができる。"
+                  rom="Chiketto wa madoguchi de kau koto ga dekiru."
+                  tr_en="You can buy tickets at the teller window."
+                  tr_de="Man kann die Tickets am Schalter kaufen."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/2v8AWbCtZbA?si=WWlxOBdeHktwzK9V&amp;t=250"
+                />
+            </word>
+            <word
+              w="【付：つ】き【合：あ】い"
+              rom="tsukiai"
+              tr_en="association; socialising; fellowship"
+              tr_de="Gesellschaft; Geselligkeit; Gemeinschaft"
+              studyInContext="preferred"
+              lvl="n3"
+              category="relationships"
+              id="tsukiai-socialising"
+              appearsIn="Doraemon 20, p.45"
+            >
+                <see id="tsukiau-gooutwith" type="verb" />
+                <!--
+                   appears in Doraemon 20, p.45 as 長い付き合い: langjährige Beziehung
+                -->
+                <phrase
+                  ph="【近：きん】【所：じょ】【付：づ】き【合：あ】い"
+                  rom="kinjo-dzukiai"
+                  tr_en="interaction with one's neighbours"
+                  tr_de="Interagieren mit den Nachbarn"
+                  lvl="n3"
+                >
+                    <ask w="【付：づ】き【合：あ】い" />
+                </phrase>
+                <sentence
+                  s="【近：きん】【所：じょ】【付：づ】き【合：あ】いがあまりない。"
+                  rom="Kinjo-dzukiai ga amari nai."
+                  tr_en="I don't really interact with my neighbours."
+                  tr_de="Ich habe kaum etwas mit meinen Nachbarn zu tun."
+                  lvl="n3"
+                  origin="ChatGPT"
+                >
+                    <ask w="【付：づ】き【合：あ】い" />
+                </sentence>
+                <sentence
+                  s="【会：かい】【社：しゃ】の【付：つ】き【合：あ】いが【多：おお】くて【疲：つか】れる。"
+                  rom="Kaisha no tsukiai ga ōkute tsukareru."
+                  tr_en="All these business social obligations are wearing me out."
+                  tr_de="Die vielen geschäftlichen Verpflichtungen machen mich müde."
+                  lvl="n3"
+                  origin="ChatGPT"
+                />
+            </word>
             <word
               w="【思：おも】い【出：で】"
               rom="omoide"
@@ -449,6 +512,15 @@
                   tr_de="ein Essen zubereiten"
                   lvl="n3"
                 />
+                <phrase
+                  ph="【食：しょく】【事：じ】【代：だい】"
+                  rom="shokuji-dai"
+                  tr_en="meal cost"
+                  tr_de="Essenskosten"
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/gv6Vp1c_vu8?si=24ayg3VbqLJaeiLf&amp;t=418"
+                />
                 <sentence
                   s="【食：しょく】【事：じ】が【終：お】わってから【話：はな】しましょう。"
                   rom="Shokuji ga owatte kara hanashimashō."
@@ -573,14 +645,17 @@
                   lvl="n3"
                   origin="lib0"
                 />
-                <sentence
+                <!--
+                  Nihongo no Mori N3 uses kaku-eki teisha instead:
+                  https://youtu.be/a2aPcydAzv8?si=TjycYxY28asrloeB&t=209
+                  see teisha-stopping
                   s="これは【普：ふ】【通：つう】【列：れっ】【車：しゃ】ですか。"
                   rom="Kore wa futsū ressha desu ka?"
                   tr_en="Is this a local train?"
                   tr_de="Ist dies ein Bummler (Zug, der überall hält)?"
                   lvl="n3"
                   origin="lib0"
-                />
+                -->
             </word>
             <word
               w="【黒：こく】【板：ばん】"
@@ -700,6 +775,9 @@
                 <keep_apart_from id="kinsen-money" />
                 <keep_apart_from id="okane-money" />
                 <keep_apart_from id="kingaku-moneyamount" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/CZDGufAlmfE?si=VjyzBZj19TUgEueK&t=523
+                -->
                 <phrase
                   ph="【現：げん】【金：きん】で【払：はら】う"
                   rom="genkin de harau"
@@ -819,6 +897,9 @@
               id="kokumin-citizen"
             >
                 <keep_apart_from id="zenkoku-wholecountry" rem="ambiguity in phrases" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/CZDGufAlmfE?si=qSyPwk29nf5Tm2Rl&t=374
+                -->
                 <phrase
                   ph="【全：ぜん】【国：こく】【民：みん】"
                   rom="zenkokumin"
@@ -932,6 +1013,9 @@
               category="home"
               id="kagu-furniture"
             >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/2v8AWbCtZbA?si=4kT1OAlnJ4tBlsQy&t=24
+                -->
                 <phrase
                   ph="【家：か】【具：ぐ】【屋：や】"
                   rom="kaguya"
@@ -1638,76 +1722,6 @@
                 />
             </word>
             <word
-              w="【鍋：なべ】"
-              rom="nabe"
-              tr_en="hot pot; stew"
-              tr_de="japanischer Eintopf"
-              hint_en="also used for the pot itself"
-              hint_de="kann auch den Topf selber bedeuten"
-              lvl="n3"
-              category="cooking"
-              id="nabe-pot"
-            >
-                <phrase
-                  ph="【小：こ】【鍋：なべ】"
-                  rom="konabe"
-                  tr_en="saucepan; small pot"
-                  tr_de="kleiner Kochtopf"
-                  lvl="n3"
-                  origin="lib0"
-                  rem="jisho has nx"
-                />
-                <sentence
-                  s="【小：こ】【鍋：なべ】はすぐ【熱：あつ】くなる。"
-                  rom="Konabe wa sugu atsuku naru."
-                  tr_en="A small pot is soon hot."
-                  tr_de="Ein kleiner Kochtopf wird schnell heiss."
-                  lvl="n3"
-                  origin="lib0"
-                  rem="jisho has nx for konabe"
-                />
-            </word>
-            <word
-              w="【城：しろ】"
-              rom="shiro"
-              tr_en="castle"
-              tr_de="Schloss; Burg"
-              lvl="n3"
-              category="city, travelling"
-              id="shiro-castle"
-            >
-                <see id="jōka-castletown" type="closely related" />
-                <keep_apart_from id="oshiro-castle" />
-                <keep_together id="oshiro-castle" />
-                <phrase
-                  ph="【古：ふる】いお【城：しろ】"
-                  rom="furui o-shiro"
-                  tr_en="an old castle"
-                  tr_de="eine alte Burg"
-                  lvl="n3"
-                  origin="lib0"
-                />
-                <sentence
-                  s="【城：しろ】は【川：かわ】の【向：む】こうにある。"
-                  rom="Shiro wa kawa no mukō ni aru."
-                  tr_en="The castle is across the river."
-                  tr_de="Das Schloss ist auf der anderen Seite des Flusses."
-                  lvl="n3"
-                  origin="lib0"
-                />
-            </word>
-            <word
-              w="お【城：しろ】"
-              rom="o-shiro"
-              tr_en="castle"
-              lvl="n3"
-              HIDDEN="true"
-              id="oshiro-castle"
-            >
-                <keep_apart_from id="shiro-castle" />
-                <keep_together id="shiro-castle" />
-            </word>
-            <word
               w="【未：み】【来：らい】"
               rom="mirai"
               tr_en="the (distant) future"
@@ -1734,71 +1748,42 @@
                 />
             </word>
             <word
-              w="【暗：あん】【記：き】"
-              rom="anki"
-              tr_en="memorisation; learning by heart"
-              tr_de="Auswendiglernen"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
+              w="【花：はな】【火：び】"
+              rom="hanabi"
+              tr_en="fireworks"
+              tr_de="Feuerwerk"
               lvl="n3"
-              category="education, thinking"
-              id="anki-memorisation"
+              category="fire, top-words"
+              id="hanabi-fireworks"
+              rem="jisho has n2"
             >
-                <phrase
-                  ph="【単：たん】【語：ご】を【暗：あん】【記：き】する"
-                  rom="tango o anki suru"
-                  tr_en="to memorize words"
-                  tr_de="Vokabeln auswendig lernen"
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/4qvXd0Mw20k?si=OQbu7qX5ud_EssaL&t=789
+                -->
+                <sentence
+                  s="あそこなら【花：はな】【火：び】が【見：み】やすい。"
+                  rom="Asoko nara hanabi ga mi-yasui."
+                  tr_en="It's easy to see the fireworks from over there."
+                  tr_de="Von dort drüben kann man das Feuerwerk gut sehen."
                   lvl="n3"
                   origin="lib0"
-                />
-                <sentence
-                  s="この【文：ぶん】を【暗：あん】【記：き】しましょう。"
-                  rom="Kono bun o anki shimashō."
-                  tr_en="Let's learn this sentence by heart."
-                  tr_de="Lasst uns diesen Satz auswendig lernen."
-                  lvl="n3"
-                  origin="lib0"
-                />
-                <sentence
-                  s="その【会：かい】【話：わ】を【暗：あん】【記：き】しようとした。"
-                  rom="Sono kaiwa o anki shiyō to shita."
-                  tr_en="I tried to memorize that conversation."
-                  tr_de="Ich habe versucht, mir dieses Gespräch (Wort für Wort) zu merken."
-                  lvl="n3"
-                  origin="lib0 modified"
+                  rem="なら cannot be replaced with から"
+                  href="https://hinative.com/questions/22241662"
                 />
             </word>
             <word
-              w="【鋏：はさみ】"
-              rom="hasami"
-              tr_en="scissors"
-              tr_de="Schere"
-              usuallyInKana="true"
+              w="【車：くるま】【椅：い】【子：す】"
+              rom="kuruma-isu"
+              tr_en="wheelchair"
+              tr_de="Rollstuhl"
               lvl="n3"
-              category="diy"
-              id="hasami-scissors"
+              category="health"
+              id="kurumaisu-wheelchair"
+              rem="jisho has nx"
             >
-                <!-- 鋭利なはさみ sharp scissors (jpod101 audio) nx; but 鋭利 is more technical than kiri-yasui -->
-                <phrase
-                  ph="【切：き】りやすいはさみ"
-                  rom="kiri-yasui hasami"
-                  tr_en="scissors that cut well"
-                  tr_de="eine Schere, die gut schneidet"
-                  lvl="n3"
-                  origin="self"
-                  rem="verified with ChatGPT"
-                />
-                <sentence
-                  s="そのハサミは【切：き】れない。"
-                  rom="Sono hasami wa kirenai."
-                  tr_en="Those scissors aren't sharp (don't cut well)."
-                  tr_de="Diese Schere schneidet nicht gut (ist nicht scharf)."
-                  lvl="n3"
-                  origin="lib0 modified"
-                >
-                    <ask w="ハサミ" />
-                </sentence>
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/XdPMnJfUJ_Y?si=KNXOBB4vxJRRAiSJ&t=555
+                -->
             </word>
         </section>
     </unit>

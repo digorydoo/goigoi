@@ -19,6 +19,77 @@
         <section>
             <!-- unsorted -->
             <word
+              w="【経：けい】【営：えい】"
+              rom="keiei"
+              tr_en="management; administration; running a business"
+              tr_de="Unternehmensführung; Geschäftsleitung; ein Geschäft führen"
+              hint_en="noun; suru verb"
+              hint_de="Nomen; Suru-Verb"
+              lvl="n3"
+              id="keiei-management"
+              appearsIn="GENKI2 p.328"
+            >
+                <phrase
+                  ph="【経：けい】【営：えい】【学：がく】"
+                  rom="keieigaku"
+                  tr_en="management studies; field of business administration"
+                  tr_de="Management-Studien; Studium der Unternehmensführung"
+                  lvl="n3"
+                  origin="GENKI2 p.328"
+                />
+                <phrase
+                  ph="【経：けい】【営：えい】【者：しゃ】"
+                  rom="keiei-sha"
+                  tr_en="business owner"
+                  tr_de="Geschäftseigentümer"
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/a2aPcydAzv8?si=9e5N4NMY_zWv2seR&amp;t=77"
+                />
+                <sentence
+                  s="【自：じ】【分：ぶん】で【作：つく】った【会：かい】【社：しゃ】を【経：けい】【営：えい】している。"
+                  rom="Jibun de tsukutta kaisha o keiei shite iru."
+                  tr_en="I run the company that I started (made) myself."
+                  tr_de="Ich leite das Unternehmen, das ich selbst gegründet (gemacht) habe."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/a2aPcydAzv8?si=uvBRyCCUKOx5c8Gq&amp;t=69"
+                />
+                <!--
+                    another sentence Nihongo no Mori N3 https://youtu.be/a2aPcydAzv8?si=9e5N4NMY_zWv2seR&t=77
+                -->
+            </word>
+            <word
+              w="【機：き】【能：のう】"
+              rom="kinō"
+              tr_en="function; mechanism; feature"
+              tr_de="Funktion; Mechanismus"
+              hint_en="noun; suru verb"
+              hint_de="Nomen; Suru-Verb"
+              lvl="n3"
+              category="technical"
+              id="kinō-facility"
+            >
+                <!-- implicit see-also link to kinō-yesterday -->
+                <phrase
+                  ph="【機：き】【能：のう】【不：ふ】【全：ぜん】"
+                  rom="kinō fuzen"
+                  tr_en="malfunction; dysfunction"
+                  tr_de="Fehlfunktion; Funktionsstörung"
+                  lvl="n3"
+                  origin="ChatGPT"
+                  rem="jisho has nx for kinō fuzen, nx for fuzen"
+                />
+                <sentence
+                  s="その【機：き】【能：のう】は【働：はたら】かなくなるだろう。"
+                  rom="Sono kinō wa hatarakanaku naru darō."
+                  tr_en="I guess that mechanism will cease to work."
+                  tr_de="Ich glaube, dieser Mechanismus wird nicht mehr funktionieren."
+                  lvl="n3"
+                  origin="lib0"
+                />
+            </word>
+            <word
               w="【商：しょう】【売：ばい】"
               rom="shōbai"
               tr_en="trade; business; occupation"
@@ -57,6 +128,38 @@
                 />
             </word>
             <word
+              w="【和：わ】【室：しつ】"
+              rom="washitsu"
+              tr_en="Japanese-style room"
+              tr_de="Raum im japanischen Stil"
+              lvl="n3"
+              category="home"
+              id="washitsu-japanesestyleroom"
+              appearsIn="500mon q454; 500mon N3 q10"
+              rem="jisho has nx"
+            >
+                <keep_apart_from id="ima-livingroom" />
+                <sentence
+                  s="【向：む】こうの【和：わ】【室：しつ】でお【茶：ちゃ】とお【菓：か】【子：し】をいただきましょう。"
+                  rom="Mukō no washitsu de o-cha to o-kashi o itadakimashō."
+                  tr_en="Let's have tea and sweets at the Japanese-style room over there."
+                  tr_de="Lasst uns Tea und Süssigkeiten im japanischen Raum gegenüber einnehmen."
+                  lvl="n3"
+                  origin="500mon N3 q10"
+                />
+                <sentence
+                  s="この【和：わ】【室：しつ】の【雨：あま】【戸：ど】は【古：ふる】くて【重：おも】いので【閉：し】めるのに【力：ちから】がいります。"
+                  rom="Kono washitsu no amado wa furukute omoi no de shimeru no ni chikara ga irimasu."
+                  tr_en="Since the shutters of this Japanese-style room are old and heavy, it takes some strength to close them."
+                  tr_de="Da die Fensterläden dieses japanischen Raumes so alt und schwer sind, braucht es Kraft, um sie zu schliessen."
+                  explanation_en="「【要：い】る」= to need, to want"
+                  explanation_de="「【要：い】る」= brauchen, wollen"
+                  lvl="n3"
+                  origin="500mon q454"
+                  rem="jisho has nx for washitsu, n2 for amado"
+                />
+            </word>
+            <word
               w="【大：たい】【使：し】"
               rom="taishi"
               tr_en="ambassador"
@@ -91,58 +194,6 @@
                   tr_de="unlimitiert; uneingeschränkt; grenzenlos"
                   lvl="n3"
                   origin="Dragon Ball 3, p.168"
-                />
-            </word>
-            <word
-              w="【混：こん】【乱：らん】"
-              rom="konran"
-              tr_en="disorder; chaos; confusion"
-              tr_de="Unordnung; Chaos; Verwirrung"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
-              lvl="n3"
-              category="not-good"
-              id="konran-chaos"
-            >
-                <phrase
-                  ph="【混：こん】【乱：らん】を【招：まね】く"
-                  rom="konran o maneku"
-                  tr_en="to cause confusion"
-                  tr_de="Verwirrung stiften"
-                  lvl="n3"
-                  origin="ChatGPT"
-                />
-            </word>
-            <word
-              w="【和：わ】【室：しつ】"
-              rom="washitsu"
-              tr_en="Japanese-style room"
-              tr_de="Raum im japanischen Stil"
-              lvl="n3"
-              category="home"
-              id="washitsu-japanesestyleroom"
-              appearsIn="500mon q454; 500mon N3 q10"
-              rem="jisho has nx"
-            >
-                <keep_apart_from id="ima-livingroom" />
-                <sentence
-                  s="【向：む】こうの【和：わ】【室：しつ】でお【茶：ちゃ】とお【菓：か】【子：し】をいただきましょう。"
-                  rom="Mukō no washitsu de o-cha to o-kashi o itadakimashō."
-                  tr_en="Let's have tea and sweets at the Japanese-style room over there."
-                  tr_de="Lasst uns Tea und Süssigkeiten im japanischen Raum gegenüber einnehmen."
-                  lvl="n3"
-                  origin="500mon N3 q10"
-                />
-                <sentence
-                  s="この【和：わ】【室：しつ】の【雨：あま】【戸：ど】は【古：ふる】くて【重：おも】いので【閉：し】めるのに【力：ちから】がいります。"
-                  rom="Kono washitsu no amado wa furukute omoi no de shimeru no ni chikara ga irimasu."
-                  tr_en="Since the shutters of this Japanese-style room are old and heavy, it takes some strength to close them."
-                  tr_de="Da die Fensterläden dieses japanischen Raumes so alt und schwer sind, braucht es Kraft, um sie zu schliessen."
-                  explanation_en="「【要：い】る」= to need, to want"
-                  explanation_de="「【要：い】る」= brauchen, wollen"
-                  lvl="n3"
-                  origin="500mon q454"
-                  rem="jisho has nx for washitsu, n2 for amado"
                 />
             </word>
             <word
@@ -228,6 +279,9 @@
             >
                 <keep_apart_from id="todoku-reach" />
                 <keep_apart_from id="todokeru-deliver" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/N40z9sjwk84?si=lrUWM6FOoqLbaCRG&t=288
+                -->
                 <phrase
                   ph="【新：しん】【聞：ぶん】【配：はい】【達：たつ】"
                   rom="shinbun haitatsu"
@@ -244,6 +298,15 @@
                   tr_de="Milchlieferung (durch den Milchmann)"
                   lvl="n3"
                   origin="lib0"
+                />
+                <phrase
+                  ph="【配：はい】【達：たつ】【料：りょう】"
+                  rom="haitatsu-ryō"
+                  tr_en="delivery fee"
+                  tr_de="Liefergebühren"
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/gv6Vp1c_vu8?si=4dHQdbCgGzhhKpgV&amp;t=639"
                 />
                 <sentence
                   s="【配：はい】【達：たつ】してもらえませんか。"
@@ -317,6 +380,8 @@
 
                     関心: caring / paying attention / mindset / awareness
                     意識: realizing / engagement / attention
+
+                    appears in Nihongo no Mori N3 https://youtu.be/4TmSn3yoWCM?si=g2PN-9vr-panyXfW&t=544
                 -->
                 <phrase
                   ph="【関：かん】する"
@@ -368,6 +433,15 @@
                   lvl="n3"
                   origin="GENKI2 p.328"
                   rem="GENKI2 has パリ経由; verified with ChatGPT"
+                />
+                <sentence
+                  s="このバスは【図：と】【書：しょ】【館：かん】を【経：けい】【由：ゆ】して【駅：えき】へ【行：い】く。"
+                  rom="Kono basu wa toshokan o keiyu shite eki e iku."
+                  tr_en="This bus goes to the station via the library."
+                  tr_de="Dieser Bus geht via die Bibliothek zum Bahnhof."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/a2aPcydAzv8?si=CFFPekNAku8Bj2TS&amp;t=60"
                 />
             </word>
             <word
@@ -446,6 +520,17 @@
                 />
             </word>
             <word
+              w="【絶：ぜつ】【滅：めつ】"
+              rom="zetsumetsu"
+              tr_en="extinction; extermination; wiping out"
+              tr_de="Aussterben; Ausrottung; auslöschen"
+              hint_en="noun; suru verb"
+              hint_de="Nomen; Suru-Verb"
+              lvl="n3"
+              category="not-good"
+              id="zetsumetsu-extinction"
+            />
+            <word
               w="【歯：は】【磨：みが】き"
               rom="hamigaki"
               tr_en="toothpaste; brushing one's teeth"
@@ -471,33 +556,6 @@
             >
                 <keep_apart_from id="hamigaki-brushing" />
                 <keep_together id="hamigaki-brushing" />
-            </word>
-            <word
-              w="【記：き】【入：にゅう】"
-              rom="kinyū"
-              tr_en="entry (in a form); filling in"
-              tr_de="Eintrag; (Formular) ausfüllen"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
-              lvl="n3"
-              category="business"
-              id="kinyū-fillin"
-            >
-                <!-- implicit see-also link to kinyū-finances -->
-            </word>
-            <word
-              w="【金：きん】【属：ぞく】"
-              rom="kinzoku"
-              tr_en="metal"
-              tr_de="Metall"
-              lvl="n3"
-              category="science"
-              id="kinzoku-metal"
-            >
-                <keep_apart_from id="kin-gold" />
-                <keep_apart_from id="gin-silver" />
-                <keep_apart_from id="tetsu-iron" />
-                <keep_apart_from id="dō-copper" />
             </word>
             <word
               w="【布：ぬの】"
@@ -562,6 +620,9 @@
               appearsIn="GENKI2 p.329"
             >
                 <keep_apart_from id="kingaku-moneyamount" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/gv6Vp1c_vu8?si=jnkVUbqBiqk1c-I4&t=720
+                -->
                 <sentence
                   s="【合：ごう】【計：けい】【20：にじゅう】【点：てん】、お【前：まえ】のために【損：そん】したんだ。"
                   rom="Gōkei ni-jū ten, o-mae no tame ni son shita n da."
@@ -569,6 +630,48 @@
                   tr_de="Insgesamt haben wir wegen dir ganze 20 Punkte verloren."
                   lvl="n3"
                   origin="Doraemon 15, p.125"
+                />
+            </word>
+            <word
+              w="【収：しゅう】【入：にゅう】"
+              rom="shūnyū"
+              tr_en="income; revenue"
+              tr_de="Einkommen; Einnahmen"
+              lvl="n3"
+              category="business, finances"
+              id="shūnyū-income"
+            >
+                <keep_apart_from id="kyūryō-salary" />
+                <keep_apart_from id="chingin-wages" />
+                <phrase
+                  ph="【収：しゅう】【入：にゅう】を【増：ふ】やす【方：ほう】【法：ほう】を【考：かんが】える"
+                  rom="shūnyū o fuyasu hōhō o kangaeru"
+                  tr_en="to think about ways to increase one's income"
+                  tr_de="sich Methoden überlegen, um das Einkommen zu steigern"
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/XdPMnJfUJ_Y?si=9YzK6RtOLoGDnlAo&amp;t=164"
+                />
+            </word>
+            <word
+              w="【開：かい】【始：し】"
+              rom="kaishi"
+              tr_en="start; commencement; beginning"
+              tr_de="Start; Anfang; Beginn"
+              lvl="n3"
+              id="kaishi-start"
+              appearsIn="Dragon Ball 3, p.140"
+            >
+                <keep_apart_from id="hajime-start" />
+                <keep_apart_from id="hajimari-beginning" />
+                <sentence
+                  s="【会：かい】【議：ぎ】は【９：く】【時：じ】に【開：かい】【始：し】する【予：よ】【定：てい】だ。"
+                  rom="Kaigi wa ku-ji ni kaishi suru yotei da."
+                  tr_en="The meeting is scheduled to start at 9 o'clock."
+                  tr_de="Der Plan ist, dass die Sitzung um 9 Uhr beginnen soll."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/N40z9sjwk84?si=_gewOCoe1cAMr-N4&amp;t=33"
                 />
             </word>
             <word
@@ -598,15 +701,17 @@
                 />
             </word>
             <word
-              w="【冒：ぼう】【険：けん】"
-              rom="bōken"
-              tr_en="adventure; risky attempt"
-              tr_de="Abenteuer; riskantes Unterfangen"
+              w="【残：ざん】【業：ぎょう】"
+              rom="zangyō"
+              tr_en="overtime work"
+              tr_de="Überstunden (Arbeit)"
               hint_en="noun; suru verb"
               hint_de="Nomen; Suru-Verb"
               lvl="n3"
-              category="entertainment, mood"
-              id="bōken-adventure"
+              category="employment"
+              id="zangyō-overtime"
+              appearsIn="GENKI2 p.116"
+              rem="jisho has nx"
             />
             <word
               w="【物：ぶっ】【質：しつ】"
@@ -631,18 +736,6 @@
               appearsIn="Dragon Ball 3, p.124; Dragon Ball 3, p.141"
             >
                 <!-- この決定は最終的だ。 This decision is final. (lib0) -->
-            </word>
-            <word
-              w="【開：かい】【始：し】"
-              rom="kaishi"
-              tr_en="start; commencement; beginning"
-              tr_de="Start; Anfang; Beginn"
-              lvl="n3"
-              id="kaishi-start"
-              appearsIn="Dragon Ball 3, p.140"
-            >
-                <keep_apart_from id="hajime-start" />
-                <keep_apart_from id="hajimari-beginning" />
             </word>
             <word
               w="【攻：こう】【撃：げき】"
@@ -707,7 +800,64 @@
             >
                 <keep_apart_from id="gakumon-learning" />
                 <keep_apart_from id="chishiki-knowledge" />
+                <!--
+                    appears in Nihongo no Mori N3 (but the example sentence is odd)
+                    https://youtu.be/4TmSn3yoWCM?si=hbD-N6NM5iROdo0F&t=716
+                -->
             </word>
+            <word
+              w="【金：きん】"
+              rom="kin"
+              tr_en="gold (metal); golden (colour)"
+              tr_de="Gold (Metall); goldig"
+              lvl="n3"
+              category="science"
+              id="kin-gold"
+            >
+                <keep_together id="gin-silver" />
+                <keep_apart_from id="kinzoku-metal" />
+            </word>
+            <word
+              w="【銀：ぎん】"
+              rom="gin"
+              tr_en="silver (metal); silver (colour)"
+              tr_de="Silber (Metall); silbrig"
+              lvl="n3"
+              category="science"
+              id="gin-silver"
+            >
+                <keep_together id="kin-gold" />
+                <keep_apart_from id="kinzoku-metal" />
+                <phrase
+                  ph="【銀：ぎん】のスプーン"
+                  rom="gin no supūn"
+                  tr_en="a silver spoon"
+                  tr_de="ein silberner Löffel"
+                  lvl="n3"
+                  origin="jpod101 audio"
+                />
+            </word>
+            <word
+              w="【鉄：てつ】"
+              rom="tetsu"
+              tr_en="iron (Fe)"
+              tr_de="Eisen (Fe)"
+              lvl="n3"
+              category="science"
+              id="tetsu-iron"
+            >
+                <see id="dō-copper" type="closely related" />
+                <keep_apart_from id="kinzoku-metal" />
+            </word>
+            <word
+              w="【酸：さん】【素：そ】"
+              rom="sanso"
+              tr_en="oxygen"
+              tr_de="Sauerstoff"
+              lvl="n3"
+              category="science"
+              id="sanso-oxygen"
+            />
             <word
               w="【条：じょう】【件：けん】"
               rom="jōken"
@@ -716,27 +866,6 @@
               lvl="n3"
               appearsIn="Dragon Ball 3, p.20"
               id="jōken-condition"
-            />
-            <word
-              w="【痴：ち】【漢：かん】"
-              rom="chikan"
-              tr_en="groper; pervert"
-              tr_de="Grapscher; Perversling"
-              lvl="n3"
-              category="people, not-good"
-              id="chikan-groper"
-              appearsIn="GENKI2 L21"
-              rem="jisho has nx"
-            />
-            <word
-              w="【支：し】【店：てん】"
-              rom="shiten"
-              tr_en="branch office; branch store"
-              tr_de="Niederlassung; Filiale"
-              lvl="n3"
-              category="shopping, business"
-              id="shiten-branchstore"
-              appearsIn="GENKI2 L20"
             />
             <word
               w="【招：まね】き"
@@ -762,17 +891,6 @@
             >
                 <keep_apart_from id="hitai-forehead" />
                 <!-- お釣りの額 (おつりのがく, otsuri no gaku) - The amount of change (ChatGPT) -->
-            </word>
-            <word
-              w="【位：くらい】"
-              rom="kurai"
-              tr_en="throne; government position; social standing"
-              tr_de="Thron; Regierungsstelle; soziale Stellung"
-              lvl="n3"
-              category="government"
-              id="kurai-throne"
-            >
-                <!-- implicit see-also link to kurai-dark -->
             </word>
             <word
               w="【消：しょう】【防：ぼう】"

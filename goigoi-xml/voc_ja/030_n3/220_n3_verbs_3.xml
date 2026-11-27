@@ -297,6 +297,10 @@
               category="hands"
               id="hazusu-takeoff"
             >
+                <!--
+                    appears in Nihongo no Mori N3 as 'remove'
+                    https://youtu.be/N40z9sjwk84?si=2vYJnFJMavVaBJkB&t=253
+                -->
                 <!-- 的外れ・まとはずれ: off the mark; misdirected (nx; mato is n1) -->
                 <!-- 口外・こうがい: revealing secrets (nx) -->
                 <phrase
@@ -721,6 +725,9 @@
               category="time"
               id="tatsu-elapse"
             >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/a2aPcydAzv8?si=Vuo2uM4zIXsdPPyD&t=51
+                -->
                 <phrase
                   ph="【何：なん】【年：ねん】も【経：た】ってから【帰：かえ】ってくる"
                   rom="nan-nen mo tatte kara kaette kuru"
@@ -821,6 +828,17 @@
                   lvl="n3"
                   origin="ChatGPT"
                 />
+                <phrase
+                  ph="【語：かた】り【合：あ】う"
+                  rom="katari-au"
+                  tr_en="to talk together"
+                  tr_de="miteinander reden"
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/gv6Vp1c_vu8?si=aGU_hxFk1k6bDa0u&amp;t=738"
+                >
+                    <ask w="【語：かた】り" />
+                </phrase>
                 <sentence
                   s="【祖：そ】【母：ぼ】は【私：わたし】にいろいろな【物：もの】【語：がたり】を【語：かた】ってくれた。"
                   rom="Sobo wa watashi ni iro-iro na monogatari o katatte kureta."
@@ -886,10 +904,14 @@
               tr_de="bezahlen; eine Zahlung tätigen"
               lvl="n3"
               category="business, trade"
-              id="shiharau-topay"
+              id="shiharau-pay"
             >
                 <see id="shiharai-payment" type="noun" />
-                <keep_apart_from id="harau-topay" />
+                <keep_apart_from id="harau-pay" />
+                <keep_apart_from id="kaikei-account" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/N40z9sjwk84?si=nQIKXV1k8CGitV_v&t=217
+                -->
                 <!--
                     支払う is always about settling a bill, fee, cost, and sounds more formal than just 払う
                 -->
@@ -1070,6 +1092,10 @@
                 <keep_apart_from id="torimazeru-mix" />
                 <keep_together id="torimazeru-mix" />
                 <keep_together id="mazaru-bemixed" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/XdPMnJfUJ_Y?si=NOf4zNTvVFIuQJCF&t=539
+                    followed by kaki-mazeru: to stir
+                -->
                 <!--
                     かき混ぜる・かきまぜる (nx): to scramble (eggs); to churn
                     卵よくかき混ぜます。(lib0)
@@ -1273,6 +1299,9 @@
             >
                 <keep_apart_from id="kumu-puttogether" />
                 <keep_together id="kumu-puttogether" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/CZDGufAlmfE?si=bOP1Uwd5NiSAMl4Y&t=158
+                -->
             </word>
             <word
               w="【減：へ】らす"
@@ -1285,6 +1314,10 @@
               id="herasu-decrease"
             >
                 <see id="heru-decrease" type="v.i." />
+                <keep_apart_from id="genshō-decline" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/XdPMnJfUJ_Y?si=UW2jThzeTTzZYv52&t=36
+                -->
                 <phrase
                   ph="【甘：あま】いものの【量：りょう】を【減：へ】らす"
                   rom="amai mono no ryō o herasu"
@@ -1315,7 +1348,10 @@
               id="furu-sprinkle"
               appearsIn="GENKI2 L21"
             >
-                <!-- appears in GENKI2 L21 vocab section in kana only meaning to turn down sb. -->
+                <!--
+                    appears in GENKI2 L21 vocab section in kana only meaning to turn down sb.
+                    appears in Nihongo no Mori N3 as 'to wave': https://youtu.be/N40z9sjwk84?si=1tV9Ut6kQbCs6zsr&t=388
+                -->
                 <keep_apart_from id="yureru-sway" />
                 <phrase
                   ph="サイコロを【振：ふ】る"

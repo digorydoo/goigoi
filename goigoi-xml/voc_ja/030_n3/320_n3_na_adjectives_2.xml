@@ -116,6 +116,32 @@
                 />
             </word>
             <word
+              w="【大：たい】【量：りょう】"
+              rom="tairyō"
+              tr_en="large quantity; massive; mass (production)"
+              tr_de="grosse Anzahl; grosse Menge; Massen (-Produktion)"
+              hint_en="noun; na-adjective"
+              hint_de="Nomen; Na-Adjektiv"
+              lvl="n3"
+              id="tairyō-massive"
+            >
+                <see id="ryō-quantity" type="closely related" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/gv6Vp1c_vu8?si=slM_Fhu6ri8pLUyJ&t=279
+                    again https://youtu.be/2v8AWbCtZbA?si=tG_ZrV_63vhJjgYW&t=326
+                    jisho has nx
+                -->
+                <sentence
+                  s="この【工：こう】【場：じょう】は【車：くるま】を【大：たい】【量：りょう】に【生：せい】【産：さん】している。"
+                  rom="Kono kōjō wa kuruma o tairyō ni seisan shite iru."
+                  tr_en="This factory produces cars in large quantities."
+                  tr_de="Diese Fabrik produziert Autos in grossen Mengen."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/gv6Vp1c_vu8?si=slM_Fhu6ri8pLUyJ&amp;t=279"
+                />
+            </word>
+            <word
               w="【微：び】【妙：みょう】"
               rom="bimyō"
               tr_en="tricky; questionable; subtle"
@@ -185,6 +211,15 @@
               id="taikutsu-boredom"
             >
                 <!-- 退屈な小説 - Boring novel (ChatGPT) -->
+                <sentence
+                  s="【彼：かの】【女：じょ】の【話：はなし】は【退：たい】【屈：くつ】だ。"
+                  rom="Kanojo no hanashi wa taikutsu da."
+                  tr_en="Her talking is boring."
+                  tr_de="Ihre Geschichte (ihre Rede) ist langweilig."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/CZDGufAlmfE?si=F6tHnfX16_0--bKj&amp;t=560"
+                />
             </word>
             <word
               w="【当：あ】たり【前：まえ】"
@@ -224,6 +259,28 @@
                 <keep_apart_from id="yutaka-abundant" />
                 <keep_apart_from id="hōfu-abundant" />
             </word>
+            <word
+              w="【不：ふ】【規：き】【則：そく】"
+              rom="fukisoku"
+              tr_en="irregularity; unsteadiness; disorderly"
+              tr_de="Irregularität; Unstetigkeit; unregelmässig"
+              hint_en="na-adjective; noun"
+              hint_de="Na-Adjektiv; Nomen"
+              lvl="n3"
+              id="fukisoku-irregular"
+              rem="jisho has n2"
+            >
+                <sentence
+                  s="【不：ふ】【規：き】【則：そく】な【生：せい】【活：かつ】は【体：からだ】に【良：よ】くない。"
+                  rom="Fukisoku na seikatsu wa karada ni yokunai."
+                  tr_en="An irregular lifestyle is not good for your health."
+                  tr_de="Ein unregelmässiger Lebensstil ist nicht gut für deine Gesundheit."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/2v8AWbCtZbA?si=QipAW8pf1gklCVw9&amp;t=508"
+                  rem="Nihongo no Mori rates the word as N3"
+                />
+            </word>
 
             <!-- HIDDEN -->
             <word
@@ -237,7 +294,11 @@
               id="ijō-abnormality"
               appearsIn="Dragon Ball 3, p.79"
               HIDDEN="true"
-            />
+            >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/2v8AWbCtZbA?si=IL8J1xsBce_p6Aof&t=74
+                -->
+            </word>
             <word
               w="【損：そん】"
               rom="son"
@@ -251,6 +312,37 @@
               HIDDEN="true"
             >
                 <keep_apart_from id="furi-disadvantage" />
+            </word>
+            <word
+              w="【奇：き】【妙：みょう】"
+              rom="kimyō"
+              tr_en="strange; odd; peculiar"
+              tr_de="seltsam; merkwürdig; eigenartig"
+              hint_en="na-adjective; noun"
+              hint_de="Na-adjective; Nomen"
+              lvl="n3"
+              category="formal"
+              id="kimyō-strange"
+              HIDDEN="true"
+            >
+                <keep_apart_from id="myō-odd" />
+                <accept w="妙" as="correct-for-translation" />
+                <accept w="みょう" as="correct-for-translation" />
+                <!--
+                    Acc. to ChatGPT, kimyō is more analytical and slightly more formal than just myō.
+                -->
+            </word>
+            <word
+              w="【確：かく】【実：じつ】"
+              rom="kakujitsu"
+              tr_en="certainty; reliability; soundness"
+              hint_en="noun; na-adjective"
+              lvl="n3"
+              HIDDEN="true"
+            >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/4qvXd0Mw20k?si=TEfWkfvRq3MdW5Vp&t=254
+                -->
             </word>
             <word
               w="【不：ふ】【利：り】"
@@ -270,10 +362,33 @@
               rom="igai"
               tr_en="unexpected; surprising"
               tr_de="unerwartet; überraschend"
+              hint_en="noun; na-adjective"
+              hint_de="Nomen; Na-Adjektiv"
               lvl="n3"
               id="igai-unexpected"
               HIDDEN="true"
-            />
+            >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/4qvXd0Mw20k?si=rlcJzRU1KYaQQ-KX&t=689
+                -->
+            </word>
+            <word
+              w="【不：ふ】【要：よう】"
+              rom="fuyō"
+              tr_en="unnecessary; unneeded"
+              tr_de="unnötig; braucht es nicht"
+              hint_en="noun; na-adjective"
+              hint_de="Nomen; Na-Adjektiv"
+              lvl="n3"
+              id="fuyō-unnecessary"
+              HIDDEN="true"
+              rem="jisho has nx"
+            >
+                <see id="hitsuyō-necessary" type="antonym" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/a2aPcydAzv8?si=q6DyzXsC03_b_OJT&t=27
+                -->
+            </word>
             <word
               w="【最：さい】【低：てい】"
               rom="saitei"
@@ -300,7 +415,13 @@
               lvl="n3"
               id="kanō-feasible"
               HIDDEN="true"
-            />
+            >
+                <!--
+                    appears in Nihongo no Mori N3 as 'possible'
+                    https://youtu.be/N40z9sjwk84?si=OP5uYbOQPAo6oxbx&t=416
+                    followed by kanō-sei: possibility
+                -->
+            </word>
             <word
               w="【快：かい】【適：てき】"
               rom="kaiteki"
@@ -320,6 +441,9 @@
               HIDDEN="true"
             >
                 <keep_apart_from id="futsū-ordinary" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/XdPMnJfUJ_Y?si=T2oWXnNu0f5h62JS&t=336
+                -->
             </word>
             <word
               w="【慎：しん】【重：ちょう】"
@@ -442,7 +566,11 @@
               id="fukuzatsu-complex"
               HIDDEN="true"
               rem="not in GENKI1 nor 2 index; not in 500mon N5/N4 nor N3 index; jisho has n4, but n2 for the kanji"
-            />
+            >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/N40z9sjwk84?si=bZrPmY15hl8Rivv9&t=177
+                -->
+            </word>
             <word
               w="【明：めい】【確：かく】"
               rom="meikaku"
@@ -505,7 +633,12 @@
               lvl="n3"
               id="shuyō-main"
               HIDDEN="true"
-            />
+            >
+                <keep_apart_from id="omoni-mainly" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/N40z9sjwk84?si=nxvId_K8MLHM9JDM&t=245
+                -->
+            </word>
             <word
               w="【余：よ】【分：ぶん】"
               rom="yobun"
@@ -538,12 +671,36 @@
             <word
               w="【積：せっ】【極：きょく】【的：てき】"
               rom="sekkyoku-teki"
-              tr_en="positive; assertive; active; proactive; aggressive"
-              hint_en="na-adjective (keiyodoshi)"
+              tr_en="positive; active; assertive"
+              hint_en="na-adjective"
               lvl="n3"
               id="sekkyokuteki-active"
               HIDDEN="true"
-            />
+            >
+                <see id="shōkyokuteki-passive" type="antonym" />
+                <keep_together id="shōkyokuteki-passive" />
+                <!--
+                    appears in Nihongo no Mori N3 as 'active'
+                    https://youtu.be/2v8AWbCtZbA?si=StfvE-Z4bsQPsDSF&t=47
+                -->
+            </word>
+            <word
+              w="【消：しょう】【極：きょく】【的：てき】"
+              rom="shōkyoku-teki"
+              tr_en="negative; passive; half-hearted"
+              hint_en="na-adjective"
+              lvl="n3"
+              id="shōkyokuteki-passive"
+              HIDDEN="true"
+              rem="jisho has n2"
+            >
+                <see id="sekkyokuteki-active" type="antonym" />
+                <keep_together id="sekkyokuteki-active" />
+                <!--
+                    appears in Nihongo no Mori N3 as 'passive'
+                    https://youtu.be/2v8AWbCtZbA?si=rcJ5sBYfC5JlBw6k&t=55
+                -->
+            </word>
             <word
               w="【深：しん】【刻：こく】"
               rom="shinkoku"
@@ -607,7 +764,11 @@
               lvl="n3"
               id="byōdō-equality"
               HIDDEN="true"
-            />
+            >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/N40z9sjwk84?si=P2Gz-UuelSIWlZ8n&t=191
+                -->
+            </word>
             <word
               w="【困：こん】【難：なん】"
               rom="konnan"
@@ -635,7 +796,11 @@
               lvl="n3"
               id="chokusetsu-direct"
               HIDDEN="true"
-            />
+            >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/CZDGufAlmfE?si=8rDM0Up9Z9Cec1Dk&t=422
+                -->
+            </word>
             <word
               w="【直：なお】"
               rom="nao"

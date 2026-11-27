@@ -19,6 +19,17 @@
         <section>
             <!-- unsorted -->
             <word
+              w="【痴：ち】【漢：かん】"
+              rom="chikan"
+              tr_en="groper; pervert"
+              tr_de="Grapscher; Perversling"
+              lvl="n3"
+              category="people, not-good"
+              id="chikan-groper"
+              appearsIn="GENKI2 L21"
+              rem="jisho has nx"
+            />
+            <word
               w="【期：き】【間：かん】"
               rom="kikan"
               tr_en="interval; period; term"
@@ -289,34 +300,18 @@
                 />
             </word>
             <word
-              w="【経：けい】【営：えい】"
-              rom="keiei"
-              tr_en="management; administration; running a business"
-              tr_de="Unternehmensführung; Geschäftsleitung; ein Geschäft führen"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
-              lvl="n3"
-              id="keiei-management"
-              appearsIn="GENKI2 p.328"
-            >
-                <phrase
-                  ph="【経：けい】【営：えい】【学：がく】"
-                  rom="keieigaku"
-                  tr_en="management studies; field of business administration"
-                  tr_de="Management-Studien; Studium der Unternehmensführung"
-                  lvl="n3"
-                  origin="GENKI2 p.328"
-                />
-            </word>
-            <word
               w="【会：かい】【計：けい】"
               rom="kaikei"
-              tr_en="accounting"
-              tr_de="Buchhaltung"
+              tr_en="accounting; checking out"
+              tr_de="Buchhaltung; bezahlen"
+              hint_en="noun; suru verb"
+              hint_de="Nomen; Suru-Verb"
               lvl="n3"
               category="finances"
               id="kaikei-account"
             >
+                <keep_apart_from id="harau-pay" />
+                <keep_apart_from id="shiharau-pay" />
                 <phrase
                   ph="【会：かい】【計：けい】【係：がかり】"
                   rom="kaikei-gakari"
@@ -327,8 +322,17 @@
                   rem="verified with jisho; jisho has nx, but n3 for kaikei, kakari"
                 />
                 <!--
-                お会計は、千円です。jpod101 audio
+                    お会計は、千円です。jpod101 audio
                 -->
+                <sentence
+                  s="この【店：みせ】はテーブルで【会：かい】【計：けい】ができる。"
+                  rom="Kono mise wa tēburu de kaikei ga dekiru."
+                  tr_en="In this restaurant, you can pay (check out) at your table."
+                  tr_de="In diesem Restaurant kann man am Tisch bezahlen."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/XdPMnJfUJ_Y?si=w-ZlBvqLKv60e4ey&amp;t=275"
+                />
             </word>
             <word
               w="【供：きょう】【給：きゅう】"
@@ -384,6 +388,29 @@
                 />
             </word>
             <word
+              w="【金：きん】【属：ぞく】"
+              rom="kinzoku"
+              tr_en="metal"
+              tr_de="Metall"
+              lvl="n3"
+              category="science"
+              id="kinzoku-metal"
+            >
+                <keep_apart_from id="kin-gold" />
+                <keep_apart_from id="gin-silver" />
+                <keep_apart_from id="tetsu-iron" />
+                <keep_apart_from id="dō-copper" />
+                <sentence
+                  s="【商：しょう】【品：ひん】に【金：きん】【属：ぞく】の【部：ぶ】【品：ひん】を【使：し】【用：よう】しています。"
+                  rom="Shōhin ni kinzoku no buhin o shiyō shite imasu."
+                  tr_en="(We) use metal parts in the product."
+                  tr_de="(Wir) verwenden Metallteile für das Produkt."
+                  lvl="n3"
+                  origin="Nihongo no Mori modified"
+                  href="https://youtu.be/XdPMnJfUJ_Y?si=2HBVaR1E_kYt6Pn1&amp;t=664"
+                />
+            </word>
+            <word
               w="【発：はっ】【行：こう】"
               rom="hakkō"
               tr_en="publication; issue"
@@ -393,17 +420,6 @@
               lvl="n3"
               category="news"
               id="hakkō-publication"
-            />
-            <word
-              w="【絶：ぜつ】【滅：めつ】"
-              rom="zetsumetsu"
-              tr_en="extinction; extermination; wiping out"
-              tr_de="Aussterben; Ausrottung; auslöschen"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
-              lvl="n3"
-              category="not-good"
-              id="zetsumetsu-extinction"
             />
             <word
               w="【熱：ねっ】【中：ちゅう】"
@@ -436,7 +452,12 @@
               lvl="n3"
               category="relationships"
               id="sonkei-honour"
-            />
+            >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/XdPMnJfUJ_Y?si=AQDWdeueaHOGM0Iy&t=261
+                    (example sentence is slightly confusing when translated)
+                -->
+            </word>
             <word
               w="【魅：み】【力：りょく】"
               rom="miryoku"
@@ -449,13 +470,22 @@
               w="【影：えい】【響：きょう】"
               rom="eikyō"
               tr_en="influence; having an effect on"
-              tr_de="Auswirklung; Beeinflussung"
+              tr_de="Einfluss; Beeinflussung; Auswirklung"
               hint_en="noun; suru verb"
               hint_de="Nomen; Suru-Verb"
               lvl="n3"
               id="eikyō-influence"
             >
                 <!-- phrase 影響を受ける (えいきょうをうける) - Be influenced (ChatGPT); compare to する -->
+                <sentence
+                  s="【友：とも】【達：だち】の【影：えい】【響：きょう】で、【日：に】【本：ほん】【語：ご】を【勉：べん】【強：きょう】し【始：はじ】めた。"
+                  rom="Tomodachi no eikyō de, Nihon-go o benkyō shi hajimeta."
+                  tr_en="Because of my friend's influence, I started studying Japanese."
+                  tr_de="Aufgrund des Einflusses meines Freundes habe ich angefangen, Japanisch zu studieren."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/N40z9sjwk84?si=4tNDUgeG9fKbVMRa&amp;t=120"
+                />
             </word>
             <word
               w="【帰：き】【宅：たく】"
@@ -467,7 +497,17 @@
               lvl="n3"
               category="transportation"
               id="kitaku-returninghome"
-            />
+            >
+                <sentence
+                  s="【息：むす】【子：こ】は【遅：おそ】い【時：じ】【間：かん】に【帰：き】【宅：たく】した。"
+                  rom="Musuko wa osoi jikan ni kitaku shita."
+                  tr_en="My son returned home late."
+                  tr_de="Mein Sohn ist spät nach Hause gekommen."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/2v8AWbCtZbA?si=kaeDYJ8UxPYImNGv&amp;t=378"
+                />
+            </word>
             <word
               w="【信：しん】【用：よう】"
               rom="shinyō"
@@ -508,6 +548,15 @@
                   lvl="n3"
                   origin="500mon N3 q5"
                 />
+                <sentence
+                  s="【友：ゆう】【人：じん】と【日：に】【本：ほん】へ【旅：りょ】【行：こう】に【行：い】く【予：よ】【定：てい】だ。"
+                  rom="Yūjin to Nihon e ryokō ni iku yotei da."
+                  tr_en="I plan to travel to Japan with a friend."
+                  tr_de="Ich plane, mit einem Freund nach Japan zu reisen."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/gv6Vp1c_vu8?si=rHwf6OGuHuv3KCYc&amp;t=536"
+                />
             </word>
             <word
               w="【感：かん】【謝：しゃ】"
@@ -531,6 +580,35 @@
                   lvl="n3"
                   origin="500mon N3 q9"
                 />
+                <phrase
+                  ph="【先：せん】【生：せい】に【感：かん】【謝：しゃ】の【気：き】【持：も】ちを【伝：つた】える"
+                  rom="sensei ni kansha no kimochi o tsutaeru"
+                  tr_en="to express the feeling of one's appreciation to the teacher"
+                  tr_de="dem Lehrer das Gefühl der Wertschätzung ausdrücken"
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/4TmSn3yoWCM?si=2DGkewJo6UJOpZZC&amp;t=195"
+                />
+            </word>
+            <word
+              w="【混：こん】【乱：らん】"
+              rom="konran"
+              tr_en="disorder; chaos; confusion"
+              tr_de="Unordnung; Chaos; Verwirrung"
+              hint_en="noun; suru verb"
+              hint_de="Nomen; Suru-Verb"
+              lvl="n3"
+              category="not-good"
+              id="konran-chaos"
+            >
+                <phrase
+                  ph="【混：こん】【乱：らん】を【招：まね】く"
+                  rom="konran o maneku"
+                  tr_en="to cause confusion"
+                  tr_de="Verwirrung stiften"
+                  lvl="n3"
+                  origin="ChatGPT"
+                />
             </word>
             <word
               w="【診：しん】【察：さつ】"
@@ -545,6 +623,15 @@
             >
                 <keep_apart_from id="kensa-examination" />
                 <keep_apart_from id="kenshin-healthcheckup" />
+                <sentence
+                  s="【診：しん】【察：さつ】の【結：けっ】【果：か】、【風邪：かぜ】だった。"
+                  rom="Shinsatsu no kekka, kaze datta."
+                  tr_en="The result of the medical examination was that I had a cold."
+                  tr_de="Das Resultat der ärztlichen Untersuchung war, dass ich erkältet war."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/2v8AWbCtZbA?si=cjLrRQnqUM7OamzK&amp;t=242"
+                />
             </word>
             <word
               w="【勢：いきお】い"
@@ -580,18 +667,6 @@
                 <keep_apart_from id="iki-breath" />
             </word>
             <word
-              w="【服：ふく】【装：そう】"
-              rom="fukusō"
-              tr_en="costume; garments; attire"
-              tr_de="Kostüm; Kleidung; Tracht"
-              lvl="n3"
-              category="fashion"
-              id="fukusō-costume"
-            >
-                <keep_apart_from id="fuku-clothes" />
-                <keep_apart_from id="ifuku-clothes" />
-            </word>
-            <word
               w="【承：しょう】【認：にん】"
               rom="shōnin"
               tr_en="consent; agreement; to approve"
@@ -614,7 +689,17 @@
               lvl="n3"
               category="health"
               id="shōjō-symptoms"
-            />
+            >
+                <phrase
+                  ph="【医：い】【者：しゃ】に【症：しょう】【状：じょう】を【説：せつ】【明：めい】する"
+                  rom="isha ni shōjō o setsumei suru"
+                  tr_en="to explain the symptoms to the doctor"
+                  tr_de="die Symptome dem Arzt erklären"
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/XdPMnJfUJ_Y?si=9mo69880C1TKHiSH&amp;t=305"
+                />
+            </word>
             <word
               w="【心：しん】【臓：ぞう】"
               rom="shinzō"
@@ -659,6 +744,20 @@
                 <see id="teitai-stagnation" type="antonym" />
             </word>
             <word
+              w="【損：そん】【害：がい】"
+              rom="songai"
+              tr_en="damage; injury; loss"
+              tr_de="Schaden; Verletzung; Verlust"
+              hint_en="noun; suru verb"
+              hint_de="Nomen; Suru-Verb"
+              lvl="n3"
+              category="not-good"
+              id="songai-damage"
+            >
+                <keep_apart_from id="kega-injury" />
+                <keep_apart_from id="gai-harm" />
+            </word>
+            <word
               w="【論：ろん】【争：そう】"
               rom="ronsō"
               tr_en="controversy; debate; argument"
@@ -691,6 +790,17 @@
               id="chūmoku-notice"
             />
             <word
+              w="【位：くらい】"
+              rom="kurai"
+              tr_en="throne; government position; social standing"
+              tr_de="Thron; Regierungsstelle; soziale Stellung"
+              lvl="n3"
+              category="government"
+              id="kurai-throne"
+            >
+                <!-- implicit see-also link to kurai-dark -->
+            </word>
+            <word
               w="【犯：はん】【罪：ざい】"
               rom="hanzai"
               tr_en="crime; offence"
@@ -699,18 +809,6 @@
               category="crime"
               id="hanzai-crime"
             />
-            <word
-              w="【収：しゅう】【入：にゅう】"
-              rom="shūnyū"
-              tr_en="income; revenue"
-              tr_de="Einkommen; Einnahmen"
-              lvl="n3"
-              category="business, finances"
-              id="shūnyū-income"
-            >
-                <keep_apart_from id="kyūryō-salary" />
-                <keep_apart_from id="chingin-wages" />
-            </word>
         </section>
     </unit>
 </vocabulary>

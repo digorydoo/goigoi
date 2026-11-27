@@ -214,19 +214,6 @@
                 />
             </word>
             <word
-              w="【年：とし】【寄：よ】り"
-              rom="toshiyori"
-              tr_en="elderly person; senior citizen"
-              tr_de="Rentner; ältere Person"
-              lvl="n4"
-              id="toshiyori-elderlyperson"
-              HIDDEN="true"
-              appearsIn="500mon q130"
-              rem="jisho has n3"
-            >
-                <keep_apart_from id="otoshiyori-elderlyperson" />
-            </word>
-            <word
               w="お【年：とし】【寄：よ】り"
               rom="o-toshiyori"
               tr_en="elderly person; senior citizen"
@@ -238,6 +225,7 @@
               rem="jisho has n3 for toshiyori"
             >
                 <keep_apart_from id="toshiyori-elderlyperson" />
+                <keep_together id="toshiyori-elderlyperson" />
                 <phrase
                   ph="お【年：とし】【寄：よ】りに【優：やさ】しくする"
                   rom="o-toshiyori ni yasashiku suru"
@@ -254,6 +242,23 @@
                   lvl="n4"
                   origin="500mon q130"
                 />
+            </word>
+            <word
+              w="【年：とし】【寄：よ】り"
+              rom="toshiyori"
+              tr_en="elderly person; senior citizen"
+              tr_de="Rentner; ältere Person"
+              lvl="n4"
+              id="toshiyori-elderlyperson"
+              HIDDEN="true"
+              appearsIn="500mon q130"
+              rem="jisho has n3"
+            >
+                <keep_apart_from id="otoshiyori-elderlyperson" />
+                <keep_together id="otoshiyori-elderlyperson" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/4qvXd0Mw20k?si=BrlQ_zAjotnFAP1m&t=133
+                -->
             </word>
             <word
               w="【会：かい】【話：わ】"
@@ -551,6 +556,9 @@
                 <keep_apart_from id="tsūyaku-interpretation" />
                 <keep_apart_from id="yaku-translation" />
                 <keep_apart_from id="yakusu-translate" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/CZDGufAlmfE?si=Y-Yoxi9uE4Zn6RRN&t=116
+                -->
                 <phrase
                   ph="【英：えい】【語：ご】から【日：に】【本：ほん】【語：ご】へ【翻：ほん】【訳：やく】する"
                   rom="eigo kara Nihon-go e honyaku suru"
@@ -698,6 +706,9 @@
               category="culture, top-words"
               id="futon-mattress"
             >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/XdPMnJfUJ_Y?si=ldZbo9E8vcFVmcRS&t=219
+                -->
                 <phrase
                   ph="【布：ふ】【団：とん】を【押：お】し【入：い】れから【出：だ】す"
                   rom="futon o oshiire kara dasu"
@@ -1121,6 +1132,7 @@
               appearsIn="GENKI2 p.165; GENKI2 L22"
               rem="jisho has n3"
             >
+                <keep_apart_from id="fuan-uneasy" />
                 <phrase
                   ph="【心：しん】【配：ぱい】しすぎる"
                   rom="shinpai shi-sugiru"
@@ -1356,6 +1368,9 @@
               category="time"
               id="hiruma-duringtheday"
             >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/4qvXd0Mw20k?si=7tXPmIuNM3BsHBSH&t=754
+                -->
                 <phrase
                   ph="【昼：ひる】【間：ま】に【寝：ね】る"
                   rom="hiruma ni neru"
@@ -1790,6 +1805,8 @@
               appearsIn="GENKI2 p.94"
               rem="jisho has n3"
             >
+                <keep_apart_from id="gomibako-trashcan" />
+                <keep_together id="gomibako-trashcan" />
                 <!-- appears in GENKI2 p.94 vocab section as ごみ -->
                 <phrase
                   ph="ゴミ【箱：ばこ】"
@@ -1797,7 +1814,8 @@
                   tr_en="trashcan"
                   tr_de="Mülleimer"
                   lvl="n4"
-                  origin="ChatGPT"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/2v8AWbCtZbA?si=Qpw50KnVb8fvc4WI&amp;t=458"
                   rem="jisho has nx"
                 />
                 <sentence
@@ -1809,6 +1827,18 @@
                   origin="self"
                   rem="verified with ChatGPT"
                 />
+            </word>
+            <word
+              w="ゴミ【箱：ばこ】"
+              rom="gomibako"
+              tr_en="trashcan"
+              lvl="n3"
+              id="gomibako-trashcan"
+              HIDDEN="true"
+              rem="jisho has nx"
+            >
+                <keep_apart_from id="gomi-trash" />
+                <keep_together id="gomi-trash" />
             </word>
             <word
               w="【周：まわ】り"

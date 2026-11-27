@@ -652,7 +652,7 @@ class VocabXmlParser {
         }
     }
 
-    private fun readAskAccept(root: Element, word: CompilerWord, phraseOrSentence: CompilerPhraseOrSentence) {
+    private fun readAskAccept(root: Element, phraseOrSentence: CompilerPhraseOrSentence) {
         val errorCtx = "<accept>"
 
         try {
@@ -665,10 +665,8 @@ class VocabXmlParser {
                 acceptable.isEmpty() -> throw ParsingFailed("Attribute w of <accept> must not be empty")
                 acceptable.contains('【') -> throw ParsingFailed("Attribute w of <accept> cannot have any furigana")
 
-                acceptable == word.primaryForm.raw ||
-                    acceptable == word.primaryForm.kana ||
-                    acceptable == word.primaryForm.kanji
-                -> throw ParsingFailed("Attribute w of <accept> must not be the same as the word itself")
+                // We allow that `acceptable` is the same as the word itself, because the word may appears differently
+                // inside the sentence or phrase. See examples of mōshikomi-application.
 
                 acceptable == phraseOrSentence.wordFormToAsk.raw ||
                     acceptable == phraseOrSentence.wordFormToAsk.kanji ||
@@ -758,7 +756,7 @@ class VocabXmlParser {
 
             forEachChild(root) { tag ->
                 when (tag.nodeName) {
-                    "ask" -> readWordFormToAsk(tag, word, phrase)
+                    "ask" -> readWordFormToAsk(tag, phrase)
                     else -> throw ParsingFailed("Tag not handled: <${tag.nodeName}>")
                 }
             }
@@ -837,7 +835,7 @@ class VocabXmlParser {
 
             forEachChild(root) { tag ->
                 when (tag.nodeName) {
-                    "ask" -> readWordFormToAsk(tag, word, sentence)
+                    "ask" -> readWordFormToAsk(tag, sentence)
                     else -> throw ParsingFailed("Tag not handled: <${tag.nodeName}>")
                 }
             }
@@ -846,7 +844,7 @@ class VocabXmlParser {
         }
     }
 
-    private fun readWordFormToAsk(root: Element, word: CompilerWord, phraseOrSentence: CompilerPhraseOrSentence) {
+    private fun readWordFormToAsk(root: Element, phraseOrSentence: CompilerPhraseOrSentence) {
         var errorCtx = "Word form"
 
         try {
@@ -903,7 +901,7 @@ class VocabXmlParser {
 
             forEachChild(root) { tag ->
                 when (tag.nodeName) {
-                    "accept" -> readAskAccept(tag, word, phraseOrSentence)
+                    "accept" -> readAskAccept(tag, phraseOrSentence)
                     else -> throw ParsingFailed("Tag not handled: <${tag.nodeName}>")
                 }
             }

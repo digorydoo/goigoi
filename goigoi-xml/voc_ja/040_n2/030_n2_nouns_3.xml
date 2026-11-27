@@ -18,62 +18,6 @@
     >
         <section>
             <word
-              w="【複：ふく】【数：すう】"
-              rom="fukusū"
-              tr_en="plural; multiple; several"
-              tr_de="Plural; Vielfaches; Mehreres"
-              lvl="n2"
-              id="fukusū-plural"
-            >
-                <sentence
-                  s="【日：に】【本：ほん】【語：ご】は【複：ふく】【数：すう】【形：けい】がないし、【文：ぶん】【法：ぽう】が【難：むずか】しくないですよ。"
-                  rom="Nihon-go wa fukusū-kei ga nai shi, bunpō ga muzukashikunai desu yo."
-                  tr_en="Japanese grammar is not difficult, (for instance) it has no plural forms."
-                  tr_de="Im Japanischen ist die Grammatik nicht schwer, (zum Beispiel) hat es keine Pluralform."
-                  lvl="n2"
-                  origin="Oxford p.137"
-                />
-            </word>
-            <word
-              w="【反：はん】【映：えい】"
-              rom="han'ei"
-              tr_en="reflection (of light, etc.); taking effect"
-              tr_de="Reflektion (von Licht, usw.); widerspiegeln; wirksam werden"
-              Langenscheidt="-"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
-              lvl="n2"
-              category="light, general"
-              id="hanei-reflect"
-            >
-                <sentence
-                  s="【価：か】【格：かく】は【需：じゅ】【要：よう】を【反：はん】【映：えい】する。"
-                  rom="Kakaku wa juyō o han'ei suru."
-                  tr_en="The price reflects the demand."
-                  tr_de="Der Preis spiegelt die Nachfrage wider."
-                  lvl="n2"
-                  origin="lib0"
-                />
-            </word>
-            <word
-              w="【園：えん】【芸：げい】"
-              rom="engei"
-              tr_en="horticulture; gardening"
-              tr_de="Gartenbau; Gartenkunst"
-              lvl="n2"
-              category="garden"
-              id="engei-gardening"
-            >
-                <sentence
-                  s="【父：ちち】は【園：えん】【芸：げい】の【基：き】【本：ほん】を【教：おし】えてくれた。"
-                  rom="Chichi wa engei no kihon o oshiete kureta."
-                  tr_en="My father taught me the basics of gardening."
-                  tr_de="Mein Vater hat mir die Grundlagen des Gartenbaus beigebracht."
-                  lvl="n2"
-                  origin="lib0"
-                />
-            </word>
-            <word
               w="【血：けつ】【液：えき】"
               rom="ketsueki"
               tr_en="blood"
@@ -166,6 +110,10 @@
               id="ōen-cheer"
               appearsIn="Dragon Ball 3, p.190"
             >
+                <!--
+                    appears in Nihongo no Mori N3 as 'cheer for'
+                    https://youtu.be/CZDGufAlmfE?si=3MGatjMwV8cwNWg1&t=269
+                -->
                 <phrase
                   ph="【大：おお】きな【声：こえ】で【応：おう】【援：えん】する"
                   rom="ōki na koe de ōen suru"
@@ -223,6 +171,8 @@
               category="health"
               id="memai-dizziness"
             >
+                <keep_apart_from id="memai-vertigo" />
+                <keep_together id="memai-vertigo" />
                 <sentence
                   s="めまいがします。"
                   rom="Memai ga shimasu."
@@ -231,6 +181,20 @@
                   lvl="n2"
                   origin="Langenscheidt p.204"
                 />
+            </word>
+            <word
+              w="【眩暈：めまい】"
+              hasCombinedReading="true"
+              rom="memai"
+              tr_en="dizziness; giddiness; vertigo"
+              usuallyInKana="true"
+              lvl="n2"
+              id="memai-vertigo"
+              HIDDEN="true"
+              rem="alternate kanji spelling"
+            >
+                <keep_apart_from id="memai-dizziness" />
+                <keep_together id="memai-dizziness" />
             </word>
             <word
               w="【彫：ちょう】【刻：こく】"
@@ -404,6 +368,30 @@
               appearsIn="Doraemon 13, p.115"
             />
             <word
+              w="【長：ちょう】【男：なん】"
+              rom="chōnan"
+              tr_en="eldest son; first-born son"
+              tr_de="ältester Sohn; erstgeborener Sohn"
+              lvl="n2"
+              category="family, people"
+              id="chōnan-eldestson"
+              appearsIn="500mon N3 q47"
+            >
+                <see id="jinan-2ndson" type="closely related" />
+                <see id="suekko-youngestchild" type="closely related" />
+            </word>
+            <word
+              w="【櫛：くし】"
+              rom="kushi"
+              tr_en="comb"
+              tr_de="Kamm"
+              lvl="n2"
+              category="fashion"
+              id="kushi-comb"
+            >
+                <see id="tokasu-comb" type="closely related" />
+            </word>
+            <word
               w="【俳：はい】【句：く】"
               rom="haiku"
               tr_en="very short form of Japanese poetry"
@@ -420,63 +408,19 @@
               lvl="n2"
               category="cooking"
               id="chōmiryō-seasoning"
-            />
-            <word
-              w="【迷：めい】【信：しん】"
-              rom="meishin"
-              tr_en="superstition"
-              tr_de="Aberglaube"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
-              lvl="n2"
-              id="meishin-superstition"
-              appearsIn="GENKI2 p.328"
-            />
-            <word
-              w="【塾：じゅく】"
-              rom="juku"
-              tr_en="private tutoring school; cram school"
-              tr_de="Privatschule; Förderschule"
-              lvl="n2"
-              id="juku-cramschool"
-              appearsIn="GENKI2 L22"
-              rem="jisho has n1"
-            />
-            <word
-              w="【紅：こう】【葉：よう】"
-              rom="kōyō"
-              tr_en="autumn colours; leaves changing colour"
-              tr_de="Herbstfarben; Herbstblätter"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
-              lvl="n2"
-              id="kōyō-autumncolours"
-              appearsIn="GENKI2 p.288"
-            />
-            <word
-              w="【休：きゅう】【講：こう】"
-              rom="kyūkō"
-              tr_en="cancellation (of a lecture, class)"
-              tr_de="Ausfall (einer Lektion)"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
-              lvl="n2"
-              category="education"
-              id="kyūkō-cancellation"
-              appearsIn="GENKI2 L23"
-            />
-            <word
-              w="【貧：びん】【乏：ぼう】"
-              rom="binbō"
-              tr_en="poverty"
-              tr_de="Armut"
-              lvl="n2"
-              category="government, finances"
-              id="binbō-poverty"
-              appearsIn="GENKI2 L22"
-              rem="jisho has n1"
             >
-                <keep_apart_from id="kyūbō-poverty" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/gv6Vp1c_vu8?si=ObcVkOUnq8P_vUuS&t=686
+                -->
+                <phrase
+                  ph="【鍋：なべ】に【調：ちょう】【味：み】【料：りょう】を【入：い】れる"
+                  rom="nabe ni chōmiryō o ireru"
+                  tr_en="to add seasoning to the pot"
+                  tr_de="Würze in den Topf hineingeben"
+                  lvl="n2"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/gv6Vp1c_vu8?si=ObcVkOUnq8P_vUuS&amp;t=686"
+                />
             </word>
             <word
               w="【部：ぶ】【下：か】"
@@ -516,6 +460,40 @@
                 />
             </word>
             <word
+              w="【通：つう】【勤：きん】"
+              rom="tsūkin"
+              tr_en="commuting (e.g. to work)"
+              tr_de="pendeln (z.B. zur Arbeit)"
+              hint_en="noun; suru verb"
+              hint_de="Nomen; Suru-Verb"
+              lvl="n2"
+              category="transportation"
+              id="tsūkin-commuting"
+              appearsIn="GENKI2 p.287"
+            >
+                <keep_apart_from id="kayou-commute" />
+                <keep_apart_from id="tsūgaku-commuting" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/XdPMnJfUJ_Y?si=t3yT6gvo-FY22-KY&t=462
+                -->
+                <!--
+                    車に代えて自転車で通勤する
+                    commute by bicycle instead of by car
+                    ChatGPT
+                -->
+            </word>
+            <word
+              w="【書：しょ】【道：どう】"
+              rom="shodō"
+              tr_en="calligraphy"
+              tr_de="Kalligraphie"
+              hint_en="lit. the Way of Writing"
+              hint_de="wörtl. der Weg des Schreibens"
+              lvl="n2"
+              category="arts"
+              id="shodō-calligraphy"
+            />
+            <word
               w="【絵：え】の【具：ぐ】"
               rom="enogu"
               tr_en="paint; colouring materials"
@@ -537,26 +515,6 @@
               id="kashidashi-lending"
             >
                 <!-- the verb is 貸し出す, which is nx -->
-            </word>
-            <word
-              w="【通：つう】【勤：きん】"
-              rom="tsūkin"
-              tr_en="commuting (e.g. to work)"
-              tr_de="pendeln (z.B. zur Arbeit)"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
-              lvl="n2"
-              category="transportation"
-              id="tsūkin-commuting"
-              appearsIn="GENKI2 p.287"
-            >
-                <keep_apart_from id="kayou-commute" />
-                <keep_apart_from id="tsūgaku-commuting" />
-                <!--
-                    車に代えて自転車で通勤する
-                    commute by bicycle instead of by car
-                    ChatGPT
-                -->
             </word>
             <word
               w="【片：かた】【道：みち】"
@@ -721,18 +679,6 @@
                 <see id="shareru-dressstylishly" type="verb" />
             </word>
             <word
-              w="【香：こう】【水：すい】"
-              rom="kōsui"
-              tr_en="perfume"
-              tr_de="Parfüm; Duft"
-              lvl="n2"
-              category="fashion"
-              id="kōsui-perfume"
-            >
-                <see id="kaori-fragrance" type="closely related" />
-                <keep_apart_from id="kaori-fragrance" />
-            </word>
-            <word
               w="【書：か】き【取：と】り"
               rom="kaki-tori"
               tr_en="dictation; transcription (of spoken material)"
@@ -767,6 +713,51 @@
               id="saji-spoon"
             >
                 <keep_apart_from id="supūn-spoon" />
+            </word>
+            <word
+              w="【送：そう】【料：りょう】"
+              rom="sōryō"
+              tr_en="carriage; shipping charge"
+              tr_de="Porto; Versandkosten; Transportkosten"
+              lvl="n2"
+              id="sōryō-carriage"
+              appearsIn="GENKI2 p.328"
+            />
+            <word
+              w="【迷：めい】【信：しん】"
+              rom="meishin"
+              tr_en="superstition"
+              tr_de="Aberglaube"
+              hint_en="noun; suru verb"
+              hint_de="Nomen; Suru-Verb"
+              lvl="n2"
+              id="meishin-superstition"
+              appearsIn="GENKI2 p.328"
+            />
+            <word
+              w="【休：きゅう】【講：こう】"
+              rom="kyūkō"
+              tr_en="cancellation (of a lecture, class)"
+              tr_de="Ausfall (einer Lektion)"
+              hint_en="noun; suru verb"
+              hint_de="Nomen; Suru-Verb"
+              lvl="n2"
+              category="education"
+              id="kyūkō-cancellation"
+              appearsIn="GENKI2 L23"
+            />
+            <word
+              w="【貧：びん】【乏：ぼう】"
+              rom="binbō"
+              tr_en="poverty"
+              tr_de="Armut"
+              lvl="n2"
+              category="government, finances"
+              id="binbō-poverty"
+              appearsIn="GENKI2 L22"
+              rem="jisho has n1"
+            >
+                <keep_apart_from id="kyūbō-poverty" />
             </word>
         </section>
     </unit>

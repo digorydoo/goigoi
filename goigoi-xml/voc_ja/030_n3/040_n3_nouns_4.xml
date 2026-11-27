@@ -13,45 +13,87 @@
       defaultHint_en="noun"
       defaultHint_de="Nomen"
       lvl="n3"
-      requiresSentences="false"
+      requiresSentences="true"
       requiresPhrases="false"
     >
         <section>
             <!-- unsorted -->
             <word
-              w="【人：にん】【間：げん】"
-              rom="ningen"
-              tr_en="human being"
-              tr_de="Mensch"
+              w="【本：ほん】【人：にん】"
+              rom="honnin"
+              tr_en="real person; in person"
+              tr_de="echte Person; persönlich"
+              studyInContext="preferred"
               lvl="n3"
               category="people"
-              id="ningen-human"
+              id="honnin-saidperson"
+              appearsIn="Doraemon 14, p.113"
             >
                 <phrase
-                  ph="【普：ふ】【通：つう】の【人：にん】【間：げん】"
-                  rom="futsū no ningen"
-                  tr_en="an ordinary man"
-                  tr_de="ein ganz gewöhnlicher Mensch"
+                  ph="【本：ほん】【人：にん】【確：かく】【認：にん】"
+                  rom="honnin kakunin"
+                  tr_en="identity verification (of a person)"
+                  tr_de="Identitätsprüfung (einer Person)"
+                  lvl="n3"
+                  origin="ChatGPT"
+                />
+                <sentence
+                  s="【彼：かれ】【本：ほん】【人：にん】がやってきた。"
+                  rom="Kare honnin ga yatte kita."
+                  tr_en="He came in person."
+                  tr_de="Er selbst kam persönlich."
+                  lvl="n3"
+                  origin="lib0"
+                />
+                <sentence
+                  s="【私：わたし】はその【女：じょ】【優：ゆう】【本：ほん】【人：にん】に【話：はな】しかけた。"
+                  rom="Watashi wa sono joyū honnin ni hanashi-kaketa."
+                  tr_en="I spoke to that actress herself."
+                  tr_de="Ich habe mit dieser Schauspielerin persönlich geredet."
+                  lvl="n3"
+                  origin="lib0"
+                />
+                <sentence
+                  s="【君：きみ】【本：ほん】【人：にん】が【行：い】かなければならないだろう。"
+                  rom="Kimi honnin ga ikanakereba naranai darō."
+                  tr_en="I suppose you'll have to go in person."
+                  tr_de="Du wirst wohl persönlich hingehen müssen, würde ich sagen."
+                  lvl="n3"
+                  origin="lib0"
+                />
+            </word>
+            <word
+              w="【勇：ゆう】【気：き】"
+              rom="yūki"
+              tr_en="courage"
+              tr_de="Mut"
+              lvl="n3"
+              category="mood"
+              id="yūki-courage"
+            >
+                <phrase
+                  ph="【川：かわ】を【泳：およ】いで【渡：わた】る【勇：ゆう】【気：き】"
+                  rom="kawa o oyoide wataru yūki"
+                  tr_en="the courage to swim across the river"
+                  tr_de="der Mut, den Fluss schwimmend zu überqueren"
                   lvl="n3"
                   origin="lib0"
                 />
                 <phrase
-                  ph="【人：にん】【間：げん】【性：せい】"
-                  rom="ningensei"
-                  tr_en="humanity; human nature"
-                  tr_de="Menschheit; die menschliche Natur"
+                  ph="【電：でん】【話：わ】する【勇：ゆう】【気：き】"
+                  rom="denwa suru yūki"
+                  tr_en="the courage to make a phone call"
+                  tr_de="der Mut per Telefon anzurufen"
                   lvl="n3"
                   origin="lib0"
-                  rem="jisho has nx"
                 />
                 <sentence
-                  s="【犬：いぬ】は【人：にん】【間：げん】にとって【最：さい】【高：こう】の【友：とも】です。"
-                  rom="Inu wa ningen ni totte saikō no tomo desu."
-                  tr_en="A dog is a human's best friend."
-                  tr_de="Der Hund ist des Menschen bester Freund."
+                  s="【君：きみ】は【勇：ゆう】【気：き】があるね。"
+                  rom="Kimi wa yūki ga aru ne."
+                  tr_en="You're very brave, aren't you?"
+                  tr_de="Du bist aber mutig!"
                   lvl="n3"
-                  origin="lib0 modified"
-                  rem="verified with ChatGPT; jisho has nx for ni totte"
+                  origin="lib0"
                 />
             </word>
             <word
@@ -186,6 +228,101 @@
                   lvl="n3"
                   origin="self"
                   rem="rephrases by ChatGPT; jisho has nx for hime"
+                />
+            </word>
+            <word
+              w="【粉：こな】"
+              rom="kona"
+              tr_en="flour; powder"
+              tr_de="Mehl; Pulver"
+              lvl="n3"
+              category="cooking"
+              id="kona-flour"
+            >
+                <keep_apart_from id="konagona-smallpieces" />
+                <keep_together id="konagona-smallpieces" />
+                <keep_apart_from id="funmatsu-powder" />
+                <phrase
+                  ph="【粉：こな】【雪：ゆき】"
+                  rom="kona-yuki"
+                  tr_en="powder snow"
+                  tr_de="Pulverschnee"
+                  lvl="n3"
+                  rem="jisho has nx"
+                />
+                <phrase
+                  ph="【粉：こな】【々：ごな】"
+                  rom="kona-gona"
+                  tr_en="in very small pieces"
+                  tr_de="in kleinen Stückchen"
+                  lvl="n3"
+                  origin="lib0"
+                  rem="jisho has n1"
+                />
+                <sentence
+                  s="【粉：こな】と【卵：たまご】【２：に】【個：こ】を【混：ま】ぜなさい。"
+                  rom="Kona to tamago ni-ko o mazenasai."
+                  tr_en="Mix the flour and the two eggs together."
+                  tr_de="Mische das Mehl und die zwei Eier zusammen."
+                  lvl="n3"
+                  origin="lib0"
+                  rem="verified with ChatGPT; also possible: 卵を２個、粉と混ぜなさい"
+                />
+                <sentence
+                  s="【瓶：びん】は【粉：こな】【々：ごな】に【割：わ】れた。"
+                  rom="Bin wa kona-gona ni wareta."
+                  tr_en="The bottle broke to pieces."
+                  tr_de="Die Flasche zerbrach in Stücke."
+                  lvl="n3"
+                  origin="lib0"
+                />
+            </word>
+            <word
+              w="【粉：こな】【々：ごな】"
+              rom="kona-gona"
+              tr_en="in very small pieces"
+              lvl="n3"
+              id="konagona-smallpieces"
+              rem="jisho has n1; is now a phrase of kona"
+              HIDDEN="true"
+            >
+                <keep_apart_from id="kona-flour" />
+                <keep_together id="kona-flour" />
+            </word>
+            <word
+              w="【人：にん】【間：げん】"
+              rom="ningen"
+              tr_en="human being"
+              tr_de="Mensch"
+              lvl="n3"
+              category="people"
+              id="ningen-human"
+            >
+                <phrase
+                  ph="【普：ふ】【通：つう】の【人：にん】【間：げん】"
+                  rom="futsū no ningen"
+                  tr_en="an ordinary man"
+                  tr_de="ein ganz gewöhnlicher Mensch"
+                  lvl="n3"
+                  origin="lib0"
+                />
+                <phrase
+                  ph="【人：にん】【間：げん】【性：せい】"
+                  rom="ningensei"
+                  tr_en="humanity; human nature"
+                  tr_de="Menschheit; die menschliche Natur"
+                  lvl="n3"
+                  origin="lib0"
+                  rem="jisho has nx"
+                />
+                <sentence
+                  s="【犬：いぬ】は【人：にん】【間：げん】にとって【最：さい】【高：こう】の【友：とも】です。"
+                  rom="Inu wa ningen ni totte saikō no tomo desu."
+                  tr_en="A dog is a human's best friend."
+                  tr_de="Der Hund ist des Menschen bester Freund."
+                  lvl="n3"
+                  origin="lib0 modified"
+                  rem="verified with ChatGPT; jisho has nx for ni totte"
                 />
             </word>
             <word
@@ -447,6 +584,9 @@
               category="health"
               id="kanja-patient"
             >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/a2aPcydAzv8?si=8f-0kzhAV4PzWTlX&t=687
+                -->
                 <phrase
                   ph="【気：き】が【短：みじか】い【患：かん】【者：じゃ】"
                   rom="ki ga mijikai kanja"
@@ -501,6 +641,9 @@
               id="shujutsu-surgery"
             >
                 <keep_apart_from id="geka-surgery" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/2v8AWbCtZbA?si=ZCAkSgJjMG3bzHVs&t=90
+                -->
                 <phrase
                   ph="【手：しゅ】【術：じゅつ】を【行：おこな】う"
                   rom="shujutsu o okonau"
@@ -536,6 +679,10 @@
               category="health"
               id="kenkō-health"
             >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/N40z9sjwk84?si=1zIDLwKBf2JwIAYf&t=512
+                    followed by kenkō shindan: medical checkup
+                -->
                 <phrase
                   ph="【健：けん】【康：こう】【保：ほ】【険：けん】"
                   rom="kenkō hoken"
@@ -861,6 +1008,9 @@
                 <keep_apart_from id="tanomu-request" />
                 <keep_apart_from id="meijiru-command" />
                 <keep_apart_from id="seikyū-claim" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/4qvXd0Mw20k?si=FwUaCCv7soYv4W8Q&t=515
+                -->
                 <phrase
                   ph="【料：りょう】【理：り】を【注：ちゅう】【文：もん】する"
                   rom="ryōri o chūmon suru"
@@ -891,12 +1041,13 @@
               tr_en="breakfast"
               tr_de="Frühstück"
               lvl="n3"
-              category="gastronomy"
+              category="gastronomy, cooking"
               id="chōshoku-breakfast"
               rem="jisho has nx"
             >
                 <see id="chūshoku-lunch" type="closely related" />
                 <keep_together id="chūshoku-lunch" />
+                <keep_together id="yūshoku-dinner" />
                 <keep_apart_from id="asagohan-breakfast" />
                 <sentence
                   s="【家：いえ】で【朝：ちょう】【食：しょく】を【食：た】べる。"
@@ -919,6 +1070,7 @@
             >
                 <see id="chōshoku-breakfast" type="closely related" />
                 <keep_together id="chōshoku-breakfast" />
+                <keep_together id="yūshoku-dinner" />
                 <keep_apart_from id="hirugohan-lunch" />
                 <keep_apart_from id="gohan-meal" />
                 <keep_apart_from id="meshi-meal" />
@@ -956,8 +1108,11 @@
               tr_en="evening meal; dinner"
               tr_de="Abendessen; Abendbrot"
               lvl="n3"
+              category="gastronomy, cooking"
               id="yūshoku-dinner"
             >
+                <keep_together id="chōshoku-breakfast" />
+                <keep_together id="chūshoku-lunch" />
                 <keep_apart_from id="yūhan-supper" />
                 <keep_apart_from id="bangohan-dinner" />
                 <sentence
@@ -1280,6 +1435,9 @@
                 <keep_apart_from id="kion-airtemperature" />
                 <keep_apart_from id="ondo-temperature" />
                 <keep_apart_from id="netsu-fever" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/4qvXd0Mw20k?si=rL0h-bHkgu5eO9yb&t=626
+                -->
                 <phrase
                   ph="【高：たか】い【体：たい】【温：おん】"
                   rom="takai taion"
@@ -1366,7 +1524,7 @@
             <word
               w="【食：しょく】【料：りょう】"
               rom="shokuryō"
-              tr_en="food"
+              tr_en="food supplies"
               tr_de="Esswaren"
               lvl="n3"
               category="food"
@@ -1562,6 +1720,9 @@
               appearsIn="GENKI2 Workbook p.21"
               rem="jisho has n2"
             >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/N40z9sjwk84?si=GThHTXPag9XugLge&t=314
+                -->
                 <phrase
                   ph="【楽：がっ】【器：き】を【演：えん】【奏：そう】する"
                   rom="gakki o ensō suru"
@@ -1700,108 +1861,6 @@
                   lvl="n3"
                   origin="lib0 modified"
                   rem="verified with ChatGPT"
-                />
-            </word>
-            <word
-              w="【胸：むね】"
-              rom="mune"
-              tr_en="chest; breast"
-              tr_de="Brust"
-              lvl="n3"
-              category="body"
-              id="mune-chest"
-            >
-                <phrase
-                  ph="【胸：むね】の【痛：いた】み"
-                  rom="mune no itami"
-                  tr_en="chest pain"
-                  tr_de="Schmerzen in der Brust"
-                  lvl="n3"
-                  origin="lib0"
-                />
-                <phrase
-                  ph="【胸：むね】を【張：は】る"
-                  rom="mune o haru"
-                  tr_en="to hold one's head high; to be proud"
-                  tr_de="die Brust herausstrecken; stolz sein"
-                  lvl="n3"
-                  origin="lib0"
-                  rem="verified with ChatGPT"
-                />
-                <sentence
-                  s="【喜：よろこ】びで【胸：むね】がいっぱいになった。"
-                  rom="Yorokobi de mune ga ippai ni natta."
-                  tr_en="My heart became filled with joy."
-                  tr_de="Mein Herz füllte sich mit Freude."
-                  lvl="n3"
-                  origin="lib0 modified"
-                  rem="verified with ChatGPT"
-                />
-                <sentence
-                  s="【試：し】【験：けん】に【合：ごう】【格：かく】して、【胸：むね】を【張：は】って【家：いえ】に【帰：かえ】った。"
-                  rom="Shiken ni gōkaku shite, mune o hatte ie ni kaetta."
-                  tr_en="I passed the exam, and went home with pride."
-                  tr_de="Ich bestand die Prüfung und ging ganz stolz nach Hause."
-                  lvl="n3"
-                  origin="ChatGPT"
-                />
-            </word>
-            <word
-              w="【筋：きん】【肉：にく】"
-              rom="kinniku"
-              tr_en="muscle"
-              tr_de="Muskel"
-              lvl="n3"
-              category="body"
-              id="kinniku-muscle"
-            >
-                <phrase
-                  ph="【筋：きん】【肉：にく】【質：しつ】の【腕：うで】"
-                  rom="kinniku-shitsu no ude"
-                  tr_en="muscular arms"
-                  tr_de="muskulöse Arme"
-                  lvl="n3"
-                  origin="jpod101 audio"
-                  rem="verified with ChatGPT; 筋肉的な腕 would not be quite right"
-                />
-                <sentence
-                  s="【運：うん】【動：どう】【不：ぶ】【足：そく】で【筋：きん】【肉：にく】が【弱：よわ】くなった。"
-                  rom="Undōbusoku de kinniku ga yowaku natta."
-                  tr_en="My muscules have weakened from lack of exercise."
-                  tr_de="Wegen ungenügendem Training sind meine Muskeln schwach geworden."
-                  lvl="n3"
-                  origin="lib0"
-                  rem="verified with ChatGPT that it's indeed pronounced busoku here, not fusoku."
-                />
-            </word>
-            <word
-              w="【農：のう】【民：みん】"
-              rom="nōmin"
-              tr_en="farmer; peasant"
-              tr_de="Bauer"
-              lvl="n3"
-              category="occupations, countryside"
-              id="nōmin-farmer"
-            >
-                <keep_apart_from id="nōka-farmhouse" />
-                <!--
-                  ChatGPT says 農民 is old-fashioned; nowadays 農家の人 is more common
-                -->
-                <phrase
-                  ph="【貧：まず】しい【農：のう】【民：みん】"
-                  rom="mazushii nōmin"
-                  tr_en="a poor peasant"
-                  tr_de="ein armer Bauer"
-                  lvl="n3"
-                  origin="lib0"
-                />
-                <sentence
-                  s="【農：のう】【民：みん】は【作：さく】【物：もつ】を【作：つく】る。"
-                  rom="Nōmin wa sakumotsu o tsukuru."
-                  tr_en="Farmers produce crops."
-                  tr_de="Bauern produzieren landwirtschaftliche Produkte."
-                  lvl="n3"
-                  origin="lib0"
                 />
             </word>
         </section>

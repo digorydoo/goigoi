@@ -26,6 +26,9 @@
               id="izen-ago"
             >
                 <keep_apart_from id="irai-since" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/CZDGufAlmfE?si=QKvfhx3-cNIt3uz7&t=388
+                -->
                 <phrase
                   ph="【以：い】【前：ぜん】と【比：くら】べて"
                   rom="izen to kurabete"
@@ -93,7 +96,11 @@
               lvl="n3"
               HIDDEN="true"
               id="hitorihitori-each"
-            />
+            >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/gv6Vp1c_vu8?si=sVUZPQya8NDndKob&t=609
+                -->
+            </word>
             <word
               w="【当：とう】【時：じ】"
               rom="tōji"
@@ -111,7 +118,11 @@
               lvl="n3"
               id="zentai-whole"
               HIDDEN="true"
-            />
+            >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/4TmSn3yoWCM?si=Bf6p4cYrwM83yDXn&t=33
+                -->
+            </word>
             <word
               w="【今：こん】【後：ご】"
               rom="kongo"
@@ -120,7 +131,11 @@
               lvl="n3"
               id="kongo-hereafter"
               HIDDEN="true"
-            />
+            >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/CZDGufAlmfE?si=BBSmUChCV1Yc05z2&t=629
+                -->
+            </word>
             <word
               w="【瞬：しゅん】【間：かん】"
               rom="shunkan"
@@ -144,6 +159,45 @@
             </word>
 
             <!-- not clearly a noun -->
+            <word
+              w="【人：ひと】【々：びと】"
+              rom="hito-bito"
+              tr_en="people; each person"
+              tr_de="die Menschen; jede Person"
+              lvl="n3"
+              category="people"
+              id="hitobito-eachperson"
+              rem="jisho has nx"
+            >
+                <keep_apart_from id="hito-man" />
+                <keep_apart_from id="kata-way" rem="can also mean person" />
+                <keep_apart_from id="katagata-people" />
+                <phrase
+                  ph="【苦：くる】しんでいる【人：ひと】【々：びと】を【助：たす】ける"
+                  rom="kurushinde iru hito-bito o tasukeru"
+                  tr_en="to help each person who is suffering"
+                  tr_de="einem jeden leidenden Menschen helfen"
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/gv6Vp1c_vu8?si=G8jB4TLIkM-m_46b&amp;t=487"
+                />
+                <sentence
+                  s="【人：ひと】【々：びと】は【村：むら】に【住：す】んでいた。"
+                  rom="Hito-bito wa mura ni sunde ita."
+                  tr_en="People lived in villages."
+                  tr_de="Die Menschen lebten in Dörfern."
+                  lvl="n3"
+                  origin="lib0"
+                />
+                <sentence
+                  s="【多：おお】くの【人：ひと】【々：びと】が【工：こう】【業：ぎょう】【都：と】【市：し】で【働：はたら】いている。"
+                  rom="Ōku no hito-bito ga kōgyō-toshi de hataraite iru."
+                  tr_en="Many people work in industrial towns."
+                  tr_de="Viele Leute arbeiten in Industriestädten."
+                  lvl="n3"
+                  origin="lib0"
+                />
+            </word>
             <word
               w="【頂：ちょう】【戴：だい】"
               rom="chōdai"
@@ -189,6 +243,9 @@
               id="kaigai-foreign"
             >
                 <keep_apart_from id="gaikoku-foreigncountry" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/2v8AWbCtZbA?si=UkLc_z3gKWjUHj_3&t=129
+                -->
                 <phrase
                   ph="【海：かい】【外：がい】【旅：りょ】【行：こう】"
                   rom="kaigai ryokō"
@@ -233,6 +290,15 @@
                   lvl="n3"
                   origin="lib0"
                 />
+                <sentence
+                  s="クラスの【全：ぜん】【員：いん】が【試：し】【験：けん】に【合：ごう】【格：かく】した。"
+                  rom="Kurasu no zen'in ga shiken ni gōkaku shita."
+                  tr_en="Everyone in the class passed the exam."
+                  tr_de="Die ganze Klasse hat die Prüfung bestanden."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/4TmSn3yoWCM?si=in-mMXsL7LZ72KbL&amp;t=48"
+                />
             </word>
             <word
               w="【一：いっ】【種：しゅ】"
@@ -252,6 +318,122 @@
                   lvl="n3"
                   origin="ChatGPT"
                 -->
+            </word>
+            <word
+              w="【最：さい】【大：だい】"
+              rom="saidai"
+              tr_en="biggest; greatest; maximum"
+              tr_de="grösste(r); grösstes; Maximum"
+              lvl="n3"
+              id="saidai-maximum"
+              rem="jisho has nx"
+            >
+                <keep_together id="saishō-minimum" />
+                <sentence
+                  s="この【車：くるま】に【乗：の】れる【最：さい】【大：だい】の【人：にん】【数：ずう】は【８：はち】【名：めい】です。"
+                  rom="Kono kuruma ni noreru saidai no ninzū wa hachi-mei desu."
+                  tr_en="The maximum number of people this car can carry is eight."
+                  tr_de="Die maximale Anzahl Leute, die in diesem Auto fahren können, ist acht."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/4TmSn3yoWCM?si=Wv3KfAwTKL9_Npaf&amp;t=219"
+                />
+            </word>
+            <word
+              w="【最：さい】【小：しょう】"
+              rom="saishō"
+              tr_en="smallest; least; minimum"
+              tr_de="kleinste(r); geringstes; Minimum"
+              lvl="n3"
+              id="saishō-minimum"
+              rem="jisho has nx"
+            >
+                <keep_together id="saidai-maximum" />
+                <sentence
+                  s="【店：みせ】を【予：よ】【約：やく】できる【最：さい】【小：しょう】の【人：にん】【数：ずう】は【５：ご】【人：にん】です。"
+                  rom="Mise o yoyaku dekiru saishō no ninzū wa go-nin desu."
+                  tr_en="The minimum number of people required to make a reservation is five people."
+                  tr_de="Die Mindestanzahl an Personen für eine Reservierung beträgt 5."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/4TmSn3yoWCM?si=Ut4hkRjTA7w1WjAS&amp;t=222"
+                />
+            </word>
+            <word
+              w="【最：さい】【新：しん】"
+              rom="saishin"
+              tr_en="newest; latest"
+              tr_de="neuste(r); neustes"
+              lvl="n3"
+              id="saishin-newest"
+              rem="jisho has nx"
+            >
+                <phrase
+                  ph="【最：さい】【新：しん】のパソコンを【買：か】う"
+                  rom="saishin no pasokon o kau"
+                  tr_en="to buy the latest computer"
+                  tr_de="den neusten Computer kaufen"
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/4TmSn3yoWCM?si=SBc_ZjokvkjylGvx&amp;t=232"
+                />
+            </word>
+            <word
+              w="【内：うち】【側：がわ】"
+              rom="uchigawa"
+              tr_en="inside; interior; inner part"
+              tr_de="Innenseite; Innenraum; innerer Teil"
+              lvl="n3"
+              id="uchigawa-inside"
+              rem="jisho has nx"
+            >
+                <sentence
+                  s="かばんの【内：うち】【側：がわ】にポケットがある。"
+                  rom="Kaban no uchigawa ni poketto ga aru."
+                  tr_en="There is a pocket inside the bag."
+                  tr_de="Im Innern der Tasche hat es ein Fach."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/4TmSn3yoWCM?si=KnARvHCqn4j1MvnC&amp;t=265"
+                />
+            </word>
+            <word
+              w="【室：しつ】【内：ない】"
+              rom="shitsunai"
+              tr_en="indoors; inside the room"
+              tr_de="drinnen (im Haus); im Raum"
+              lvl="n3"
+              id="shitsunai-indoors"
+              rem="jisho has nx"
+            >
+                <sentence
+                  s="【雨：あめ】の【日：ひ】は【室：しつ】【内：ない】で【遊：あそ】びましょう。"
+                  rom="Ame no hi wa shitsunai de asobimashō."
+                  tr_en="On rainy days, let's hang out indoors."
+                  tr_de="An regnerischen Tagen hängen wir lieber drinnen ab."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/4TmSn3yoWCM?si=ZQC5qlHTUaFUKGQ1&amp;t=273"
+                />
+            </word>
+            <word
+              w="【国：こく】【内：ない】"
+              rom="kokunai"
+              tr_en="within the country; domestic"
+              tr_de="innerhalb des Landes; inländisch"
+              lvl="n3"
+              id="kokunai-domestic"
+              rem="jisho has nx"
+            >
+                <sentence
+                  s="【夏：なつ】【休：やす】みは【国：こく】【内：ない】で【過：す】ごす。"
+                  rom="Natsu-yasumi wa kokunai de sugosu."
+                  tr_en="I am going to spend my summer vacation within the country."
+                  tr_de="Ich werde meine Sommerferien innerhalb des Landes verbringen."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/4TmSn3yoWCM?si=Ix-OayNMe3RsKZ0R&amp;t=280"
+                />
             </word>
             <word
               w="【以：い】【来：らい】"
@@ -317,8 +499,8 @@
             <word
               w="【全：ぜん】【国：こく】"
               rom="zenkoku"
-              tr_en="the whole country"
-              tr_de="das ganze Land"
+              tr_en="the whole country; nationwide"
+              tr_de="das ganze Land; landesweit"
               hint_en="noun"
               hint_de="Nomen"
               lvl="n3"
@@ -326,6 +508,15 @@
               id="zenkoku-wholecountry"
             >
                 <keep_apart_from id="kokumin-citizen" rem="ambiguity in phrases" />
+                <sentence
+                  s="この【商：しょう】【品：ひん】は【全：ぜん】【国：こく】で【買：か】うことができます。"
+                  rom="Kono shōhin wa zenkoku de kau koto ga dekimasu."
+                  tr_en="This product can be bought nationwide."
+                  tr_de="Dieses Produkt kann man im ganzen Land kaufen."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/4TmSn3yoWCM?si=zh4XfTsoegVNBOmN&amp;t=55"
+                />
             </word>
             <word
               w="【都：と】【市：し】"
@@ -349,7 +540,12 @@
               id="ippan-general"
               rem="ippanteki is a na-adjective"
               HIDDEN="true"
-            />
+            >
+                <!--
+                    appears in Nihongo no Mori N3 as ippan-teki na
+                    https://youtu.be/gv6Vp1c_vu8?si=sjsOKCGtFSxT5GxD&t=600
+                -->
+            </word>
             <word
               w="【普：ふ】【段：だん】"
               rom="fudan"
@@ -360,7 +556,12 @@
               lvl="n3"
               id="fudan-usual"
               HIDDEN="true"
-            />
+            >
+                <keep_apart_from id="taitei-usually" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/CZDGufAlmfE?si=isxVfFY2AOlcZMmi&t=178
+                -->
+            </word>
             <word
               w="【恩：おん】"
               rom="on"
@@ -664,6 +865,123 @@
                 />
             </word>
             <word
+              w="【気：き】【味：み】"
+              rom="kimi"
+              tr_en="sensation; feeling; tendency"
+              tr_de="Gespür; Gefühl; Tendenz"
+              hint_en="factual, e.g. in a medical context"
+              hint_de="sachlich, z.B. in einem medizinischen Kontext"
+              studyInContext="required"
+              lvl="n3"
+              category="mood"
+              id="kimi-feeling"
+              HIDDEN="true"
+            >
+                <!--
+                    Acc. to ChatGPT, 気味・きみ as a noun of its own is uncommon nowadays.
+                    It is usually used as a suffix and pronounced as 〜ぎみ and is used to indicate a slight tendency or
+                    feeling of something.
+                -->
+                <keep_apart_from id="ki-mood" />
+                <keep_apart_from id="kibun-feeling" />
+                <keep_apart_from id="kanjō-emotion" />
+                <keep_apart_from id="kanji-feeling" />
+                <keep_apart_from id="kimochi-sensation" />
+                <keep_apart_from id="kigen-temper" />
+                <keep_apart_from id="kankaku-sense" />
+                <keep_apart_from id="kokochi-feeling" />
+                <!--
+                    s="最近ちょっと風邪気味なんです。"
+                    rom="Saikin chotto kazegimi nan desu."
+                    origin="ChatGPT"
+                -->
+            </word>
+            <word
+              w="【曲：きょく】"
+              rom="kyoku"
+              tr_en="composition; piece of music; song"
+              tr_de="Komposition; Musikstück; Lied"
+              hint_en="noun; suffix"
+              hint_de="Nomen; Suffix"
+              lvl="n3"
+              id="kyoku-composition"
+              rem="jisho has n1"
+              HIDDEN="true"
+            >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/2v8AWbCtZbA?si=cvMoaKYXYsxZz-8_&t=301
+                    followed by gakkyoku: musical piece (nx)
+                -->
+                <!-- カラオケの曲 - Karaoke song (ChatGPT) -->
+                <!-- カラオケで有名な歌手の曲を歌った - I sang a famous singer's song at karaoke (ChatGPT) -->
+            </word>
+            <word
+              w="【次：し】【第：だい】"
+              rom="shidai"
+              tr_en="depending on; as soon as; immediately (upon); in accordance with; order; program; programme; precedence; circumstances; course of events; reason"
+              hint_en="noun; suffix"
+              lvl="n3"
+              HIDDEN="true"
+            >
+                <!--
+                    appears in Nihongo no Mori N3 as 'gradually'
+                    https://youtu.be/N40z9sjwk84?si=EdEdHm4SYVrRxa1o&t=162
+                -->
+            </word>
+            <word
+              w="【表：ひょう】"
+              rom="hyō"
+              tr_en="table; chart; list; memorial to an emperor"
+              hint_en="noun; suffix"
+              lvl="n3"
+              id="hyō-table"
+              HIDDEN="true"
+            >
+                <!--
+                    appears in Nihongo no Mori N3 as 'data table'
+                    https://youtu.be/N40z9sjwk84?si=9gT8Z_KfQs2IsXaB&t=73
+                -->
+            </word>
+            <word
+              w="【空：から】"
+              rom="kara"
+              tr_en="emptiness; being empty; not carrying anything; unburdened; empty-handed; dishonoured (bill, promise, etc.); false; no-show (reservation); put-on (cheeriness, courage, etc.); empty (compliments); insincere; Sky"
+              hint_en="noun; prefix"
+              lvl="n3"
+              id="kara-empty"
+              HIDDEN="true"
+            >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/N40z9sjwk84?si=65YcvAo0JhkaA0ZG&t=61
+                -->
+            </word>
+            <word
+              w="【中：ちゅう】【心：しん】"
+              rom="chūshin"
+              tr_en="centre; core; focus"
+              hint_en="noun; suffix"
+              lvl="n3"
+              HIDDEN="true"
+            >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/4TmSn3yoWCM?si=uz2HEinSXR9Sl13V&t=112
+                -->
+            </word>
+            <word
+              w="【番：ばん】"
+              rom="ban"
+              tr_en="number (in a series); (one's) turn; watch; guard; lookout; rank; standing; position; bout; match; pieces (in a collection)"
+              hint_en="noun; suffix"
+              lvl="n3"
+              id="ban-number"
+              HIDDEN="true"
+            >
+                <!--
+                    appears in Nihongo no Mori N3 as 'turn'
+                    https://youtu.be/4qvXd0Mw20k?si=Gdq4o3OuqNqHAhde&t=299
+                -->
+            </word>
+            <word
               w="【法：ほう】"
               rom="hō"
               tr_en="law; principle; method"
@@ -776,8 +1094,8 @@
               w="【案：あん】"
               rom="an"
               tr_en="idea; proposal; suggestion"
-              hint_en="suffix"
-              hint_de="Suffix"
+              hint_en="noun; suffix"
+              hint_de="Nomen; Suffix"
               lvl="n3"
               id="an-idea"
               HIDDEN="true"
@@ -785,6 +1103,10 @@
                 <keep_apart_from id="shisō-idea" />
                 <keep_apart_from id="aidea-idea" />
                 <keep_apart_from id="hassō-idea" />
+                <!--
+                    appears in Nihongo no Mori N3 as noun, not suffix
+                    https://youtu.be/N40z9sjwk84?si=zxrN-6vWNE3hxVc1&t=127
+                -->
             </word>
             <word
               w="【組：くみ】"
@@ -910,7 +1232,20 @@
               tr_de="hauptsächlich; in erster Linie"
               lvl="n3"
               id="omoni-mainly"
-            />
+            >
+                <keep_apart_from id="taitei-usually" />
+                <keep_apart_from id="daitai-mostly" />
+                <keep_apart_from id="shuyō-main" />
+                <sentence
+                  s="【主：おも】にアジアに【輸：ゆ】【出：しゅつ】しています。"
+                  rom="Omo ni Ajia ni yushutsu shite imasu."
+                  tr_en="(We) mainly export to Asia."
+                  tr_de="(Wir) exportieren hauptsächlich nach Asien."
+                  lvl="n3"
+                  origin="Nihongo no Mori modified"
+                  href="https://youtu.be/N40z9sjwk84?si=RKCIHA_3OFq7IHXV&amp;t=239"
+                />
+            </word>
 
             <!-- pre-noun adjectival -->
             <word
@@ -1052,6 +1387,18 @@
               rem="jisho has n1"
             />
             <word
+              w="【彼：かれ】ら"
+              rom="karera"
+              tr_en="they; them"
+              hint_en="pronoun"
+              lvl="n3"
+              HIDDEN="true"
+            >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/a2aPcydAzv8?si=e8OmdRGs1Ivw7J1u&t=251
+                -->
+            </word>
+            <word
               w="お【前：まえ】"
               rom="o-mae"
               tr_en="you"
@@ -1162,7 +1509,17 @@
               tr_de="andererseits"
               lvl="n3"
               id="ippō-ontheotherhand"
-            />
+            >
+                <sentence
+                  s="【良：よ】い【結：けっ】【果：か】が【出：で】た。【一：いっ】【方：ぽう】で【問：もん】【題：だい】もある。"
+                  rom="Yoi kekka ga deta. Ippō de mondai mo aru."
+                  tr_en="Good results came out. On the other hand, there are also problems."
+                  tr_de="Ein gutes Resultat ist herausgekommen. Andererseits gibt es aber auch Probleme."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/gv6Vp1c_vu8?si=GE-h94P7zrUpoCbm&amp;t=567"
+                />
+            </word>
             <word
               w="【或：ある】いは"
               rom="arui wa"
@@ -1318,6 +1675,20 @@
               id="tondemonai-absurd"
             />
             <word
+              w="その【上：うえ】"
+              rom="sono ue"
+              tr_en="in addition; furthermore; above (which); on top of (which)"
+              hint_en="conjunction; adverbial noun"
+              lvl="n3"
+              id="sonoue-furthermore"
+              rem="jisho has n2"
+              HIDDEN="true"
+            >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/4qvXd0Mw20k?si=hK-r5lZerrc60Ck6&t=99
+                -->
+            </word>
+            <word
               w="【御：お】【目：め】【出：で】【度：と】う"
               rom="o-medetou"
               tr_en="congratulations"
@@ -1408,6 +1779,9 @@
                 <keep_apart_from id="mōshiageru-tell" />
                 <keep_apart_from id="hanashiau-discuss" />
                 <keep_apart_from id="kataru-recite" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/N40z9sjwk84?si=pfgrN5vQ58y_t3Ba&t=647
+                -->
             </word>
             <word
               w="いらっしゃい"

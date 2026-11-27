@@ -18,35 +18,6 @@
         <section>
             <!-- unsorted -->
             <word
-              w="【潰：つぶ】れる"
-              rom="tsubureru"
-              tr_en="to be crushed; to be smashed; to go bankrupt"
-              tr_de="zerquetscht werden; Bankrott gehen"
-              Langenscheidt="zerquetscht werden; Bankrott gehen"
-              hint_en="v.i."
-              lvl="n2"
-              category="general, finances"
-              id="tsubureru-collapse"
-              appearsIn="500mon N3 q44"
-            >
-                <phrase
-                  ph="【箱：はこ】が【潰：つぶ】れる"
-                  rom="hako ga tsubureru"
-                  tr_en="a box is crushed"
-                  tr_de="eine Schachtel wird zerquetscht"
-                  lvl="n2"
-                  origin="500mon N3 q44"
-                />
-                <phrase
-                  ph="【家：いえ】が【潰：つぶ】れる"
-                  rom="ie ga tsubureru"
-                  tr_en="a house collapses"
-                  tr_de="ein Haus fällt in sich zusammen"
-                  lvl="n2"
-                  origin="500mon N3 q44"
-                />
-            </word>
-            <word
               w="【増：ふ】やす"
               rom="fuyasu"
               tr_en="to increase sth; to augment sth."
@@ -60,6 +31,10 @@
                 <see id="fueru-increase" type="v.i." />
                 <keep_apart_from id="masu-grow" />
                 <keep_apart_from id="fueru-increase" />
+                <keep_apart_from id="zōka-increase" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/a2aPcydAzv8?si=qoiRKRqACNFFZ37o&t=217
+                -->
             </word>
             <word
               w="【配：くば】る"
@@ -73,9 +48,12 @@
             >
                 <keep_apart_from id="okuru-give" />
                 <!--
-                人気を高めるために、農夫は人々にリンゴを配った。
-                Um seine Beliebtheit zu steigern, hat der Bauer den Leuten Äpfel verschenkt.
-                self/DeepL
+                    appears in Nihongo no Mori N3 https://youtu.be/N40z9sjwk84?si=yLcO-RkjUpI1N6se&t=281
+                -->
+                <!--
+                    人気を高めるために、農夫は人々にリンゴを配った。
+                    Um seine Beliebtheit zu steigern, hat der Bauer den Leuten Äpfel verschenkt.
+                    self/DeepL
                 -->
             </word>
             <word
@@ -107,13 +85,33 @@
             <word
               w="【重：かさ】ねる"
               rom="kasaneru"
-              tr_en="to pile up; to put on top of another"
-              tr_de="übereinander stapeln"
+              tr_en="to stack sth.; to put sth. on top of another"
+              tr_de="etw. übereinander stapeln"
               hint_en="v.t."
               lvl="n2"
               id="kasaneru-pileup"
               appearsIn="GENKI2 p.328"
-            />
+            >
+                <see id="kasanaru-overlap" type="v.i." />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/a2aPcydAzv8?si=5-a6_-78WaoQxAnW&t=330
+                -->
+            </word>
+            <word
+              w="【重：かさ】なる"
+              rom="kasanaru"
+              tr_en="to be piled up; to accumulate; to overlap (each other)"
+              tr_de="sich stapeln; sich anhäufen; (gegeinseitig) überlappen"
+              hint_en="v.i."
+              lvl="n2"
+              id="kasanaru-overlap"
+            >
+                <see id="kasaneru-pileup" type="v.t." />
+                <!--
+                    appears in Nihongo no Mori N3 as 'overlap':
+                    https://youtu.be/a2aPcydAzv8?si=dUAxQwC-wHC__EVM&t=320
+                -->
+            </word>
             <word
               w="【狙：ねら】う"
               rom="nerau"
@@ -157,6 +155,10 @@
               id="tsutawaru-beintroduced"
             >
                 <see id="tsutaeru-convey" type="v.t." />
+                <!--
+                    appears in Nihongo no Mori N3 as 'to be conveyed'
+                    https://youtu.be/a2aPcydAzv8?si=uIRzzXRs1yTdjT3f&t=530
+                -->
             </word>
             <word
               w="【逃：に】がす"
@@ -349,6 +351,9 @@
             >
                 <see id="omoitsuki-idea" type="noun" />
                 <keep_apart_from id="omoi-thought" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/XdPMnJfUJ_Y?si=JZ2VlA2PVYAXMLVX&t=573
+                -->
             </word>
             <word
               w="【放：はな】れる"
@@ -396,6 +401,16 @@
             >
                 <!-- implicit see-also link to tomaru-stop -->
             </word>
+            <word
+              w="【儲：もう】ける"
+              rom="mōkeru"
+              tr_en="to profit; to gain; to earn"
+              tr_de="von etw. profitieren; etw. erlangen; etw. verdienen"
+              hint_en="v.t."
+              lvl="n2"
+              id="mōkeru-gain"
+              appearsIn="Doraemon 17, p.173"
+            />
         </section>
     </unit>
 </vocabulary>

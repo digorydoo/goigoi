@@ -380,6 +380,11 @@
               id="toreru-cantake"
               studyInContext="preferred"
             >
+                <!--
+                    can mean 'sth. comes off', see Nihongo no Mori N3
+                    https://youtu.be/gv6Vp1c_vu8?si=ZaORGuVTIY-54ByA&t=811
+                    部品が取れてしまった。
+                -->
                 <phrase
                   ph="コピーが【取：と】れる"
                   rom="kopī ga toreru"
@@ -509,11 +514,15 @@
               lvl="n4"
               category="work"
               id="yasumeru-canrest"
-              rem="jisho has n1, probably because it can be considered the v.t. version of yasumu"
+              rem="jisho has n1"
               studyInContext="preferred"
             >
                 <!--
                     足を休めた is not the potential form of the verb!
+                -->
+                <!--
+                    appears in Nihongo no Mori N3 as 'relax one's body'
+                    https://youtu.be/XdPMnJfUJ_Y?si=TMjx7xns89TMGZYM&t=502
                 -->
                 <phrase
                   ph="ゆっくり【休：やす】める"
@@ -941,6 +950,9 @@
             >
                 <see id="torikae-swap" type="noun" />
                 <keep_apart_from id="torikae-swap" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/gv6Vp1c_vu8?si=HghRnLvMa2xHJKlC&t=856
+                -->
                 <phrase
                   ph="【壊：こわ】れた【窓：まど】を【取：と】り【替：か】える"
                   rom="kowareta mado o torikaeru"
@@ -972,7 +984,7 @@
             </word>
             <word
               w="【引：ひ】き【出：だ】す"
-              rom="hikidasu"
+              rom="hiki-dasu"
               tr_en="to take out from; to withdraw (money)"
               tr_de="herausnehmen; (Geld) abheben"
               lvl="n4"
@@ -980,9 +992,12 @@
               id="hikidasu-withdraw"
             >
                 <see id="hikidashi-drawer" type="noun" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/4qvXd0Mw20k?si=HvaFMHjLA2uOE3xv&t=151
+                -->
                 <phrase
                   ph="【銀：ぎん】【行：こう】からお【金：かね】を【引：ひ】き【出：だ】す"
-                  rom="ginkō kara o-kane o hikidasu"
+                  rom="ginkō kara o-kane o hiki-dasu"
                   tr_en="to withdraw money from the bank"
                   tr_de="von der Bank Geld abheben"
                   lvl="n4"
@@ -990,7 +1005,7 @@
                 />
                 <sentence
                   s="【中：なか】【村：むら】さんは【銀：ぎん】【行：こう】からお【金：かね】を【引：ひ】き【出：だ】した。"
-                  rom="Nakamura-san wa ginkō kara o-kane o hikidashita."
+                  rom="Nakamura-san wa ginkō kara o-kane o hiki-dashita."
                   tr_en="Mrs Nakamura withdrew the money from the bank."
                   tr_de="Frau Nakamura hob das Geld von der Bank ab."
                   lvl="n4"
@@ -1000,7 +1015,7 @@
                 </sentence>
                 <sentence
                   s="【封：ふう】【筒：とう】を【開：あ】けて 【手：て】【紙：がみ】を【引：ひ】き【出：だ】した。"
-                  rom="Fūtō o akete tegami o hikidashita."
+                  rom="Fūtō o akete tegami o hiki-dashita."
                   tr_en="I opened the envelope and pulled out a letter."
                   tr_de="Ich öffnete den Umschlag und nahm den Brief heraus."
                   allowSpaces="true"
@@ -1321,6 +1336,9 @@
               id="tsuru-fish"
             >
                 <see id="tsuri-fishing" type="noun" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/XdPMnJfUJ_Y?si=lLw8oMv-LjmWEc55&t=373
+                -->
                 <phrase
                   ph="【釣：つ】りに【行：い】く"
                   rom="tsuri ni iku"
@@ -1770,6 +1788,10 @@
               id="tomaru-stay"
             >
                 <see id="tomeru-lodge" type="v.t." />
+                <!--
+                    the noun is tomari, o-tomari suru (nx), which appears in Nihongo no Mori N3
+                    https://youtu.be/XdPMnJfUJ_Y?si=mmJh3GpwCN2VXTBr&t=591
+                -->
                 <phrase
                   ph="ホテルに【泊：と】まる"
                   rom="hoteru ni tomaru"
@@ -1892,9 +1914,10 @@
               tr_de="bezahlen"
               lvl="n4"
               category="shopping, finances"
-              id="harau-topay"
+              id="harau-pay"
             >
-                <keep_apart_from id="shiharau-topay" />
+                <keep_apart_from id="shiharau-pay" />
+                <keep_apart_from id="kaikei-account" />
                 <phrase
                   ph="レジで【払：はら】う"
                   rom="reji de harau"

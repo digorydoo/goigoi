@@ -14,139 +14,6 @@
         <section>
             <!-- unsorted -->
             <word
-              w="【議：ぎ】【論：ろん】"
-              rom="giron"
-              tr_en="argument; discussion; controversy"
-              tr_de="Auseinandersetzung; Diskussion"
-              lvl="n3"
-              id="giron-argument"
-            >
-                <!-- 彼と議論しても無駄だ。It's no use arguing with him. (lib0) -->
-            </word>
-            <word
-              w="【景：けい】【気：き】"
-              rom="keiki"
-              tr_en="business conditions; economic climate; boom"
-              lvl="n3"
-              id="keiki-boom"
-            >
-                <sentence
-                  s="【景：けい】【気：き】が【悪：わる】くて【給：きゅう】【料：りょう】が【少：すく】ない。"
-                  rom="Keiki ga warukute kyūryō ga sukunai."
-                  tr_en="The economy is bad, so salaries are low."
-                  lvl="n3"
-                  origin="Nihongo no Mori"
-                  href="https://youtu.be/gv6Vp1c_vu8?si=SjPpyAve576KQHMT&amp;t=82"
-                />
-            </word>
-            <word
-              w="【奇：き】【妙：みょう】"
-              rom="kimyō"
-              tr_en="strange; odd; peculiar"
-              tr_de="seltsam; merkwürdig; eigenartig"
-              hint_en="na-adjective; noun"
-              hint_de="Na-adjective; Nomen"
-              lvl="n3"
-              category="formal"
-              id="kimyō-strange"
-              HIDDEN="true"
-            >
-                <keep_apart_from id="myō-odd" />
-                <accept w="妙" as="correct-for-translation" />
-                <accept w="みょう" as="correct-for-translation" />
-                <!--
-                    Acc. to ChatGPT, kimyō is more analytical and slightly more formal than just myō.
-                -->
-            </word>
-            <word
-              w="【目：め】【覚：ざ】まし"
-              rom="mezamashi"
-              tr_en="alarm clock; waking up; good-morning candy"
-              hint_en="noun"
-              lvl="n3"
-              id="mezamashi-wakeup"
-              HIDDEN="true"
-              rem="jisho has n2, now a phrase of samasu-awaken"
-            />
-            <word
-              w="【場：ば】【面：めん】"
-              rom="bamen"
-              tr_en="scenario; situation; case"
-              tr_de="Szenario; Situation; Fall"
-              lvl="n3"
-              id="bamen-case"
-            />
-            <word
-              w="【模：も】【様：よう】"
-              rom="moyō"
-              tr_en="pattern; model; motif"
-              tr_de="Muster; Modell; Motiv"
-              lvl="n3"
-              id="moyō-pattern"
-            />
-            <word
-              w="【義：ぎ】【務：む】"
-              rom="gimu"
-              tr_en="duty; obligation; responsibility"
-              tr_de="Pflicht; Verpflichtung; Verantwortung"
-              lvl="n3"
-              category="work"
-              id="gimu-duty"
-              HIDDEN="true"
-            >
-                <keep_apart_from id="kinmu-duty" />
-                <keep_apart_from id="sekinin-duty" />
-                <keep_apart_from id="yaku-role" />
-                <keep_apart_from id="kakari-incharge" />
-                <keep_apart_from id="yakume-role" />
-                <keep_apart_from id="ninmu-mission" />
-            </word>
-            <word
-              w="【気：き】【味：み】"
-              rom="kimi"
-              tr_en="sensation; feeling; tendency"
-              tr_de="Gespür; Gefühl; Tendenz"
-              hint_en="factual, e.g. in a medical context"
-              hint_de="sachlich, z.B. in einem medizinischen Kontext"
-              studyInContext="required"
-              lvl="n3"
-              category="mood"
-              id="kimi-feeling"
-              HIDDEN="true"
-            >
-                <!--
-                    Acc. to ChatGPT, 気味・きみ as a noun of its own is uncommon nowadays.
-                    It is usually used as a suffix and pronounced as 〜ぎみ and is used to indicate a slight tendency or
-                    feeling of something.
-                -->
-                <keep_apart_from id="ki-mood" />
-                <keep_apart_from id="kibun-feeling" />
-                <keep_apart_from id="kanjō-emotion" />
-                <keep_apart_from id="kanji-feeling" />
-                <keep_apart_from id="kimochi-sensation" />
-                <keep_apart_from id="kigen-temper" />
-                <keep_apart_from id="kankaku-sense" />
-                <keep_apart_from id="kokochi-feeling" />
-                <!--
-                    s="最近ちょっと風邪気味なんです。"
-                    rom="Saikin chotto kazegimi nan desu."
-                    origin="ChatGPT"
-                -->
-            </word>
-            <word
-              w="【現：げん】【在：ざい】"
-              rom="genzai"
-              tr_en="now; current; the present"
-              tr_de="jetzt; momentan; die Gegenwart"
-              lvl="n3"
-              category="time"
-              id="genzai-present"
-            >
-                <keep_apart_from id="ima-now" />
-                <keep_apart_from id="kindai-presentday" />
-                <keep_apart_from id="gendai-presentage" />
-            </word>
-            <word
               w="【組：くみ】【合：あい】"
               rom="kumiai"
               tr_en="association; union; guild"
@@ -156,19 +23,6 @@
               id="kumiai-union"
             >
                 <keep_apart_from id="kai-club" />
-            </word>
-            <word
-              w="【方：ほう】【向：こう】"
-              rom="hōkō"
-              tr_en="orientation; bearing; course of action"
-              tr_de="Orientierung; Kurs; Vorgehensweise"
-              lvl="n3"
-              id="hōkō-orientation"
-              HIDDEN="true"
-            >
-                <keep_apart_from id="hō-way" />
-                <keep_apart_from id="muki-direction" />
-                <!-- 回り方向 mawari hōkō - rotational direction (direction of rotation) (ChatGPT) -->
             </word>
             <word
               w="【衣：い】【服：ふく】"
@@ -289,17 +143,6 @@
               id="shokugyō-occupation"
             />
             <word
-              w="【都：と】【会：かい】"
-              rom="tokai"
-              tr_en="city"
-              tr_de="Stadt"
-              lvl="n3"
-              category="city"
-              id="tokai-city"
-            >
-                <!-- implicit see-also link to machi-town -->
-            </word>
-            <word
               w="【胃：い】"
               rom="i"
               tr_en="stomach"
@@ -344,15 +187,6 @@
               lvl="n3"
               category="holidays"
               id="kyūka-holiday"
-            />
-            <word
-              w="【価：か】【格：かく】"
-              rom="kakaku"
-              tr_en="price; value; cost"
-              tr_de="Preis; Wert; Kosten"
-              lvl="n3"
-              category="finances"
-              id="kakaku-value"
             />
             <word
               w="【雰：ふん】【囲：い】【気：き】"
@@ -421,23 +255,6 @@
               id="jitai-situation"
             >
                 <!-- 非常事態 (ひじょうじたい) – "emergency situation" (ChatGPT) -->
-            </word>
-            <word
-              w="【差：さ】"
-              rom="sa"
-              tr_en="difference; variation; difference"
-              hint_en="noun; suffix"
-              lvl="n3"
-              id="sa-difference"
-            >
-                <sentence
-                  s="【一：いっ】【分：ぷん】の【差：さ】で【列：れっ】【車：しゃ】に【乗：の】り【遅：おく】れた。"
-                  rom="Ippun no sa de ressha ni nori-okureta."
-                  tr_en="I missed the train by one minute."
-                  tr_de="Ich habe den Zug um eine Minute verpasst."
-                  lvl="n3"
-                  origin="lib0 modified"
-                />
             </word>
             <word
               w="【近：きん】【代：だい】"
@@ -522,13 +339,6 @@
               id="ne-root"
             />
             <word
-              w="【次：し】【第：だい】"
-              rom="shidai"
-              tr_en="depending on; as soon as; immediately (upon); in accordance with; order; program; programme; precedence; circumstances; course of events; reason"
-              hint_en="noun; suffix"
-              lvl="n3"
-            />
-            <word
               w="【能：のう】"
               rom="nō"
               tr_en="talent; gift; function; noh (theatre); Noh"
@@ -551,14 +361,6 @@
               hint_en="noun; suffix"
               lvl="n3"
               id="jishin-oneself"
-            />
-            <word
-              w="【表：ひょう】"
-              rom="hyō"
-              tr_en="table; chart; list; memorial to an emperor"
-              hint_en="noun; suffix"
-              lvl="n3"
-              id="hyō-table"
             />
             <word
               w="【裸：はだか】"
@@ -623,26 +425,10 @@
               id="ka-acceptable"
             />
             <word
-              w="【農：のう】【業：ぎょう】"
-              rom="nōgyō"
-              tr_en="agriculture"
-              tr_de="Landwirtschaft; Ackerbau"
-              lvl="n3"
-              category="countryside"
-              id="nōgyō-agriculture"
-            />
-            <word
               w="【資：し】【本：ほん】"
               rom="shihon"
               tr_en="funds; capital (economics)"
               lvl="n3"
-            />
-            <word
-              w="【身：しん】【長：ちょう】"
-              rom="shinchō"
-              tr_en="height (of body); stature"
-              lvl="n3"
-              id="shinchō-height"
             />
             <word
               w="【軍：ぐん】"
@@ -775,13 +561,6 @@
               rem="rōmaji not unique"
             />
             <word
-              w="【中：ちゅう】【心：しん】"
-              rom="chūshin"
-              tr_en="centre; core; focus"
-              hint_en="noun; suffix"
-              lvl="n3"
-            />
-            <word
               w="【率：そっ】【土：と】"
               rom="sotto"
               tr_en="face of the earth"
@@ -850,20 +629,6 @@
               lvl="n3"
             />
             <word
-              w="【番：ばん】"
-              rom="ban"
-              tr_en="number (in a series); (one's) turn; watch; guard; lookout; rank; standing; position; bout; match; pieces (in a collection)"
-              hint_en="noun; suffix; noun; suffix; noun; suffix; noun; suffix"
-              lvl="n3"
-              id="ban-number"
-            />
-            <word
-              w="【目：もく】【的：てき】"
-              rom="mokuteki"
-              tr_en="purpose; goal; aim; objective; intention"
-              lvl="n3"
-            />
-            <word
               w="【秒：びょう】"
               rom="byō"
               tr_en="second (unit of time); arc second; Second"
@@ -906,6 +671,9 @@
               tr_en="event; affair; incident; case; plot; trouble; scandal"
               lvl="n3"
             >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/2v8AWbCtZbA?si=CQo7IzrkMkChfREV&t=293
+                -->
                 <!-- 大きな事件が起こるだろう。Big events will come to pass. (lib0) -->
             </word>
             <word
@@ -980,13 +748,6 @@
               lvl="n3"
             />
             <word
-              w="【個：こ】【人：じん】"
-              rom="kojin"
-              tr_en="individual; private person; personal"
-              hint_en="noun"
-              lvl="n3"
-            />
-            <word
               w="【停：てい】【留：りゅう】【所：じょ】"
               rom="teiryūjo"
               tr_en="stop (bus, tram, etc.); station; stopping place"
@@ -1011,15 +772,6 @@
               tr_en="intention; wish"
               lvl="n3"
               id="ishi-wish"
-            />
-            <word
-              w="【意：い】【志：し】"
-              rom="ishi"
-              tr_en="will; volition; determination"
-              lvl="n3"
-              id="ishi-will"
-              HIDDEN="true"
-              rem="rōmaji not unique"
             />
             <word
               w="【名：な】"
@@ -1066,13 +818,6 @@
               lvl="n3"
             />
             <word
-              w="【団：だん】【体：たい】"
-              rom="dantai"
-              tr_en="team; organization; association"
-              hint_en="noun; place"
-              lvl="n3"
-            />
-            <word
               w="【図：と】【書：しょ】"
               rom="tosho"
               tr_en="books"
@@ -1096,6 +841,9 @@
               id="tochi-lot"
             >
                 <keep_apart_from id="tsuchi-soil" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/2v8AWbCtZbA?si=RuZLcncMdXMHI_Ia&t=404
+                -->
                 <!-- 土地を譲る・とちをゆずる: to transfer the land to someone else (ChatGPT) -->
             </word>
             <word
@@ -1136,13 +884,6 @@
               rom="jitsu wa"
               tr_en="as a matter of fact; by the way; to tell you the truth; to be honest; frankly"
               hint_en="expression"
-              lvl="n3"
-            />
-            <word
-              w="【実：じっ】【際：さい】"
-              rom="jissai"
-              tr_en="practicality; practical; reality; actuality; actual conditions; bhutakoti (limit of reality)"
-              hint_en="noun"
               lvl="n3"
             />
             <word
@@ -1194,23 +935,6 @@
               tr_en="the way there; bound for ..."
               lvl="n3"
               id="iki-way"
-            />
-            <word
-              w="【部：ぶ】【分：ぶん】"
-              rom="bubun"
-              tr_en="portion; section; part"
-              hint_en="noun"
-              lvl="n3"
-              id="bubun-part"
-            >
-                <keep_apart_from id="bun-part" />
-            </word>
-            <word
-              w="【大：だい】【部：ぶ】【分：ぶん】"
-              rom="dai-bubun"
-              tr_en="majority; the most part"
-              lvl="n3"
-              id="daibubun-majority"
             />
             <word
               w="【大：たい】【陸：りく】"
@@ -1272,13 +996,6 @@
                 <keep_apart_from id="tsūyaku-interpretation" />
                 <keep_apart_from id="yakusu-translate" />
             </word>
-            <word
-              w="【彼：かれ】ら"
-              rom="karera"
-              tr_en="they; them"
-              hint_en="pronoun"
-              lvl="n3"
-            />
             <word
               w="【後：こう】【者：しゃ】"
               rom="kōsha"
@@ -1354,13 +1071,6 @@
               hint_en="temporal noun; suffix"
               lvl="n3"
               id="nenkan-period"
-            />
-            <word
-              w="【年：ねん】【齢：れい】"
-              rom="nenrei"
-              tr_en="age; years"
-              hint_en="noun"
-              lvl="n3"
             />
             <word
               w="【正：せい】"
@@ -1446,12 +1156,6 @@
               id="kiji-fabric"
             />
             <word
-              w="【確：かく】【実：じつ】"
-              rom="kakujitsu"
-              tr_en="certainty; reliability; soundness"
-              lvl="n3"
-            />
-            <word
               w="【加：か】【減：げん】"
               rom="kagen"
               tr_en="degree; extent; amount"
@@ -1503,33 +1207,17 @@
               rom="gutai"
               tr_en="concrete; tangible; material"
               lvl="n3"
-            />
+            >
+                <!--
+                    appears in Nihongo no Mori N3 as gutai-teki na: specific
+                    https://youtu.be/2v8AWbCtZbA?si=-IOBZwYBqJz1-JKm&t=17
+                -->
+            </word>
             <word
               w="【区：く】【別：べつ】"
               rom="kubetsu"
               tr_en="distinction; differentiation; classification"
               lvl="n3"
-            />
-            <word
-              w="【歓：かん】【迎：げい】"
-              rom="kangei"
-              tr_en="welcome; reception"
-              lvl="n3"
-            />
-            <word
-              w="【印：いん】【象：しょう】"
-              rom="inshō"
-              tr_en="impression"
-              hint_en="of a person, book, etc."
-              hint_de="einer Person, eines Buches, etc."
-              lvl="n3"
-            />
-            <word
-              w="【移：い】【動：どう】"
-              rom="idō"
-              tr_en="moving (an object); migrate (to another country)"
-              lvl="n3"
-              category="motion"
             />
             <word
               w="【休：きゅう】【憩：けい】"
@@ -1561,13 +1249,6 @@
               rom="kusari"
               tr_en="chain; chains"
               lvl="n3"
-            />
-            <word
-              w="【価：か】【値：ち】"
-              rom="kachi"
-              tr_en="value; worth; merit"
-              lvl="n3"
-              id="kachi-value"
             />
             <word
               w="【記：き】【憶：おく】"
@@ -1616,14 +1297,6 @@
               lvl="n3"
             />
             <word
-              w="【居：い】【眠：ねむ】り"
-              rom="inemuri"
-              tr_en="nodding off; dozing"
-              hint_en="noun"
-              hint_de="Nomen"
-              lvl="n3"
-            />
-            <word
               w="【板：いた】"
               rom="ita"
               tr_en="board; plank; slab"
@@ -1669,12 +1342,6 @@
               w="【一：いっ】【瞬：しゅん】"
               rom="isshun"
               tr_en="instant; moment"
-              lvl="n3"
-            />
-            <word
-              w="【会：かい】【員：いん】"
-              rom="kaiin"
-              tr_en="member; membership"
               lvl="n3"
             />
             <word
@@ -1800,6 +1467,10 @@
               lvl="n3"
               id="ryō-quantity"
             >
+                <see id="tairyō-massive" type="closely related" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/2v8AWbCtZbA?si=-JF_lz517K5deUfG&t=318
+                -->
                 <!--
                     たばこの量を減らしなさい。You should smoke less. (lib0)
                 -->
@@ -1907,13 +1578,6 @@
               id="doku-harm"
             />
             <word
-              w="【順：じゅん】【番：ばん】"
-              rom="junban"
-              tr_en="turn (in line); order of things; sequential order"
-              hint_en="noun"
-              lvl="n3"
-            />
-            <word
               w="【髪：かみ】の【毛：け】"
               rom="kami no ke"
               tr_en="hair (of the head)"
@@ -2008,7 +1672,11 @@
               hint_en="noun"
               lvl="n3"
               id="geijutsu-art"
-            />
+            >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/2v8AWbCtZbA?si=39maal5pNqG6uFl9&t=81
+                -->
+            </word>
             <word
               w="【要：よう】【点：てん】"
               rom="yōten"
@@ -2153,13 +1821,6 @@
               id="wa-ring"
             />
             <word
-              w="【材：ざい】【料：りょう】"
-              rom="zairyō"
-              tr_en="materials; ingredients / material (for a novel, experiment, etc.); subject matter / grounds (for a decision, judgement, etc.); basis; evidence; data / (market) factor"
-              hint_en="noun"
-              lvl="n3"
-            />
-            <word
               w="【率：りつ】"
               rom="ritsu"
               tr_en="rate; ratio; proportion; percentage"
@@ -2258,14 +1919,6 @@
               hint_en="noun"
               lvl="n3"
               id="bun-text"
-            />
-            <word
-              w="【空：から】"
-              rom="kara"
-              tr_en="emptiness; being empty; not carrying anything; unburdened; empty-handed; dishonoured (bill, promise, etc.); false; no-show (reservation); put-on (cheeriness, courage, etc.); empty (compliments); insincere; Sky"
-              hint_en="noun; prefix"
-              lvl="n3"
-              id="kara-empty"
             />
             <word
               w="【灰：はい】"

@@ -17,21 +17,6 @@
         <section>
             <!-- unsorted -->
             <word
-              w="【空：から】【手：て】"
-              rom="karate"
-              tr_en="Japanese martial art"
-              tr_de="japanische Kampfkunst"
-              hint_en="lit. 'empty hand'"
-              hint_de="wörtl. 'leere Hand'"
-              lvl="-"
-              category="sports, hands"
-              id="karate-martialart"
-              rem="must not be together with jūdō and jūjutsu"
-            >
-                <keep_apart_from id="jūdō-martialart" />
-                <keep_apart_from id="jūjutsu-martialart" />
-            </word>
-            <word
               w="【馬：ば】【術：じゅつ】"
               rom="bajutsu"
               tr_en="equestrian art; horse-riding"
@@ -64,18 +49,6 @@
               id="haisha-defeated"
             >
                 <keep_together id="shōsha-winner" />
-            </word>
-            <word
-              w="【美：び】【容：よう】【院：いん】"
-              rom="biyōin"
-              tr_en="beauty salon; hairdresser"
-              tr_de="Schönheitssalon; Coiffeur"
-              lvl="-"
-              category="fashion"
-              id="biyōin-beautysalon"
-            >
-                <see id="tokoya-barber" type="closely related" />
-                <keep_apart_from id="tokoya-barber" />
             </word>
             <word
               w="【生：せい】【物：ぶつ】【学：がく】"
@@ -160,14 +133,6 @@
               id="gensai-lessening"
               common="false"
               rem="high up in jisho-top-words"
-            />
-            <word
-              w="ゴミ【箱：ばこ】"
-              rom="gomibako"
-              tr_en="trashcan"
-              tr_de="Mülleimer"
-              lvl="-"
-              id="gomibako-trashcan"
             />
             <word
               w="【草：くさ】【地：ち】"
@@ -339,15 +304,6 @@
               id="shinshitsu-bedroom"
             />
             <word
-              w="【掃：そう】【除：じ】【機：き】"
-              rom="sōjiki"
-              tr_en="vacuum cleaner"
-              tr_de="Staubsauger"
-              lvl="-"
-              category="cleaning, home"
-              id="sōjiki-vacuumcleaner"
-            />
-            <word
               w="【洗：せん】【濯：たく】【機：き】"
               rom="sentakuki"
               tr_en="washing machine"
@@ -452,15 +408,6 @@
               id="ondokei-thermometer"
             />
             <word
-              w="【車：くるま】【椅：い】【子：す】"
-              rom="kuruma-isu"
-              tr_en="wheelchair"
-              tr_de="Rollstuhl"
-              lvl="-"
-              category="health"
-              id="kurumaisu-wheelchair"
-            />
-            <word
               w="【長：なが】【靴：ぐつ】"
               rom="nagagutsu"
               tr_en="boots"
@@ -507,6 +454,32 @@
               id="mibunshōmeisho-id"
               rem="also a phrase of shōmei"
             />
+            <word
+              w="【機：き】【長：ちょう】"
+              rom="kichō"
+              tr_en="pilot; captain"
+              tr_de="Pilot; Kapitän"
+              hint_en="of an aircraft"
+              hint_de="eines Flugzeuges"
+              lvl="-"
+              id="kichō-pilot"
+              category="occupations, travelling"
+            >
+                <keep_apart_from id="pairotto-pilot" />
+                <keep_apart_from id="kyaputen-captain" />
+                <keep_apart_from id="senchō-shipscaptain" />
+            </word>
+            <word
+              w="【雷：らい】【雨：う】"
+              rom="raiu"
+              tr_en="thunderstorm"
+              tr_de="Gewitter"
+              lvl="-"
+              id="raiu-thunderstorm"
+              category="weather"
+            >
+                <keep_apart_from id="arashi-storm" />
+            </word>
         </section>
     </unit>
 </vocabulary>

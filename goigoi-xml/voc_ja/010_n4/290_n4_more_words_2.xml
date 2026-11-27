@@ -45,7 +45,9 @@
                   tr_en="taxi stand"
                   tr_de="Taxistand"
                   lvl="n4"
-                  rem="jisho has nx"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/XdPMnJfUJ_Y?si=cbERClDU4cvdfzL9&amp;t=723"
+                  rem="Nihongo no Mori rates it N3; jisho has nx"
                 />
                 <phrase
                   ph="【遊：あそ】び【場：ば】"
@@ -261,6 +263,18 @@
                   lvl="n4"
                   origin="lib0"
                 />
+                <phrase
+                  ph="【店：てん】【内：ない】"
+                  rom="tennai"
+                  tr_en="inside of a store, restaurant, café, etc."
+                  tr_de="innerhalb eines Kaufhauses, Restaurants, Cafés, etc."
+                  lvl="n4"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/CZDGufAlmfE?si=GPT1jOXD1XZGpjC-&amp;t=360"
+                  rem="jisho has nx"
+                >
+                    <ask w="【内：ない】" />
+                </phrase>
                 <sentence
                   s="【30：さんじゅう】【日：にち】【以：い】【内：ない】にご【連：れん】【絡：らく】ください。"
                   rom="San-jū-nichi inai ni go-renraku kudasai."
@@ -930,6 +944,7 @@
               id="tōtō-finally"
             >
                 <keep_apart_from id="yatto-atlast" />
+                <keep_apart_from id="saishū-final" rem="saishūtekini also means finally" />
                 <phrase
                   ph="とうとう【戻：もど】ってくる"
                   rom="tōtō modotte kuru"
@@ -1028,6 +1043,7 @@
               id="daitai-mostly"
             >
                 <keep_apart_from id="taitei-usually" />
+                <keep_apart_from id="omoni-mainly" />
                 <phrase
                   ph="【大：だい】【体：たい】【正：ただ】しい"
                   rom="daitai tadashii"
@@ -1432,9 +1448,11 @@
               rem="literally translates as 'to stand for a role', 'to serve a purpose'"
             >
                 <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/CZDGufAlmfE?si=uqDQl5Wz2-Mei5xI&t=150
                     jisho has n4 for 役に立つ, n3 for 役
                     also a phrase of yaku-role
                 -->
+                <keep_apart_from id="yaku-role" />
                 <phrase
                   ph="【役：やく】に【立：た】つアドバイス"
                   rom="yaku ni tatsu adobaisu"

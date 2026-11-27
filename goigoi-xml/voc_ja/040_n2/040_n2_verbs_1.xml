@@ -723,6 +723,9 @@
               lvl="n2"
               id="ochitsuku-calmdown"
             >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/4qvXd0Mw20k?si=qmw9oUnO_rydttsv&t=365
+                -->
                 <phrase
                   ph="【落：お】ち【着：つ】いている"
                   rom="ochitsuite iru"
@@ -742,6 +745,11 @@
               lvl="n2"
               id="iyagaru-hate"
             >
+                <keep_apart_from id="kirau-hate" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/XdPMnJfUJ_Y?si=PusCzpV8vaPC6Sfi&t=79
+                    TODO verify this: use kirau when subject is oneself, use iyagaru when subject is someone else
+                -->
                 <sentence
                   s="【息：むす】【子：こ】は【学：がっ】【校：こう】を【嫌：いや】がっている。"
                   rom="Musuko wa gakkō o iyagatte iru."
@@ -854,6 +862,9 @@
             >
                 <see id="miokuri-farewell" type="noun" />
                 <keep_apart_from id="miokuri-farewell" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/XdPMnJfUJ_Y?si=0fKP2Ogk5iKQhwuz&t=752
+                -->
             </word>
             <word
               w="【茹：ゆ】でる"
@@ -906,19 +917,6 @@
                 <keep_apart_from id="kataru-recite" />
             </word>
             <word
-              w="【引：ひ】き【受：う】ける"
-              rom="hiki-ukeru"
-              tr_en="to accept; to take charge of; to take over"
-              tr_de="sich etw. annehmen; (Verantwortung) übernehmen"
-              hint_en="v.t."
-              lvl="n2"
-              id="hikiukeru-takeon"
-              appearsIn="Doraemon 0, p.29"
-            >
-                <keep_apart_from id="tantō-incharge" />
-                <keep_apart_from id="kakari-incharge" />
-            </word>
-            <word
               w="【取：と】り【消：け】す"
               rom="tori-kesu"
               tr_en="to cancel; to withdraw; to take back"
@@ -928,11 +926,49 @@
               id="torikesu-cancel"
             >
                 <!--
-                    The noun is tori-keshi (nx);
-                    appears in Doraemon 13, p.108 as 取り消し料 cancellation fee.
-                    But ChatGPT says, 取り消し料 is not the most natural term for "cancellation fee",
-                    and indeed jisho doesn't list it.
+                    appears in Nihongo no Mori N3
+                    The noun is tori-keshi (nx); appears in Doraemon 13, p.108 as 取り消し料 cancellation fee.
                 -->
+                <sentence
+                  s="レストランの【予：よ】【約：やく】を【取：と】り【消：け】した。"
+                  rom="Resutoran no yoyaku o tori-keshita."
+                  tr_en="I cancelled the restaurant reservation."
+                  tr_de="Ich habe die Reservation beim Restaurant abgesagt."
+                  lvl="n2"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/gv6Vp1c_vu8?si=7EfU7qnpiTMI6Cgp&amp;t=828"
+                >
+                    <ask w="【取：と】り【消：け】した" />
+                </sentence>
+            </word>
+            <word
+              w="【潰：つぶ】れる"
+              rom="tsubureru"
+              tr_en="to be crushed; to be smashed; to go bankrupt"
+              tr_de="zerquetscht werden; Bankrott gehen"
+              Langenscheidt="zerquetscht werden; Bankrott gehen"
+              hint_en="v.i."
+              lvl="n2"
+              category="general, finances"
+              id="tsubureru-collapse"
+              appearsIn="500mon N3 q44"
+            >
+                <phrase
+                  ph="【箱：はこ】が【潰：つぶ】れる"
+                  rom="hako ga tsubureru"
+                  tr_en="a box is crushed"
+                  tr_de="eine Schachtel wird zerquetscht"
+                  lvl="n2"
+                  origin="500mon N3 q44"
+                />
+                <phrase
+                  ph="【家：いえ】が【潰：つぶ】れる"
+                  rom="ie ga tsubureru"
+                  tr_en="a house collapses"
+                  tr_de="ein Haus fällt in sich zusammen"
+                  lvl="n2"
+                  origin="500mon N3 q44"
+                />
             </word>
             <word
               w="【溶：と】ける"
@@ -959,18 +995,6 @@
               rem="melt: 熔かす and 鎔かす are used for metal"
             >
                 <see id="tokeru-melt" type="v.i." />
-            </word>
-            <word
-              w="【温：あたた】まる"
-              rom="atatamaru"
-              tr_en="to warm oneself; to warm up"
-              tr_de="sich wärmen; warm werden"
-              hint_en="v.i."
-              lvl="n2"
-              category="temperature, body"
-              id="atatamaru-warmup"
-            >
-                <see id="atatameru-warmup" type="v.t." />
             </word>
             <word
               w="【出：で】【迎：むか】える"

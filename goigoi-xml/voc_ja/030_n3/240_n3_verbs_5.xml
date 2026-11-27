@@ -13,11 +13,32 @@
       defaultHint_en="verb"
       defaultHint_de="Verb"
       lvl="n3"
-      requiresSentences="true"
+      requiresSentences="false"
       requiresPhrases="false"
     >
         <section>
             <!-- unsorted -->
+            <word
+              w="【押：お】し【込：こ】む"
+              rom="oshi-komu"
+              tr_en="to push into; to cram into; to stuff into"
+              tr_de="in etw. hineindrücken; hineinstopfen"
+              hint_en="v.t."
+              lvl="n3"
+              id="oshikomu-pushinto"
+              rem="jisho has n1"
+            >
+                <phrase
+                  ph="かばんに【靴：くつ】を【押：お】し【込：こ】む"
+                  rom="kaban ni kutsu o oshi-komu"
+                  tr_en="to stuff the shoes into the bag"
+                  tr_de="die Schuhe in die Tasche stopfen"
+                  lvl="n3"
+                  origin="Nihongo no Mori modified"
+                  href="https://youtu.be/2v8AWbCtZbA?si=TZFmRWCGR1aSUTLW&amp;t=518"
+                  rem="Nihongo no Mori rates the word as N3"
+                />
+            </word>
             <word
               w="【生：しょう】じる"
               rom="shōjiru"
@@ -749,7 +770,7 @@
               w="【解：と】く"
               rom="toku"
               tr_en="to unfasten; to untangle; to unravel"
-              tr_de="aufbinden; entwirren"
+              tr_de="aufbinden; entwirren; lösen"
               hint_en="v.t."
               lvl="n3"
               id="toku-untie"
@@ -757,6 +778,10 @@
             >
                 <keep_apart_from id="kaiketsu-solution" />
                 <keep_apart_from id="sumu-end" />
+                <!--
+                    appears in Nihongo no Mori N3 as 'solve'
+                    https://youtu.be/CZDGufAlmfE?si=X5gk3_csNJtfJS9F&t=187
+                -->
                 <phrase
                   ph="ひもを【解：と】く"
                   rom="himo o toku"
@@ -815,6 +840,31 @@
                   href="https://www.tofugu.com/japanese/japanese-counter-hon/"
                 >
                     <ask w="【生：は】えて" />
+                </sentence>
+            </word>
+            <word
+              w="【引：ひ】き【受：う】ける"
+              rom="hiki-ukeru"
+              tr_en="to accept; to take charge of; to take over"
+              tr_de="sich etw. annehmen; (Verantwortung) übernehmen"
+              hint_en="v.t."
+              lvl="n3"
+              id="hikiukeru-takeon"
+              appearsIn="Doraemon 0, p.29"
+              rem="jisho has n2"
+            >
+                <keep_apart_from id="tantō-incharge" />
+                <keep_apart_from id="kakari-incharge" />
+                <sentence
+                  s="【難：むずか】しい【仕：し】【事：ごと】を【引：ひ】き【受：う】けた。"
+                  rom="Muzukashii shigoto o hiki-uketa."
+                  tr_en="I accepted the difficult job."
+                  tr_de="Ich habe die schwierige Aufgabe übernommen."
+                  lvl="n3"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/4qvXd0Mw20k?si=NC3Ww4iFGeBKOFfd&amp;t=170"
+                >
+                    <ask w="【引：ひ】き【受：う】けた" />
                 </sentence>
             </word>
         </section>

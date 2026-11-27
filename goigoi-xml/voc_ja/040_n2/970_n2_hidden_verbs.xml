@@ -211,7 +211,22 @@
               hint_en="v.t."
               lvl="n2"
               id="zurasu-shift"
-            />
+            >
+                <keep_apart_from id="zurasu-shiftalt" />
+                <keep_together id="zurasu-shiftalt" />
+            </word>
+            <word
+              w="ずらす"
+              rom="zurasu"
+              tr_en="to shift; to move; to slide"
+              lvl="n2"
+              id="zurasu-shiftalt"
+              HIDDEN="true"
+              rem="just to silence goigoi-find-missing"
+            >
+                <keep_apart_from id="zurasu-shift" />
+                <keep_together id="zurasu-shift" />
+            </word>
             <word
               w="【努：つと】める"
               rom="tsutomeru"
@@ -623,7 +638,10 @@
               tr_en="to rendezvous; to meet at a prearranged place and time; to arrange to meet"
               hint_en="ichidan verb"
               lvl="n2"
-            />
+              id="machiawaseru-meet"
+            >
+                <see id="machiawase-appointment" type="noun" />
+            </word>
             <word
               w="【捉：とら】える"
               rom="toraeru"
@@ -732,7 +750,11 @@
               tr_en="to stop (in one's tracks); to come to a stop; to halt; to pause; to stand still"
               hint_en="godan verb with ru ending; intransitive verb"
               lvl="n2"
-            />
+            >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/2v8AWbCtZbA?si=wN_PqjCjGp3ZyKlq&t=449
+                -->
+            </word>
             <word
               w="【拝：おが】む"
               rom="ogamu"
@@ -833,7 +855,40 @@
               hint_en="v.i."
               lvl="n2"
               id="noru-beseton"
-            />
+            >
+                <see id="noseru-publish" type="v.t." />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/XdPMnJfUJ_Y?si=DylUsDRmU1eU0WGm&t=56
+                -->
+            </word>
+            <word
+              w="【載：の】せる"
+              rom="noseru"
+              tr_en="to publish (an article); to post; to run (an ad)"
+              hint_en="v.t."
+              lvl="n2"
+              id="noseru-publish"
+            >
+                <see id="noru-beseton" type="v.i." />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/XdPMnJfUJ_Y?si=eowq_CxSo4L0SWOH&t=64
+                -->
+            </word>
+            <word
+              w="【売：う】り【切：き】れる"
+              rom="uri-kireru"
+              tr_en="to be sold out"
+              hint_en="v.i."
+              lvl="n2"
+              id="urikireru-soldout"
+              rem="also a phrase of kireru"
+            >
+                <keep_apart_from id="kireru-snap" />
+                <see id="urikire-soldout" type="noun" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/N40z9sjwk84?si=-S0q8JI_PoH9v_BP&t=410
+                -->
+            </word>
             <word
               w="【蘇：よみがえ】る"
               rom="yomigaeru"

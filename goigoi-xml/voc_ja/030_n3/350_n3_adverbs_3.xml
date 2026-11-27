@@ -325,6 +325,25 @@
 
             <!-- HIDDEN -->
             <word
+              w="【現：げん】【在：ざい】"
+              rom="genzai"
+              tr_en="now; current; the present"
+              tr_de="jetzt; momentan; die Gegenwart"
+              hint_en="noun; adverb"
+              hint_de="Nomen; Adverb"
+              lvl="n3"
+              category="time"
+              id="genzai-present"
+              HIDDEN="true"
+            >
+                <keep_apart_from id="ima-now" />
+                <keep_apart_from id="kindai-presentday" />
+                <keep_apart_from id="gendai-presentage" />
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/CZDGufAlmfE?si=KYm8eHd7c1UJACbO&t=517
+                -->
+            </word>
+            <word
               w="【後：のち】"
               rom="nochi"
               tr_en="later; afterwards; future; after one's death; descendant"
@@ -526,7 +545,11 @@
               lvl="n3"
               id="tashō-slightly"
               HIDDEN="true"
-            />
+            >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/2v8AWbCtZbA?si=nQ-iy6jI-3oss93i&t=106
+                -->
+            </word>
             <word
               w="【精：せい】【々：ぜい】"
               rom="sei-zei"

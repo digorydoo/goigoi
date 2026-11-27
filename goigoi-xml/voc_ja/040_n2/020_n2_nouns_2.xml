@@ -18,6 +18,108 @@
     >
         <section>
             <word
+              w="【食：しょっ】【器：き】"
+              rom="shokki"
+              tr_en="tableware"
+              tr_de="Geschirr"
+              lvl="n2"
+              category="gastronomy, cooking"
+              id="shokki-tableware"
+            >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/2v8AWbCtZbA?si=vXiusVof5KbGs87l&t=113
+                -->
+                <sentence
+                  s="【食：しょっ】【器：き】を【台：だい】【所：どころ】に【運：はこ】んでね。"
+                  rom="Shokki o daidokoro ni hakonde ne."
+                  tr_en="Carry your dishes to the kitchen."
+                  tr_de="Trage das Geschirr in die Küche."
+                  lvl="n2"
+                  origin="lib0"
+                />
+            </word>
+            <word
+              w="【童：どう】【話：わ】"
+              rom="dōwa"
+              tr_en="fairy tale; children's story"
+              tr_de="Märchen; Kindergeschichte"
+              lvl="n2"
+              category="manga-anime, literature"
+              id="dōwa-fairytale"
+            >
+                <sentence
+                  s="あなたはこの【童：どう】【話：わ】を【一：ひと】【人：り】で【書：か】いたのですか。"
+                  rom="Anata wa kono dōwa o hitori de kaita no desu ka?"
+                  tr_en="Did you write this fairy tale by yourself?"
+                  tr_de="Hast du dieses Märchen selber geschrieben?"
+                  lvl="n2"
+                  origin="lib0"
+                />
+            </word>
+            <word
+              w="【部：ぶ】【品：ひん】"
+              rom="buhin"
+              tr_en="parts; components; accessories"
+              tr_de="Teile; Komponenten; Zubehör"
+              hint_en="noun"
+              hint_de="Nomen"
+              lvl="n2"
+              id="buhin-parts"
+            >
+                <sentence
+                  s="【部：ぶ】【品：ひん】が【壊：こわ】れたので、【取：と】り【替：か】えた。"
+                  rom="Buhin ga kowareta no de, tori-kaeta."
+                  tr_en="The part was broken, so I replaced it."
+                  tr_de="Die Komponente war kaputt, deshalb habe ich sie ersetzt."
+                  lvl="n2"
+                  origin="Nihongo no Mori"
+                  href="https://youtu.be/gv6Vp1c_vu8?si=MwWli6_7vxoJjnCO&amp;t=862"
+                />
+                <!--
+                    another sentence Nihongo no Mori N3 https://youtu.be/4TmSn3yoWCM?si=YtXn9leh49yLhGN0&t=387
+                -->
+            </word>
+            <word
+              w="【噴：ふん】【火：か】"
+              rom="funka"
+              tr_en="volcanic eruption"
+              tr_de="Vulkanausbruch"
+              hint_en="noun; suru verb"
+              hint_de="Nomen; Suru-Verb"
+              lvl="n2"
+              category="fire, nature"
+              id="funka-eruption"
+            >
+                <sentence
+                  s="その【火：か】【山：ざん】は【今：こ】【年：とし】【２：に】【度：ど】【噴：ふん】【火：か】した。"
+                  rom="Sono kazan wa kotoshi ni-do funka shita."
+                  tr_en="That volcano has erupted twice this year."
+                  tr_de="Dieser Vulkan ist dieses Jahr zweimal ausgebrochen."
+                  lvl="n2"
+                  origin="lib0"
+                />
+            </word>
+            <word
+              w="【複：ふく】【数：すう】"
+              rom="fukusū"
+              tr_en="plural; multiple; several"
+              tr_de="Plural; Vielfaches; Mehreres"
+              lvl="n2"
+              id="fukusū-plural"
+            >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/N40z9sjwk84?si=FbuA3dZ1ZQURAVvX&t=170
+                -->
+                <sentence
+                  s="【日：に】【本：ほん】【語：ご】は【複：ふく】【数：すう】【形：けい】がないし、【文：ぶん】【法：ぽう】が【難：むずか】しくないですよ。"
+                  rom="Nihon-go wa fukusū-kei ga nai shi, bunpō ga muzukashikunai desu yo."
+                  tr_en="Japanese grammar is not difficult, (for instance) it has no plural forms."
+                  tr_de="Im Japanischen ist die Grammatik nicht schwer, (zum Beispiel) hat es keine Pluralform."
+                  lvl="n2"
+                  origin="Oxford p.137"
+                />
+            </word>
+            <word
               w="【接：せつ】【続：ぞく】"
               rom="setsuzoku"
               tr_en="connection; link; union"
@@ -97,6 +199,9 @@
               category="days-of-the-week"
               id="heijitsu-weekday"
             >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/4TmSn3yoWCM?si=vBNQqikVeMpv85rt&t=637
+                -->
                 <sentence
                   s="【平：へい】【日：じつ】は【仕：し】【事：ごと】をします。"
                   rom="Heijitsu wa shigoto o shimasu."
@@ -104,42 +209,6 @@
                   tr_de="Ich arbeite an Werktagen."
                   lvl="n2"
                   origin="duolingo"
-                />
-            </word>
-            <word
-              w="【解：かい】【放：ほう】"
-              rom="kaihō"
-              tr_en="liberation; release"
-              tr_de="Befreiung"
-              Langenscheidt="Befreiung"
-              hint_en="noun; suru verb"
-              hint_de="Nomen; Suru-Verb"
-              lvl="n2"
-              id="kaihō-release"
-            >
-                <sentence
-                  s="ブライアンを【解：かい】【放：ほう】しなさい。"
-                  rom="Buraian o kaihō shi-nasai."
-                  tr_en="Release Brian!"
-                  tr_de="Lass Brian frei!"
-                  lvl="n2"
-                />
-            </word>
-            <word
-              w="【通：つう】【路：ろ】"
-              rom="tsūro"
-              tr_en="passage; pathway; aisle"
-              tr_de="Passage; Gang; Korridor"
-              lvl="n2"
-              id="tsūro-passage"
-            >
-                <phrase
-                  ph="スーパーの【通：つう】【路：ろ】"
-                  rom="sūpā no tsūro"
-                  tr_en="supermarket aisle"
-                  tr_de="Gang im Supermarkt"
-                  lvl="n2"
-                  rem="aisle=corridor with shelves on both sides"
                 />
             </word>
             <word
@@ -302,6 +371,7 @@
               lvl="n2"
               id="teishi-halt"
             >
+                <keep_apart_from id="teisha-stopping" />
                 <phrase
                   ph="【機：き】【能：のう】【停：てい】【止：し】"
                   rom="kinō teishi"
@@ -331,6 +401,45 @@
                 />
             </word>
             <word
+              w="【反：はん】【映：えい】"
+              rom="han'ei"
+              tr_en="reflection (of light, etc.); taking effect"
+              tr_de="Reflektion (von Licht, usw.); widerspiegeln; wirksam werden"
+              Langenscheidt="-"
+              hint_en="noun; suru verb"
+              hint_de="Nomen; Suru-Verb"
+              lvl="n2"
+              category="light, general"
+              id="hanei-reflect"
+            >
+                <sentence
+                  s="【価：か】【格：かく】は【需：じゅ】【要：よう】を【反：はん】【映：えい】する。"
+                  rom="Kakaku wa juyō o han'ei suru."
+                  tr_en="The price reflects the demand."
+                  tr_de="Der Preis spiegelt die Nachfrage wider."
+                  lvl="n2"
+                  origin="lib0"
+                />
+            </word>
+            <word
+              w="【園：えん】【芸：げい】"
+              rom="engei"
+              tr_en="horticulture; gardening"
+              tr_de="Gartenbau; Gartenkunst"
+              lvl="n2"
+              category="garden"
+              id="engei-gardening"
+            >
+                <sentence
+                  s="【父：ちち】は【園：えん】【芸：げい】の【基：き】【本：ほん】を【教：おし】えてくれた。"
+                  rom="Chichi wa engei no kihon o oshiete kureta."
+                  tr_en="My father taught me the basics of gardening."
+                  tr_de="Mein Vater hat mir die Grundlagen des Gartenbaus beigebracht."
+                  lvl="n2"
+                  origin="lib0"
+                />
+            </word>
+            <word
               w="【売：う】り【切：き】れ"
               rom="uri-kire"
               tr_en="sold-out"
@@ -342,30 +451,6 @@
               appearsIn="500mon N3 q62"
             >
                 <see id="urikireru-soldout" type="verb" />
-            </word>
-            <word
-              w="【長：ちょう】【男：なん】"
-              rom="chōnan"
-              tr_en="eldest son; first-born son"
-              tr_de="ältester Sohn; erstgeborener Sohn"
-              lvl="n2"
-              category="family, people"
-              id="chōnan-eldestson"
-              appearsIn="500mon N3 q47"
-            >
-                <see id="jinan-2ndson" type="closely related" />
-                <see id="suekko-youngestchild" type="closely related" />
-            </word>
-            <word
-              w="【櫛：くし】"
-              rom="kushi"
-              tr_en="comb"
-              tr_de="Kamm"
-              lvl="n2"
-              category="fashion"
-              id="kushi-comb"
-            >
-                <see id="tokasu-comb" type="closely related" />
             </word>
             <word
               w="【電：でん】【球：きゅう】"
@@ -430,6 +515,20 @@
             >
                 <!-- ネジを外す – to loosen or remove a screw (ChatGPT) -->
                 <!-- ネジを回す - to turn a screw (lib0) -->
+                <keep_apart_from id="neji-screwalt" />
+                <keep_together id="neji-screwalt" />
+            </word>
+            <word
+              w="ネジ"
+              rom="neji"
+              tr_en="screw"
+              lvl="n2"
+              id="neji-screwalt"
+              HIDDEN="true"
+              rem="for some reason, goigoi-find-missing cannot match the above with this"
+            >
+                <keep_apart_from id="neji-screw" />
+                <keep_together id="neji-screw" />
             </word>
             <word
               w="【雨：あま】【戸：ど】"
@@ -457,7 +556,24 @@
               lvl="n2"
               id="genryō-material"
               appearsIn="Doraemon 13, p.111"
-            />
+            >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/CZDGufAlmfE?si=DsbEhWO8pAFe_Tbs&t=408
+                -->
+            </word>
+            <word
+              w="【学：がく】【部：ぶ】"
+              rom="gakubu"
+              tr_en="department of a university; faculty"
+              tr_de="Departement der Universität; Fakultät"
+              lvl="n2"
+              category="education"
+              id="gakubu-faculty"
+            >
+                <!--
+                    appears in Nihongo no Mori N3 https://youtu.be/4TmSn3yoWCM?si=cAmbL4LwlGeayAyN&t=413
+                -->
+            </word>
             <word
               w="【風：ふう】【船：せん】"
               rom="fūsen"
@@ -505,15 +621,6 @@
               lvl="n2"
               category="garden, home"
               id="hashigo-ladder"
-            />
-            <word
-              w="【窓：まど】【口：ぐち】"
-              rom="madoguchi"
-              tr_en="teller window; ticket window"
-              tr_de="Kassierfenster; Ticketfenster"
-              lvl="n2"
-              category="business, entertainment"
-              id="madoguchi-tellerwindow"
             />
             <word
               w="【肘：ひじ】"
@@ -577,26 +684,6 @@
               lvl="n2"
               category="culture"
               id="gyōretsu-procession"
-            />
-            <word
-              w="【書：しょ】【道：どう】"
-              rom="shodō"
-              tr_en="calligraphy"
-              tr_de="Kalligraphie"
-              hint_en="lit. the Way of Writing"
-              hint_de="wörtl. der Weg des Schreibens"
-              lvl="n2"
-              category="arts"
-              id="shodō-calligraphy"
-            />
-            <word
-              w="【学：がく】【部：ぶ】"
-              rom="gakubu"
-              tr_en="department of a university; faculty"
-              tr_de="Departement der Universität; Fakultät"
-              lvl="n2"
-              category="education"
-              id="gakubu-faculty"
             />
             <word
               w="【坊：ぼう】さん"
@@ -674,15 +761,6 @@
               lvl="n2"
               category="diy"
               id="nokogiri-saw"
-            />
-            <word
-              w="ペンチ"
-              rom="penchi"
-              tr_en="pliers"
-              tr_de="Zange"
-              lvl="n2"
-              category="diy"
-              id="penchi-pliers"
             />
         </section>
     </unit>
